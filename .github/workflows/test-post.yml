@@ -2,6 +2,7 @@ name: Test posts
 
 # Runs when the file test-now.txt is changed. Posts up to 3 stories straight away.
 on:
+  workflow_dispatch:
   push:
     paths: ["test-now.txt"]
 
