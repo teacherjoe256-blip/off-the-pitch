@@ -210,8 +210,7 @@ def read_article(url):
 
 # ------------------------------------------------------------------ AI
 GROQ_MODELS = [m for m in [os.environ.get("GROQ_MODEL"),
-               "openai/gpt-oss-120b", "llama-3.3-70b-versatile",
-               "openai/gpt-oss-20b", "llama-3.1-8b-instant"] if m]
+               "openai/gpt-oss-120b", "openai/gpt-oss-20b"] if m]
 
 
 def build_prompt(title, summary, body):
