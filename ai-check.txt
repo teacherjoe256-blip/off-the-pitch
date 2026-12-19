@@ -1,0 +1,10 @@
+checked at 2026-12-19T13:08:51.670908+03:00
+TELEGRAM_BOT_TOKEN: present, 46 characters
+GROQ_API_KEY: present, 57 characters, has spaces/new lines around it
+GEMINI_API_KEY: MISSING
+groq openai/gpt-oss-120b: HTTP 200 {"id":"chatcmpl-b405e79e-7981-46df-9308-35d643da1772","object":"chat.completion","created":1797674932,"model":"openai/gpt-oss-120b","choices":[{"index":0,"message":{"role":"assistant","content":"OK","reasoning":"The user says: \"Reply with the word OK\". The system instructions: We must comply with 
+groq llama-3.3-70b-versatile: HTTP 404 {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
+groq openai/gpt-oss-20b: HTTP 200 {"id":"chatcmpl-78faa2aa-2a6b-4916-bf8a-001194b36e7c","object":"chat.completion","created":1797674932,"model":"openai/gpt-oss-20b","choices":[{"index":0,"message":{"role":"assistant","content":"OK","reasoning":"The user wants just the word \"OK\". We should comply."},"logprobs":null,"finish_reason":
+groq llama-3.1-8b-instant: HTTP 404 {"error":{"message":"The model `llama-3.1-8b-instant` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
