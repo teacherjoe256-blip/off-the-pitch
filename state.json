@@ -40,7 +40,8 @@
   "bfe5fd7414759279": "2026-12-19T21:30:17.682189+03:00",
   "ea72cd2ff9a56d9a": "2026-12-19T21:30:17.682189+03:00",
   "3e312b57d74fb423": "2026-12-19T21:30:17.682189+03:00",
-  "ea2601a9c33b50dd": "2026-12-19T22:00:36.824204+03:00"
+  "ea2601a9c33b50dd": "2026-12-19T22:00:36.824204+03:00",
+  "0cd8381e64d3951c": "2026-12-19T22:30:17.724938+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -52,16 +53,13 @@
   "Mauricio Pochettino reveals 'private' Marcus Rashford meeting after 3am nightclub visit",
   "Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 years on from his football retirement",
   "Alejandro Garnacho Responds to Mauricio Pochettino’s Man Utd Comments",
-  "Dominik Szoboszlai's wife says 'an attack of this kind cannot go unpunished' as statement issued"
+  "Dominik Szoboszlai's wife says 'an attack of this kind cannot go unpunished' as statement issued",
+  "Peter Crouch suffers painful fall on stage at Kasabian gig in front of thousands"
  ],
  "daily": {
-  "2026-12-19": 10
+  "2026-12-19": 11
  },
  "recent_players": [
-  [
-   "Marcus Rashford",
-   "2026-12-19T16:14:00.946278+03:00"
-  ],
   [
    "Thierry Henry",
    "2026-12-19T16:30:21.158143+03:00"
@@ -73,6 +71,10 @@
   [
    "Dominik Szoboszlai",
    "2026-12-19T22:00:36.824204+03:00"
+  ],
+  [
+   "Peter Crouch",
+   "2026-12-19T22:30:17.724938+03:00"
   ]
  ],
  "queue": [],
@@ -238,6 +240,12 @@
    "title": "Liverpool vs Spurs: Visitors level as James Maddison's clever finish cancels out Cody Gakpo's opener",
    "verdict": "rejected",
    "reason": "Mainly a match report, not about a player's personal life"
+  },
+  {
+   "time": "19 Dec 22:30",
+   "title": "Peter Crouch suffers painful fall on stage at Kasabian gig in front of thousands",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ]
 }
