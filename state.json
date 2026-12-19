@@ -59,7 +59,8 @@
   "Peter Crouch suffers painful fall on stage at Kasabian gig in front of thousands"
  ],
  "daily": {
-  "2026-12-19": 11
+  "2026-12-19": 11,
+  "2026-12-20": 1
  },
  "recent_players": [
   [
@@ -256,6 +257,17 @@
    "title": "Andoni Iraola pays tribute to Dominik Szoboszlai for what Liverpool captain did against Tottenham",
    "verdict": "rejected",
    "reason": "It's a match‑related tribute about illness, not personal lifestyle"
+  },
+  {
+   "time": "20 Dec 01:00",
+   "title": "Poll: Which legend had the best style back in the day? 😎",
+   "verdict": "POSTED",
+   "reason": ""
   }
- ]
+ ],
+ "extras": {
+  "polls": [
+   "2026-12-20T01:00:29.712609+03:00"
+  ]
+ }
 }
