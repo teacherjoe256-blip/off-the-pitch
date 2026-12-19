@@ -1,138 +1,850 @@
-# Players the bot watches. One player per line.
-# If a player has more than one spelling or name, separate them with |
-# The bot only posts a story when one of these names is in the headline.
+# Players the bot watches. One player per line, full name.
+# The bot also matches the surname alone (e.g. "Haaland") unless the surname
+# is an everyday word or very common (like Rice, James, Silva, Williams).
+# Accents don't matter: "Mbappe" also matches "Mbappé".
+# Extra nicknames go after a | e.g.  Vinicius Junior|Vini Jr
 # Lines starting with # are ignored. Add or remove names any time.
+# Clubs below are from the latest squads I know; players move, but the bot
+# matches names, not clubs, so it still works after transfers.
 
-# ---- Current stars (top 5 leagues) ----
-Haaland
-Mbappe|Mbappé
-Vinicius|Vini Jr
-Bellingham
-Lamine Yamal|Yamal
-Mohamed Salah|Salah
-Bukayo Saka|Saka
-Cole Palmer
-Phil Foden|Foden
-Harry Kane|Kane
+## ================= PREMIER LEAGUE =================
+# Arsenal
+Bukayo Saka
+Martin Odegaard
 Declan Rice
-Martin Odegaard|Ødegaard|Odegaard
-Gabriel Martinelli|Martinelli
-Florian Wirtz|Wirtz
-Jamal Musiala|Musiala
-Alexander Isak
-Gyokeres|Gyökeres
-Szoboszlai
-Mac Allister
-Virgil van Dijk|Van Dijk
-Trent Alexander-Arnold|Alexander-Arnold
-Kevin De Bruyne|De Bruyne
-Rodri
-Jack Grealish|Grealish
-Marcus Rashford|Rashford
-Bruno Fernandes
-Kobbie Mainoo|Mainoo
-Alejandro Garnacho|Garnacho
-Matheus Cunha
-Bryan Mbeumo|Mbeumo
-Rasmus Hojlund|Højlund|Hojlund
+William Saliba
+Gabriel Magalhaes
+Viktor Gyokeres
+Eberechi Eze
+Gabriel Martinelli
+David Raya
+Jurrien Timber
+Noni Madueke
+Myles Lewis-Skelly
+Ethan Nwaneri
+Kai Havertz
+Riccardo Calafiori
+Martin Zubimendi
+# Aston Villa
 Ollie Watkins
-Raphinha
-Pedri
-Gavi
-Lewandowski
-Frenkie de Jong
-Jude Bellingham
-Rodrygo
-Federico Valverde|Fede Valverde
-Arda Guler|Arda Güler
-Antoine Griezmann|Griezmann
-Julian Alvarez|Julián Álvarez
-Lautaro Martinez|Lautaro
-Rafael Leao|Leão|Leao
-Kvaratskhelia|Kvara
-Victor Osimhen|Osimhen
-Romelu Lukaku|Lukaku
-Paulo Dybala|Dybala
-Ousmane Dembele|Dembélé|Dembele
-Achraf Hakimi|Hakimi
-Donnarumma
-Joao Neves|João Neves
-Desire Doue|Désiré Doué
-Kylian
-Christian Pulisic|Pulisic
-Dusan Vlahovic|Vlahovic
-Kenan Yildiz|Yıldız
-Leroy Sane|Sané
-Thomas Muller|Thomas Müller
-Joshua Kimmich|Kimmich
-Michael Olise|Olise
-Jeremie Frimpong|Frimpong
-Victor Boniface|Boniface
-Jadon Sancho|Sancho
-Raheem Sterling
-Chido Obi
-Enzo Fernandez|Enzo Fernández
-Moises Caicedo|Caicedo
-Nicolas Jackson
-Marc Cucurella|Cucurella
-Joao Pedro|João Pedro
-Estevao|Estêvão
-Bruno Guimaraes|Guimarães
-Antony
+Emiliano Martinez|Dibu Martinez
+Morgan Rogers
+Youri Tielemans
+John McGinn
+Boubacar Kamara
+Amadou Onana
+Ezri Konsa
+Pau Torres
+# Bournemouth
+Antoine Semenyo
+Justin Kluivert
+Evanilson
+Marcos Senesi
+Alex Scott
+# Brentford
+Igor Thiago
+Mikkel Damsgaard
+Kevin Schade
+Nathan Collins
+Keane Lewis-Potter
+# Brighton
+Kaoru Mitoma
+Danny Welbeck
+Carlos Baleba
+Yankuba Minteh
+Jan Paul van Hecke
+Georginio Rutter
+Lewis Dunk
+# Burnley
+Kyle Walker
+Zian Flemming
+Lyle Foster
+Martin Dubravka
+# Chelsea
+Cole Palmer
+Enzo Fernandez
+Moises Caicedo
+Reece James
+Joao Pedro
+Estevao
+Pedro Neto
+Marc Cucurella
+Robert Sanchez
+Liam Delap
+Jamie Gittens
+Levi Colwill
+Alejandro Garnacho
+Wesley Fofana
+# Crystal Palace
+Jean-Philippe Mateta
+Ismaila Sarr
+Adam Wharton
+Dean Henderson
+Daniel Munoz
+Yeremy Pino
+# Everton
+Jordan Pickford
+Jack Grealish
+Iliman Ndiaye
+James Garner
+Kiernan Dewsbury-Hall
+Thierno Barry
+Idrissa Gueye
+# Fulham
+Raul Jimenez
+Alex Iwobi
+Andreas Pereira
+Emile Smith Rowe
+Bernd Leno
+Calvin Bassey
+# Leeds
+Dominic Calvert-Lewin
+Noah Okafor
+Daniel James
+Ethan Ampadu
+Lucas Perri
+Brenden Aaronson
+# Liverpool
+Mohamed Salah
+Virgil van Dijk
+Florian Wirtz
+Alexander Isak
+Dominik Szoboszlai
+Alexis Mac Allister
+Ryan Gravenberch
+Hugo Ekitike
+Alisson Becker
+Cody Gakpo
+Ibrahima Konate
+Jeremie Frimpong
+Milos Kerkez
+Federico Chiesa
+Curtis Jones
+Conor Bradley
+Giorgi Mamardashvili
+# Manchester City
+Erling Haaland
+Phil Foden
+Rodri
+Omar Marmoush
+Rayan Cherki
+Bernardo Silva
+Josko Gvardiol
+Ruben Dias
+Jeremy Doku
+Tijjani Reijnders
+Gianluigi Donnarumma|Gigio Donnarumma
+Savinho
+Nico O'Reilly
+Matheus Nunes
+John Stones
+# Manchester United
+Bruno Fernandes
+Bryan Mbeumo
+Matheus Cunha
+Benjamin Sesko
+Kobbie Mainoo
+Amad Diallo
+Lisandro Martinez
+Matthijs de Ligt
+Harry Maguire
 Casemiro
-Andre Onana|Onana
-Jordan Pickford|Pickford
-Aaron Ramsdale|Ramsdale
+Senne Lammens
+Mason Mount
+Diogo Dalot
+Leny Yoro
+Patrick Dorgu
+# Newcastle
+Bruno Guimaraes
+Anthony Gordon
+Nick Woltemade
+Sandro Tonali
+Kieran Trippier
+Nick Pope
+Joelinton
+Harvey Barnes
+Yoane Wissa
+Tino Livramento
+Sven Botman
+# Nottingham Forest
+Morgan Gibbs-White
+Chris Wood
+Murillo
+Elliot Anderson
+Callum Hudson-Odoi
+Matz Sels
+Neco Williams
+Dan Ndoye
+Omari Hutchinson
+# Sunderland
+Granit Xhaka
+Enzo Le Fee
+Habib Diarra
+Wilson Isidor
+Chemsdine Talbi
+Simon Adingra
+Bertrand Traore
+# Tottenham
+Mohammed Kudus
+Dominic Solanke
+Micky van de Ven
+Cristian Romero|Cuti Romero
+Xavi Simons
+Pedro Porro
+James Maddison
+Dejan Kulusevski
+Guglielmo Vicario
+Rodrigo Bentancur
+Richarlison
+Pape Matar Sarr
+Archie Gray
+Lucas Bergvall
+Randal Kolo Muani
+Joao Palhinha
+Mathys Tel
+# West Ham
 Jarrod Bowen
-Eberechi Eze|Eze
-Ivan Toney|Toney
-Son Heung-min|Heung-min Son
+Lucas Paqueta
+Crysencio Summerville
+Niclas Fullkrug
+Alphonse Areola
+Tomas Soucek
+Aaron Wan-Bissaka
+Mateus Fernandes
+Callum Wilson
+# Wolves
+Jorgen Strand Larsen
+Joao Gomes
+Hwang Hee-chan|Hwang
+Jose Sa
+Rodrigo Gomes
 
-# ---- Global icons (outside the top 5 leagues but huge online) ----
+## ================= LA LIGA =================
+# Real Madrid
+Kylian Mbappe
+Vinicius Junior|Vini Jr|Vinicius Jr
+Jude Bellingham
+Federico Valverde|Fede Valverde
+Thibaut Courtois
+Arda Guler
+Rodrygo
+Aurelien Tchouameni
+Eduardo Camavinga
+Dean Huijsen
+Trent Alexander-Arnold
+Antonio Rudiger
+Dani Carvajal
+Eder Militao
+Franco Mastantuono
+Brahim Diaz
+Alvaro Carreras
+Endrick
+# Barcelona
+Lamine Yamal
+Pedri
+Raphinha
+Robert Lewandowski
+Gavi
+Frenkie de Jong
+Pau Cubarsi
+Joan Garcia
+Marc-Andre ter Stegen
+Ronald Araujo
+Jules Kounde
+Alejandro Balde
+Dani Olmo
+Ferran Torres
+Fermin Lopez
+Marcus Rashford
+Wojciech Szczesny
+# Atletico Madrid
+Antoine Griezmann
+Julian Alvarez
+Jan Oblak
+Alexander Sorloth
+Koke
+Pablo Barrios
+Giuliano Simeone
+Marcos Llorente
+Conor Gallagher
+Thiago Almada
+Alex Baena
+Robin Le Normand
+Johnny Cardoso
+David Hancko
+# Athletic Club
+Nico Williams
+Inaki Williams
+Oihan Sancet
+Unai Simon
+Dani Vivian
+# Villarreal
+Gerard Moreno
+Ayoze Perez
+Georges Mikautadze
+Nicolas Pepe
+Tajon Buchanan
+Alberto Moleiro
+# Real Betis
+Isco
+Antony
+Giovani Lo Celso
+Cucho Hernandez
+Abde Ezzalzouli
+Sofyan Amrabat
+Hector Bellerin
+# Real Sociedad
+Mikel Oyarzabal
+Takefusa Kubo
+Brais Mendez
+Alex Remiro
+# Sevilla
+Isaac Romero
+Ruben Vargas
+Alexis Sanchez
+Djibril Sow
+# Valencia
+Jose Luis Gaya
+Hugo Duro
+Javi Guerra
+# Celta Vigo
+Iago Aspas
+Borja Iglesias
+# Osasuna
+Ante Budimir
+Aimar Oroz
+# Girona
+Viktor Tsygankov
+Arnaut Danjuma
+Axel Witsel
+# Mallorca
+Vedat Muriqi
+Sergi Darder
+# Rayo Vallecano
+Isi Palazon
+Jorge de Frutos
+# Getafe
+Mauro Arambarri
+Borja Mayoral
+# Espanyol
+Javi Puado
+# Alaves
+Lucas Boye
+# Levante
+Ivan Romero
+# Elche
+Rafa Mir
+Andre Silva
+# Real Oviedo
+Santi Cazorla
+Salomon Rondon
+
+## ================= SERIE A =================
+# Inter
+Lautaro Martinez|Lautaro
+Marcus Thuram
+Nicolo Barella
+Hakan Calhanoglu
+Alessandro Bastoni
+Federico Dimarco
+Denzel Dumfries
+Yann Sommer
+Henrikh Mkhitaryan
+Ange-Yoan Bonny
+Pio Esposito
+# AC Milan
+Rafael Leao
+Luka Modric
+Christian Pulisic
+Mike Maignan
+Adrien Rabiot
+Youssouf Fofana
+Santiago Gimenez
+Christopher Nkunku
+Ruben Loftus-Cheek
+Fikayo Tomori
+# Juventus
+Dusan Vlahovic
+Kenan Yildiz
+Jonathan David
+Lois Openda
+Teun Koopmeiners
+Francisco Conceicao
+Weston McKennie
+Manuel Locatelli
+Gleison Bremer
+Khephren Thuram
+Andrea Cambiaso
+Edon Zhegrova
+# Napoli
+Kevin De Bruyne
+Scott McTominay
+Romelu Lukaku
+Rasmus Hojlund
+Stanislav Lobotka
+Andre-Frank Zambo Anguissa
+Giovanni Di Lorenzo
+Matteo Politano
+David Neres
+Noa Lang
+# Atalanta
+Ademola Lookman
+Charles De Ketelaere
+Gianluca Scamacca
+Marten de Roon
+Nikola Krstovic
+Kamaldeen Sulemana
+# Roma
+Paulo Dybala
+Lorenzo Pellegrini
+Bryan Cristante
+Mile Svilar
+Evan Ferguson
+Matias Soule
+Artem Dovbyk
+Manu Kone
+Evan Ndicka
+Leon Bailey
+# Lazio
+Mattia Zaccagni
+Taty Castellanos
+Ivan Provedel
+Matteo Guendouzi
+Nicolo Rovella
+# Fiorentina
+Moise Kean
+David de Gea
+Albert Gudmundsson
+Edin Dzeko
+Robin Gosens
+# Bologna
+Riccardo Orsolini
+Santiago Castro
+Lewis Ferguson
+Ciro Immobile
+Federico Bernardeschi
+# Como
+Nico Paz
+Alvaro Morata
+Assane Diao
+Sergi Roberto
+# Torino
+Duvan Zapata
+Che Adams
+Giovanni Simeone
+# Udinese
+Keinan Davis
+Nicolo Zaniolo
+# Others in Serie A
+Domenico Berardi
+Andrea Pinamonti
+Nemanja Matic
+Armand Lauriente
+Jamie Vardy
+Juan Cuadrado
+Andrea Belotti
+Ruslan Malinovskyi
+Lameck Banda
+Zion Suzuki
+
+## ================= BUNDESLIGA =================
+# Bayern Munich
+Harry Kane
+Jamal Musiala
+Michael Olise
+Joshua Kimmich
+Manuel Neuer
+Luis Diaz
+Serge Gnabry
+Dayot Upamecano
+Jonathan Tah
+Alphonso Davies
+Konrad Laimer
+Aleksandar Pavlovic
+Leon Goretzka
+Nicolas Jackson
+Lennart Karl
+Kim Min-jae
+# Borussia Dortmund
+Serhou Guirassy
+Karim Adeyemi
+Julian Brandt
+Gregor Kobel
+Nico Schlotterbeck
+Jobe Bellingham
+Maximilian Beier
+Marcel Sabitzer
+Emre Can
+Felix Nmecha
+# Bayer Leverkusen
+Patrik Schick
+Alejandro Grimaldo
+Exequiel Palacios
+Malik Tillman
+Ibrahim Maza
+Christian Kofane
+Ernest Poku
+Edmond Tapsoba
+Robert Andrich
+# RB Leipzig
+Yan Diomande
+Christoph Baumgartner
+Peter Gulacsi
+Willi Orban
+Castello Lukeba
+David Raum
+Assan Ouedraogo
+# Eintracht Frankfurt
+Jonathan Burkardt
+Can Uzun
+Mario Gotze
+Ritsu Doan
+Kevin Trapp
+Hugo Larsson
+# VfB Stuttgart
+Deniz Undav
+Ermedin Demirovic
+Chris Fuhrich
+Angelo Stiller
+Jamie Leweling
+# Freiburg
+Vincenzo Grifo
+Noah Atubolu
+Matthias Ginter
+Johan Manzambi
+# Wolfsburg
+Mohamed Amoura
+Patrick Wimmer
+Maximilian Arnold
+# Borussia Monchengladbach
+Tim Kleindienst
+Franck Honorat
+Rocco Reitz
+Haris Tabakovic
+# Hoffenheim
+Andrej Kramaric
+Fisnik Asllani
+Oliver Baumann
+# Mainz
+Nadiem Amiri
+Paul Nebel
+Kaishu Sano
+# Union Berlin
+Rani Khedira
+# Werder Bremen
+Jens Stage
+Romano Schmid
+Marco Friedl
+# Hamburg
+Yussuf Poulsen
+Fabio Vieira
+# Cologne
+Said El Mala
+# Others in Bundesliga
+Andreas Hountondji
+Jackson Irvine
+Phillip Tietz
+
+## ================= LIGUE 1 =================
+# PSG
+Ousmane Dembele
+Khvicha Kvaratskhelia|Kvara
+Achraf Hakimi
+Vitinha
+Joao Neves
+Desire Doue
+Bradley Barcola
+Marquinhos
+Willian Pacho
+Nuno Mendes
+Fabian Ruiz
+Goncalo Ramos
+Warren Zaire-Emery
+Lucas Chevalier
+Lee Kang-in
+Senny Mayulu
+# Marseille
+Mason Greenwood
+Pierre-Emerick Aubameyang|Auba
+Geronimo Rulli
+Amine Gouiri
+Igor Paixao
+Pierre-Emile Hojbjerg
+Leonardo Balerdi
+Benjamin Pavard
+Matt O'Riley
+Timothy Weah
+# Monaco
+Ansu Fati
+Takumi Minamino
+Aleksandr Golovin
+Folarin Balogun
+Maghnes Akliouche
+Lamine Camara
+Denis Zakaria
+Paul Pogba
+Eric Dier
+Thilo Kehrer
+# Lille
+Hakon Arnar Haraldsson
+Olivier Giroud
+Hamza Igamane
+Benjamin Andre
+Osame Sahraoui
+# Lyon
+Corentin Tolisso
+Pavel Sulc
+Malick Fofana
+Ernest Nuamah
+Nicolas Tagliafico
+Moussa Niakhate
+# Lens
+Florian Thauvin
+Odsonne Edouard
+Wesley Said
+Adrien Thomasson
+# Nice
+Sofiane Diop
+Terem Moffi
+Jeremie Boga
+Tanguy Ndombele
+Jonathan Clauss
+# Rennes
+Ludovic Blas
+Esteban Lepaul
+Brice Samba
+Breel Embolo
+Sebastian Szymanski
+# Strasbourg
+Emanuel Emegha
+Joaquin Panichelli
+Julio Enciso
+Valentin Barco
+# Others in Ligue 1
+Yann Gboho
+Romain Del Castillo
+Lassine Sinayoko
+Mostafa Mohamed
+Francis Coquelin
+Anthony Lopes
+Bamba Dieng
+Moses Simon
+Habib Diallo
+Ilan Kebbal
+
+## ================= AFCON STARS (outside the clubs above) =================
+# Nigeria
+Victor Osimhen
+Wilfred Ndidi
+Samuel Chukwueze
+Stanley Nwabali
+Ola Aina
+Kelechi Iheanacho
+Akor Adams
+Victor Boniface
+Ahmed Musa
+# Senegal
+Sadio Mane
+Edouard Mendy
+Kalidou Koulibaly
+Pape Gueye
+# Egypt
+Mohamed Elneny
+Trezeguet
+Ahmed Hegazi
+Mohamed El Shenawy
+Emam Ashour
+# Morocco
+Yassine Bounou|Bono
+Hakim Ziyech
+Youssef En-Nesyri
+Noussair Mazraoui
+Azzedine Ounahi
+Bilal El Khannouss
+Ayoub El Kaabi
+Eliesse Ben Seghir
+Romain Saiss
+# Algeria
+Riyad Mahrez
+Ismael Bennacer
+Said Benrahma
+Rayan Ait-Nouri
+Houssem Aouar
+Baghdad Bounedjah
+# Ivory Coast
+Franck Kessie
+Sebastien Haller
+Wilfried Zaha
+Serge Aurier
+Seko Fofana
+Evan Guessand
+# Ghana
+Thomas Partey
+Jordan Ayew
+Andre Ayew
+Mohammed Salisu
+# Cameroon
+Andre Onana
+Vincent Aboubakar
+Eric Maxim Choupo-Moting|Choupo-Moting
+# Mali
+Yves Bissouma
+Amadou Haidara
+# DR Congo
+Chancel Mbemba
+Cedric Bakambu
+Arthur Masuaku
+# Guinea
+Naby Keita
+# Gabon
+Mario Lemina
+# Tunisia
+Hannibal Mejbri
+Ellyes Skhiri
+Youssef Msakni
+# South Africa
+Percy Tau
+Ronwen Williams
+Teboho Mokoena
+# Zambia
+Patson Daka
+Fashion Sakala
+# Tanzania
+Mbwana Samatta
+Simon Msuva
+# Kenya
+Michael Olunga
+Victor Wanyama
+# Uganda
+Denis Onyango
+Khalid Aucho
+Emmanuel Okwi
+Steven Mukwala
+Allan Okello
+Farouk Miya
+
+## ================= GLOBAL ICONS (Saudi, MLS, elsewhere) =================
 Cristiano Ronaldo|Ronaldo|CR7
-Lionel Messi|Messi
+Lionel Messi|Messi|Leo Messi
 Neymar
-Karim Benzema|Benzema
+Karim Benzema
 Sergio Ramos
+Son Heung-min|Heung-min Son
+N'Golo Kante
+Joao Felix
+Ivan Toney
+Theo Hernandez
+Kingsley Coman
+Aleksandar Mitrovic
+Fabinho
+Jordan Henderson
+Thomas Muller
+Rodrigo De Paul
+Jordi Alba
+Raheem Sterling
+Jadon Sancho
+Marco Reus
+Toni Kroos
+Thiago Silva
+Angel Di Maria
+Edinson Cavani
+Hugo Lloris
+Jesse Lingard
+Mario Balotelli
+Dele Alli
+Ben Chilwell
 
-# ---- Popular retired stars ----
-David Beckham|Beckham
+## ================= RETIRED LEGENDS =================
+David Beckham
 Ronaldinho
-Wayne Rooney|Rooney
-Zlatan|Ibrahimovic
-Kaka|Kaká
+Wayne Rooney
+Zlatan Ibrahimovic|Zlatan
+Kaka
 Thierry Henry
-Didier Drogba|Drogba
-Gerard Pique|Piqué|Pique
+Didier Drogba
+Gerard Pique
 Gareth Bale
-Sergio Aguero|Agüero|Aguero
-Luis Suarez|Suárez
-Paul Pogba|Pogba
-Mesut Ozil|Özil|Ozil
-Steven Gerrard|Gerrard
-Frank Lampard|Lampard
+Sergio Aguero|Kun Aguero
+Luis Suarez
+Mesut Ozil
+Steven Gerrard
+Frank Lampard
 John Terry
 Rio Ferdinand
-Peter Crouch|Crouchy
-Andres Iniesta|Iniesta
-Iker Casillas|Casillas
-Gianluigi Buffon|Buffon
-Francesco Totti|Totti
-Andrea Pirlo|Pirlo
-Paolo Maldini|Maldini
+Peter Crouch
+Andres Iniesta
+Iker Casillas
+Gianluigi Buffon
+Francesco Totti
+Andrea Pirlo
+Paolo Maldini
 Eden Hazard
-Jesse Lingard|Lingard
-Mario Balotelli|Balotelli
-Samuel Eto'o|Eto'o|Etoo
+Samuel Eto'o|Etoo
 Jay-Jay Okocha|Okocha
 Roberto Carlos
 Ronaldo Nazario|R9
 Marcelo
 Dani Alves
-Jamie Carragher|Carragher
+Jamie Carragher
 Gary Neville
 Micah Richards
-Thiago Silva
-Luka Modric|Modrić|Modric
-Toni Kroos|Kroos
-Marco Reus|Reus
+Zinedine Zidane|Zizou
+Rivaldo
+Cafu
+Luis Figo
+Fernando Torres
+David Villa
+Wesley Sneijder
+Arjen Robben
+Robin van Persie
+Patrice Evra
+Paul Scholes
+Ryan Giggs
+Michael Owen
+Alan Shearer
+Ian Wright
+Ashley Cole
+Joe Cole
+Dimitar Berbatov
+Carles Puyol
+Sergio Busquets
+Mats Hummels
+Bastian Schweinsteiger
+Philipp Lahm
+Miroslav Klose
+Alessandro Del Piero
+Fabio Cannavaro
+Daniele De Rossi
+Carlos Tevez
+Javier Mascherano
+David Silva
+Juan Mata
+Cesc Fabregas
+Raphael Varane
+Vincent Kompany
+Petr Cech
+Jack Wilshere
+Yaya Toure
+Kolo Toure
+Michael Essien
+Asamoah Gyan
+Sulley Muntari
+Emmanuel Adebayor
+Nwankwo Kanu
+George Weah
+John Obi Mikel|Mikel Obi|Obi Mikel
+Kevin-Prince Boateng
+El Hadji Diouf
+Frederic Kanoute
+Seydou Keita
+Benni McCarthy
+Steven Pienaar
+Clarence Seedorf
+Edgar Davids
+Robbie Keane
+Roy Keane
+Patrick Vieira
+Robert Pires
+Nemanja Vidic
+Theo Walcott
+Daniel Sturridge

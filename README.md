@@ -8,7 +8,7 @@ cars, birthdays...) to the Telegram channel **@offthepitchofficial**.
 - Each post: funny hook, picture, short summary, source name.
 
 ## Change things
-- **Players:** edit `players.txt` (one player per line).
+- **Players:** edit `players.txt` (about 730 players: top-5-league clubs, AFCON stars, icons, legends).
 - **Posts per day / channel:** top of `bot.py`.
 
 ## Secrets needed (Settings > Secrets and variables > Actions)

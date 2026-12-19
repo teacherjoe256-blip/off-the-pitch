@@ -22,6 +22,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 from pathlib import Path
 
 import feedparser
@@ -66,7 +67,16 @@ BLOCK = re.compile(
     r"\blive\b|how to watch|kick-off|on tv|player ratings|transfer news|"
     r"darts|boxing|wwe|ufc|cricket|rugby|tennis|golf|\bf1\b|nfl|nba|"
     r"died|death|dies|funeral|tragedy|arrested|court|charged|jailed|police|"
-    r"abuse|assault|suicide|cancer|drugs ban",
+    r"abuse|assault|suicide|cancer|drugs ban|legal action|lawsuit|\bsues?\b|surgery",
+    re.I)
+
+# Without AI, a story needs one of these in the HEADLINE to be posted
+TITLE_STRONG = re.compile(
+    r"instagram|tiktok|snapchat|social media|\bsnaps?\b|selfie|wife|girlfriend|"
+    r"fianc|\bwags?\b|wedding|engaged|birthday|holiday|vacation|beach|yacht|"
+    r"mansion|supercar|\bcar\b|lamborghini|ferrari|rolls[- ]royce|private jet|"
+    r"outfit|tattoo|haircut|unrecognisable|loved-up|christmas|santa|baby|"
+    r"family|party|lavish|luxury|pictured|dances|youtube|fans react|celebrity",
     re.I)
 
 HOOKS_FALLBACK = [
@@ -89,15 +99,49 @@ def log(*a):
     print(*a, flush=True)
 
 
+# Surnames that are everyday words, first names or shared by many people.
+# For these the bot needs the full name in the headline.
+NO_SURNAME_ALONE = set("""
+rice james white king young walker stones mount gray wood dunk pope can stage
+ache said terrier orban baku samba edouard andre anthony scott collins foster
+anderson rogers barry simon leon karl tomas arnold nicolas jackson smith cole
+williams jones taylor johnson davies brown wilson ferguson garner gordon
+barnes murphy henderson davis adams david gomes fernandes fernandez silva
+martinez diaz perez gomez lopez garcia sanchez rodriguez gonzalez torres
+moreno romero alvarez hernandez jimenez ramos pereira costa santos nunes
+ruiz neto pedro guerra castro paz lang mir dias duro sow tah raum sano kane
+mendes lopes simeone thuram fofana traore diallo sarr gueye camara keita
+diarra kone toure ayew cole keane mohamed musa muller neves vieira junior
+bailey hall palmer gallagher mendy dia boateng neville owen wright terry
+richards carlos cafu becker alba busquets silva villa mata hazard kompany
+lewis martin williams vivian gaya abdul ali ahmed hegazi ashour tau
+""".split())
+
+
+def plain(text):
+    """lower-case and remove accents, so 'Mbappé' == 'mbappe'."""
+    text = unicodedata.normalize("NFKD", text or "")
+    return "".join(ch for ch in text if not unicodedata.combining(ch)).lower()
+
+
 def load_players():
     players = []
     for line in (ROOT / "players.txt").read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if not line or line.startswith("#"):
             continue
-        names = [n.strip() for n in line.split("|") if n.strip()]
-        pat = re.compile(r"(?<![\w'])(" + "|".join(re.escape(n) for n in names) + r")(?![\w])", re.I)
-        players.append((names[0], pat))
+        names = [plain(n.strip()) for n in line.split("|") if n.strip()]
+        first = names[0]
+        parts = first.split()
+        if len(parts) > 1:
+            surname = parts[-1]
+            if len(surname) >= 4 and surname not in NO_SURNAME_ALONE:
+                names.append(surname)
+            # "Van Dijk", "De Bruyne", "Mac Allister", "El Kaabi" style surnames
+            if len(parts) > 2 and parts[-2] in {"van", "de", "di", "mac", "le", "el", "ben", "dos", "da", "ter", "del", "lo"}:
+                names.append(" ".join(parts[-2:]))
+        pat = re.compile(r"(?<![\w])(" + "|".join(re.escape(n) for n in set(names)) + r")(?![\w])")
+        players.append((line.split("|")[0].strip(), pat))
     return players
 
 
@@ -288,7 +332,7 @@ def main():
             summary = clean(e.get("summary"))
             if BLOCK.search(title):
                 continue
-            who = next((n for n, p in players if p.search(title)), None)
+            who = next((n for n, p in players if p.search(plain(title))), None)
             if not who:
                 continue
             score = 2 * len(LIFESTYLE.findall(title)) + len(LIFESTYLE.findall(summary))
@@ -321,7 +365,7 @@ def main():
                 continue
             hook, summary = ai.get("hook", "").strip(), ai.get("summary", "").strip()
         else:
-            if c["score"] < 2:
+            if not TITLE_STRONG.search(c["title"]):
                 continue  # without AI, only take clear lifestyle stories
             hook = HOOKS_FALLBACK[int(key_for(c["link"]), 16) % len(HOOKS_FALLBACK)]
             summary = c["summary"] or c["title"]
