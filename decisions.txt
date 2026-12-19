@@ -1,9 +1,9 @@
 What the bot decided recently (newest first)
 
-19 Dec 16:10  SKIPPED          Brazil striker Endrick wants to leave Real Madrid  (no AI available and not clearly lifestyle)
-19 Dec 16:10  SKIPPED          Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 yea  (no AI available and not clearly lifestyle)
-19 Dec 16:10  SKIPPED          Mauricio Pochettino reveals 'private' Marcus Rashford meeting after 3am nightclub visit  (no AI available and not clearly lifestyle)
-19 Dec 16:10  SKIPPED          Andoni Iraola makes 'difficult' Virgil van Dijk Liverpool injury admission before Tottenham clash  (no AI available and not clearly lifestyle)
+19 Dec 16:14  REJECTED         Brazil striker Endrick wants to leave Real Madrid  (Transfer news about playing time, not personal/lifestyle content)
+19 Dec 16:14  SAVED FOR LATER  Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 yea
+19 Dec 16:14  POSTED           Mauricio Pochettino reveals 'private' Marcus Rashford meeting after 3am nightclub visit
+19 Dec 16:14  REJECTED         Andoni Iraola makes 'difficult' Virgil van Dijk Liverpool injury admission before Tottenham clash  (Injury update, not personal lifestyle)
 19 Dec 16:10  REJECTED         Arsenal boss Mikel Arteta backs Man United to avoid relegation  (focuses on a manager and match context, not a player’s personal life)
 19 Dec 16:10  REJECTED         Andoni Iraola press conference RECAP - Virgil van Dijk, Ryan Gravenberch and Liverpool injury latest  (manager not player)
 19 Dec 16:10  REJECTED         Victoria Beckham shows off her very muscular arms in tailored waistcoat as she plugs her make-up brushes  (Partner not central to story)
