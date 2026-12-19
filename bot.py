@@ -313,6 +313,11 @@ def main():
         log(f"Already posted {posted_today} today. Done.")
         return
 
+    if not DRY_RUN and not os.environ.get("TELEGRAM_BOT_TOKEN"):
+        log("TELEGRAM_BOT_TOKEN secret is missing. Add it in GitHub > Settings > "
+            "Secrets and variables > Actions, then run again.")
+        sys.exit(1)
+
     players = load_players()
     candidates = []
     for feed_url, source in FEEDS.items():
@@ -373,7 +378,12 @@ def main():
                 summary = summary[:447].rsplit(" ", 1)[0] + "..."
         if not hook or not summary:
             continue
-        if send(big_img or c["image"], make_caption(hook, summary, c["source"])):
+        if not send(big_img or c["image"], make_caption(hook, summary, c["source"])):
+            # don't use the story up; try again next run
+            state["seen"].pop(key_for(c["link"]), None)
+            log("  Telegram refused the post. Is @OffThePitchBot an admin of the channel?")
+            break
+        else:
             posts += 1
             posted_today += 1
             state["posted_titles"].append(c["title"])
