@@ -18,3 +18,8 @@ cars, birthdays...) to the Telegram channel **@offthepitchofficial**.
 
 ## Run it now
 Actions tab > "Post to Off The Pitch" > Run workflow.
+
+## Extra posts
+- **Birthdays** (first run after 8am Kampala): players from `players.txt` born today, with real dates from Wikidata (`birthdays.json`).
+- **On this day** (first run after 2pm): a football moment from Wikipedia's "on this day", or a legend's birth/death anniversary (`legends.json`). Skipped if there's nothing real for the date.
+- **Fan polls**: when a run finds no new story, the bot posts a poll instead (max 3 a day, at least 3 hours apart).

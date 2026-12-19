@@ -394,6 +394,168 @@ def make_caption(hook, summary, source):
     return cap[:1024]
 
 
+
+# ------------------------------------------------------------------ extras
+BIRTHDAY_HOUR = 8          # birthday post at the first run after 8am Kampala
+ON_THIS_DAY_HOUR = 14      # "on this day" at the first run after 2pm
+MAX_POLLS_PER_DAY = 3
+POLL_GAP_HOURS = 3
+FOOTBALL_WORDS = re.compile(
+    r"football|soccer|fifa|uefa|world cup|premier league|champions league|"
+    r"european cup|ballon d'or|la liga|serie a|bundesliga|ligue 1|fa cup|"
+    r"africa cup of nations|afcon|copa am|euro 19|euro 20|footballer|"
+    r"manchester united|liverpool f|real madrid|barcelona|arsenal|chelsea|"
+    r"juventus|ac milan|bayern|paris saint", re.I)
+
+BIRTHDAY_LINES = [
+    "Cake, candles and probably a Rolex 🎁",
+    "Somebody check their Instagram stories tonight 👀",
+    "The group chat is about to go crazy 🥳",
+    "Another year richer, in every sense 💸",
+]
+
+
+def load_birthdays():
+    try:
+        return json.loads((ROOT / "birthdays.json").read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def send_text(text):
+    if DRY_RUN:
+        log("----- DRY RUN TEXT -----\n" + text + "\n------------------------")
+        return True
+    token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+    r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data={
+        "chat_id": CHANNEL, "text": text, "parse_mode": "HTML",
+        "disable_web_page_preview": "true"}, timeout=60)
+    if not r.ok:
+        log("  text post failed:", r.text[:300])
+    return r.ok
+
+
+def send_poll(question, options):
+    if DRY_RUN:
+        log("----- DRY RUN POLL -----", question, options)
+        return True
+    token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+    r = requests.post(f"https://api.telegram.org/bot{token}/sendPoll", data={
+        "chat_id": CHANNEL, "question": question, "is_anonymous": "true",
+        "options": json.dumps(options)}, timeout=60)
+    if not r.ok:
+        log("  poll failed:", r.text[:300])
+    return r.ok
+
+
+def birthday_post(now):
+    """Players on our list born on today's date (real dates from Wikidata)."""
+    md = now.strftime("%m-%d")
+    people = []
+    for name, info in load_birthdays().items():
+        born = info.get("born", "")
+        if born[5:] == md:
+            age = now.year - int(born[:4])
+            people.append((info.get("fame", 0), name, age))
+    if not people:
+        return None
+    people.sort(reverse=True)
+    people = people[:6]
+    lines = [f"🎂 <b>{html.escape(n)}</b> turns <b>{a}</b> today" for _, n, a in people]
+    head = "<b>🎉 Footballers' birthdays today!</b>" if len(people) > 1 else "<b>🎉 Birthday alert!</b>"
+    line = BIRTHDAY_LINES[now.toordinal() % len(BIRTHDAY_LINES)]
+    return f"{head}\n\n" + "\n".join(lines) + f"\n\n{line}\n\nDrop a 🎂 to wish them well!"
+
+
+def on_this_day_post(now):
+    """A real football moment from this date: a Wikipedia football event, or a
+    legend's birth or death anniversary (dates from Wikidata)."""
+    md = now.strftime("%m-%d")
+    # 1. Wikipedia's "on this day" events about football
+    url = f"https://en.wikipedia.org/api/rest_v1/feed/onthisday/all/{now:%m}/{now:%d}"
+    events = []
+    try:
+        data = requests.get(url, headers={"User-Agent": "OffThePitchBot/1.0 (github.com/teacherjoe256-blip/off-the-pitch)"},
+                            timeout=30).json()
+        for kind in ("selected", "events"):
+            for e in data.get(kind, []) or []:
+                text = e.get("text", "")
+                extra = " ".join(p.get("description", "") or "" for p in e.get("pages", []))
+                if FOOTBALL_WORDS.search(text + " " + extra) and not re.search(
+                        r"american football|nfl|super bowl|rugby|australian rules|gaelic|college football",
+                        text + " " + extra, re.I):
+                    events.append((e.get("year"), text))
+    except Exception as ex:
+        log("  on this day: could not read Wikipedia:", ex)
+    if events:
+        events.sort(key=lambda x: -(x[0] or 0))
+        year, text = events[now.toordinal() % len(events)]
+        prompt = f"""Rewrite this real football history fact as a short, fun Telegram post for
+the channel "Off The Pitch". Keep every fact exactly as given; do not add any
+new facts, names, numbers or details. 2 sentences max, 1-2 emojis.
+FACT: On this day in {year}: {text}
+Reply with JSON only: {{"post": "..."}}"""
+        ai = ask_groq(prompt)
+        body = (ai or {}).get("post") or f"{year}: {text}"
+        return f"<b>📅 On this day in {year}</b>\n\n{html.escape(body)}"
+    # 2. legends born or lost on this day
+    try:
+        legends = json.loads((ROOT / "legends.json").read_text(encoding="utf-8"))
+    except Exception:
+        legends = []
+    on_birthday_list = set(load_birthdays())
+    picks = []
+    for p in legends:
+        if p.get("died", "")[5:] == md:
+            picks.append((p["fame"] + 5, "died", p))
+        elif p.get("born", "")[5:] == md and p["name"] not in on_birthday_list:
+            picks.append((p["fame"], "born", p))
+    if not picks:
+        log("  on this day: nothing for today")
+        return None
+    picks.sort(key=lambda x: -x[0])
+    _, kind, p = picks[0]
+    name = html.escape(p["name"])
+    if kind == "died":
+        year = p["died"][:4]
+        return (f"<b>📅 On this day in {year}</b>\n\nThe football world lost <b>{name}</b>. "
+                f"Gone but never forgotten 🕊️\n\nDrop a 🙏 for a true legend.")
+    year = p["born"][:4]
+    if p.get("died"):
+        return (f"<b>📅 On this day in {year}</b>\n\nThe legendary <b>{name}</b> was born ⚽✨ "
+                f"\n\nWhat's your favourite memory of him? 👇")
+    age = now.year - int(year)
+    return (f"<b>📅 On this day in {year}</b>\n\nFootball icon <b>{name}</b> was born. "
+            f"He turns {age} today 🎂⚽\n\nDrop a 🎂 for the legend!")
+
+
+POLL_TEMPLATES = [
+    ("Who has the best drip? 👔🔥", "any"),
+    ("Whose garage of cars would you take? 🏎️", "any"),
+    ("Who would you swap lives with for a day? 💸", "any"),
+    ("Who would you invite to your birthday party? 🎉", "any"),
+    ("Who has the best hairstyle? 💇‍♂️", "any"),
+    ("Who's the funniest footballer on social media? 😂", "any"),
+    ("Who would you want as your neighbour? 🏡", "any"),
+    ("Who would win a FIFA/EA FC match between them? 🎮", "any"),
+    ("Which legend lived the best life off the pitch? 🌴", "legend"),
+    ("Which legend had the best style back in the day? 😎", "legend"),
+]
+
+
+def poll_post(now):
+    b = load_birthdays()
+    stars = [n for n, i in b.items() if i.get("fame", 0) >= 60 and int(i["born"][:4]) >= 1988]
+    legends = [n for n, i in b.items() if i.get("fame", 0) >= 70 and int(i["born"][:4]) < 1988]
+    if len(stars) < 4 or len(legends) < 4:
+        return None
+    import random
+    rnd = random.Random(now.strftime("%Y%m%d%H"))
+    question, pool = rnd.choice(POLL_TEMPLATES)
+    options = rnd.sample(legends if pool == "legend" else stars, 4)
+    return question, options
+
+
 # ------------------------------------------------------------------ main
 def main():
     now = dt.datetime.now(TZ)
@@ -488,6 +650,21 @@ def main():
     def can_post():
         return posts < MAX_POSTS_PER_RUN and posted_today < MAX_POSTS_PER_DAY
 
+    extras = state.setdefault("extras", {})
+    # daily specials: birthdays in the morning, "on this day" in the afternoon
+    if can_post() and now.hour >= BIRTHDAY_HOUR and extras.get("birthday") != today:
+        extras["birthday"] = today
+        text = birthday_post(now)
+        if text and send_text(text):
+            posts += 1; posted_today += 1; state["daily"][today] = posted_today
+            note("Birthday post", "POSTED")
+    if can_post() and now.hour >= ON_THIS_DAY_HOUR and extras.get("onthisday") != today:
+        extras["onthisday"] = today
+        text = on_this_day_post(now)
+        if text and send_text(text):
+            posts += 1; posted_today += 1; state["daily"][today] = posted_today
+            note("On this day post", "POSTED")
+
     # first, stories approved in earlier runs and saved for a quiet slot
     for item in list(queue):
         if not can_post():
@@ -550,6 +727,19 @@ def main():
             queue.append(item)
             note(c["title"], "saved for later")
             log("  saved for a later slot")
+
+    # nothing new to post: keep the channel alive with a fan poll
+    if posts == 0 and posted_today < MAX_POSTS_PER_DAY:
+        polls = extras.setdefault("polls", [])
+        polls[:] = [p for p in polls if p[:10] == today]
+        last = polls[-1] if polls else ""
+        gap_ok = not last or (now - dt.datetime.fromisoformat(last)).total_seconds() >= POLL_GAP_HOURS * 3600
+        if len(polls) < MAX_POLLS_PER_DAY and gap_ok:
+            p = poll_post(now)
+            if p and send_poll(*p):
+                polls.append(now.isoformat())
+                posts += 1; posted_today += 1; state["daily"][today] = posted_today
+                note("Poll: " + p[0], "POSTED")
 
     lines = [f"{d['time']}  {d['verdict'].upper():16} {d['title']}" + (f"  ({d['reason']})" if d['reason'] else "")
              for d in reversed(decisions)]
