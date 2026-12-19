@@ -15,7 +15,20 @@
   "8198a5dc5c89db3c": "2026-12-19T16:00:18.163997+03:00",
   "c332ed86878a9d40": "2026-12-19T16:00:18.163997+03:00",
   "07133b196e628a26": "2026-12-19T16:00:18.163997+03:00",
-  "e5eb2c7aff34334d": "2026-12-19T16:00:18.163997+03:00"
+  "e5eb2c7aff34334d": "2026-12-19T16:00:18.163997+03:00",
+  "e002bc09f54c03b0": "2026-12-19T16:10:33.947632+03:00",
+  "93e441656ca267d5": "2026-12-19T16:10:33.947632+03:00",
+  "32e1737201448724": "2026-12-19T16:10:33.947632+03:00",
+  "a5e8a1d69f852677": "2026-12-19T16:10:33.947632+03:00",
+  "f6b055f2ec76a664": "2026-12-19T16:10:33.947632+03:00",
+  "5fe9f76c3a712e0b": "2026-12-19T16:10:33.947632+03:00",
+  "2f96a04929574fc8": "2026-12-19T16:10:33.947632+03:00",
+  "374dcbc3f4f10ae2": "2026-12-19T16:10:33.947632+03:00",
+  "80b196e7d2ce8fa9": "2026-12-19T16:10:33.947632+03:00",
+  "58b10c10d23c2ff8": "2026-12-19T16:10:33.947632+03:00",
+  "0ebfe8b2db6bd006": "2026-12-19T16:10:33.947632+03:00",
+  "93ee89dd5b1fc143": "2026-12-19T16:10:33.947632+03:00",
+  "97949f39009a5f85": "2026-12-19T16:10:33.947632+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -41,5 +54,96 @@
    "Dominik Szoboszlai",
    "2026-12-19T15:50:43.069298+03:00"
   ]
+ ],
+ "queue": [
+  {
+   "title": "Dominik Szoboszlai's wife says 'an attack of this kind cannot go unpunished' as statement issued",
+   "who": "Dominik Szoboszlai",
+   "source": "Liverpool Echo",
+   "image": "https://i2-prod.liverpoolecho.co.uk/article31305020.ece/ALTERNATES/s1200d/0_borkabuzsik_1738531015_3559378593382787170_184180131.jpg",
+   "hook": "When a TV show goes too far, Borka Buzsik hits back with a fiery Instagram post! 🔥📱",
+   "summary": "Liverpool midfielder Dominik Szoboszlai’s wife Borka Buzsik slammed a Hungarian TV segment that accused her of using weight‑loss injections after giving birth. She posted on Instagram calling the claims body‑shaming and demanded accountability. Fans rallied behind her, praising her for speaking out.",
+   "found": "2026-12-19T16:10:33.947632+03:00"
+  }
+ ],
+ "decisions": [
+  {
+   "time": "19 Dec 16:10",
+   "title": "Fitness troubles, a 'bitter' Belgium farewell and facing the axe at Fenerbahce after four months: Romelu Lukaku's goal-laden career faces fi",
+   "verdict": "rejected",
+   "reason": "focuses on fitness, contract and club issues, not personal lifestyle"
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Liverpool star Ronald Araujo reveals he relied on sleeping pills before taking a break from football for mental health reasons - and opens u",
+   "verdict": "rejected",
+   "reason": "Mainly about mental health struggles, which counts as illness"
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Tottenham predicted team vs Liverpool - De Zerbi makes surprise Mateus Fernandes decision",
+   "verdict": "rejected",
+   "reason": "focuses on squad selection and tactics, not a player's personal life"
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Every word De Zerbi said on Cody Gakpo transfer hint, Mudryk, Richarlison and Williams-Barnett absence",
+   "verdict": "rejected",
+   "reason": "Article focuses on manager Roberto De Zerbi's press conference, not a player's personal life or lifestyle."
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Dominik Szoboszlai's wife says 'an attack of this kind cannot go unpunished' as statement issued",
+   "verdict": "saved for later",
+   "reason": ""
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Mikel Arteta drops Martin Odegaard contract bombshell and issues Bukayo Saka injury update",
+   "verdict": "rejected",
+   "reason": "Contract & injury update"
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Victoria Beckham shows off her very muscular arms in tailored waistcoat as she plugs her make-up brushes",
+   "verdict": "rejected",
+   "reason": "Partner not central to story"
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Andoni Iraola press conference RECAP - Virgil van Dijk, Ryan Gravenberch and Liverpool injury latest",
+   "verdict": "rejected",
+   "reason": "manager not player"
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Arsenal boss Mikel Arteta backs Man United to avoid relegation",
+   "verdict": "rejected",
+   "reason": "focuses on a manager and match context, not a player’s personal life"
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Andoni Iraola makes 'difficult' Virgil van Dijk Liverpool injury admission before Tottenham clash",
+   "verdict": "skipped",
+   "reason": "no AI available and not clearly lifestyle"
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Mauricio Pochettino reveals 'private' Marcus Rashford meeting after 3am nightclub visit",
+   "verdict": "skipped",
+   "reason": "no AI available and not clearly lifestyle"
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 yea",
+   "verdict": "skipped",
+   "reason": "no AI available and not clearly lifestyle"
+  },
+  {
+   "time": "19 Dec 16:10",
+   "title": "Brazil striker Endrick wants to leave Real Madrid",
+   "verdict": "skipped",
+   "reason": "no AI available and not clearly lifestyle"
+  }
  ]
 }
