@@ -1,0 +1,28 @@
+name: Post and pin announcement
+
+# Runs when announce.txt changes: posts it to the channel and pins it.
+on:
+  push:
+    paths: ["announce.txt"]
+
+permissions:
+  contents: write
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python tools/announce.py
+      - run: |
+          git config user.name "off-the-pitch-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add announce-result.txt
+          git diff --cached --quiet || (git commit -m "Announcement result" && git pull --rebase && git push)
