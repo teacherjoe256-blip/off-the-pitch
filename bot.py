@@ -233,7 +233,7 @@ def read_article(url):
                 break
     paras = [clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page, re.S)]
     paras = [p for p in paras if len(p) > 60 and "cookie" not in p.lower()]
-    return img, " ".join(paras)[:3500]
+    return img, " ".join(paras)[:1800]
 
 
 # ------------------------------------------------------------------ AI
@@ -298,6 +298,19 @@ def ask_groq(prompt):
         except Exception as ex:
             log("  groq error:", ex)
             continue
+        if r.status_code == 429:
+            wait = min(float(r.headers.get("retry-after", "15") or 15), 30)
+            log(f"  groq {model} busy, waiting {wait:.0f}s")
+            time.sleep(wait)
+            try:
+                r = requests.post("https://api.groq.com/openai/v1/chat/completions",
+                                  headers={"Authorization": f"Bearer {key}"},
+                                  json={"model": model, "temperature": 0.9,
+                                        "messages": [{"role": "user", "content": prompt}]},
+                                  timeout=90)
+            except Exception as ex:
+                log("  groq error:", ex)
+                continue
         if r.status_code != 200:
             log(f"  groq {model} returned {r.status_code}: {r.text[:200]}")
             continue  # model retired or busy: try the next one
@@ -499,6 +512,8 @@ def main():
             continue
         log(f"Checking [{c['source']}] {c['title'][:100]}")
         big_img, body = read_article(c["link"])
+        if ai_checks:
+            time.sleep(4)
         ai_checks += 1
         ai = ask_ai(c["title"], c["summary"], body, known[-40:])
         if ai is not None:
@@ -508,6 +523,12 @@ def main():
                 continue
             hook, summary = ai.get("hook", "").strip(), ai.get("summary", "").strip()
         else:
+            if os.environ.get("GROQ_API_KEY", "").strip() or os.environ.get("GEMINI_API_KEY", "").strip():
+                # AI is set up but busy right now: try this story again next run
+                state["seen"].pop(key_for(c["link"]), None)
+                note(c["title"], "kept for next run", "AI busy")
+                log("  AI busy; stopping here and keeping the rest for next run")
+                break
             if not TITLE_STRONG.search(c["title"]):
                 note(c["title"], "skipped", "no AI available and not clearly lifestyle")
                 continue

@@ -24,11 +24,7 @@
   "5fe9f76c3a712e0b": "2026-12-19T16:10:33.947632+03:00",
   "2f96a04929574fc8": "2026-12-19T16:10:33.947632+03:00",
   "374dcbc3f4f10ae2": "2026-12-19T16:10:33.947632+03:00",
-  "80b196e7d2ce8fa9": "2026-12-19T16:10:33.947632+03:00",
-  "58b10c10d23c2ff8": "2026-12-19T16:10:33.947632+03:00",
-  "0ebfe8b2db6bd006": "2026-12-19T16:10:33.947632+03:00",
-  "93ee89dd5b1fc143": "2026-12-19T16:10:33.947632+03:00",
-  "97949f39009a5f85": "2026-12-19T16:10:33.947632+03:00"
+  "80b196e7d2ce8fa9": "2026-12-19T16:10:33.947632+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -120,30 +116,6 @@
    "title": "Arsenal boss Mikel Arteta backs Man United to avoid relegation",
    "verdict": "rejected",
    "reason": "focuses on a manager and match context, not a player’s personal life"
-  },
-  {
-   "time": "19 Dec 16:10",
-   "title": "Andoni Iraola makes 'difficult' Virgil van Dijk Liverpool injury admission before Tottenham clash",
-   "verdict": "skipped",
-   "reason": "no AI available and not clearly lifestyle"
-  },
-  {
-   "time": "19 Dec 16:10",
-   "title": "Mauricio Pochettino reveals 'private' Marcus Rashford meeting after 3am nightclub visit",
-   "verdict": "skipped",
-   "reason": "no AI available and not clearly lifestyle"
-  },
-  {
-   "time": "19 Dec 16:10",
-   "title": "Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 yea",
-   "verdict": "skipped",
-   "reason": "no AI available and not clearly lifestyle"
-  },
-  {
-   "time": "19 Dec 16:10",
-   "title": "Brazil striker Endrick wants to leave Real Madrid",
-   "verdict": "skipped",
-   "reason": "no AI available and not clearly lifestyle"
   }
  ]
 }
