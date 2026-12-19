@@ -32,7 +32,9 @@ import requests
 # ------------------------------------------------------------------ settings
 CHANNEL = os.environ.get("CHANNEL", "@offthepitchofficial")
 MAX_POSTS_PER_DAY = int(os.environ.get("MAX_POSTS_PER_DAY", "48"))
-MAX_AI_CHECKS_PER_RUN = 6          # stories the AI looks at per run
+MAX_AI_CHECKS_PER_RUN = 15         # stories the AI looks at per run
+MAX_QUEUE = 8                      # approved stories saved for later slots
+QUEUE_MAX_AGE_HOURS = 24
 SAME_PLAYER_GAP_HOURS = 6          # no same player twice within this time
 MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "1"))
 QUIET_START, QUIET_END = 0, 0          # no quiet hours: posts day and night
@@ -81,7 +83,10 @@ LIFESTYLE = re.compile(
     r"lamborghini|ferrari|rolls[- ]royce|bugatti|mercedes|private jet|watch|"
     r"outfit|fashion|tattoo|haircut|hairstyle|unrecognisable|loved-up|stuns|glam|"
     r"christmas|santa|baby|newborn|son\b|daughter|family|kids|party|dinner|"
-    r"restaurant|music video|rapper|singer|celebrity|lavish|luxury|pictured",
+    r"restaurant|music video|rapper|singer|celebrity|lavish|luxury|pictured|"
+    r"charity|donat|foodbank|hospital visit|surprise|celebrat|funny|hilarious|"
+    r"viral|banter|prank|danc|joke|laugh|emotional|tribute|opens up|podcast|"
+    r"interview|gaming|fifa|ea fc|meets|fan |fans|gift|present|wears|shirt",
     re.I)
 
 # Stories about these things are NOT what the channel is about
@@ -247,12 +252,16 @@ HEADLINE: {title}
 FEED SUMMARY: {summary}
 ARTICLE TEXT: {body}
 
-1. Decide if it fits the channel. It fits ONLY if it is mainly about a famous
-   footballer's (or a famous retired footballer's) personal life, lifestyle or
-   social media. It does NOT fit if it is mainly about matches, tactics,
-   transfers, contracts, injuries, managers, crime, court cases, illness,
-   death or abuse. Stories about a footballer's partner, children or family
-   fit if the footballer is part of the story.
+1. Decide if it fits the channel. It fits if it is mainly about a famous
+   footballer (or famous retired footballer) as a PERSON rather than a
+   player: personal life, lifestyle, social media posts, partners and family,
+   fashion, cars, homes, holidays, birthdays, celebrations, charity visits,
+   funny or viral moments, banter, light-hearted interview or press-conference
+   moments, music, gaming, gifts and fan interactions. Stories about a
+   footballer's partner, children or family fit if the footballer is part of
+   the story. It does NOT fit if it is mainly a match report, tactics,
+   transfer or contract news, injury news, about a manager, or about crime,
+   court cases, illness, death or abuse.
 2. If it fits, write:
    - "hook": ONE short funny line with 1-2 emojis about THIS story, that makes
      people want to read. Playful banter, never mean, never sexual.
@@ -267,7 +276,7 @@ ARTICLE TEXT: {body}
 {done}
 
 Reply with JSON only, no other text:
-{{"fits": true or false, "hook": "...", "summary": "..."}}"""
+{{"fits": true or false, "reason": "a few words why", "hook": "...", "summary": "..."}}"""
 
 
 def parse_json(text):
@@ -434,56 +443,99 @@ def main():
     posts = 0
     ai_checks = 0
     recent = state.setdefault("recent_players", [])
+    queue = state.setdefault("queue", [])
+    decisions = state.setdefault("decisions", [])
     gap_start = (now - dt.timedelta(hours=SAME_PLAYER_GAP_HOURS)).isoformat()
     recent[:] = [r for r in recent if r[1] >= gap_start]
-    for c in candidates:
-        if posts >= MAX_POSTS_PER_RUN or posted_today >= MAX_POSTS_PER_DAY:
+    q_start = (now - dt.timedelta(hours=QUEUE_MAX_AGE_HOURS)).isoformat()
+    queue[:] = [q for q in queue if q["found"] >= q_start]
+
+    def note(title, verdict, reason=""):
+        decisions.append({"time": now.strftime("%d %b %H:%M"), "title": title[:140],
+                          "verdict": verdict, "reason": reason[:120]})
+        del decisions[:-80]
+
+    def player_free(who):
+        return not any(r[0] == who for r in recent)
+
+    def publish(item):
+        nonlocal posts, posted_today
+        if not send(item["image"], make_caption(item["hook"], item["summary"], item["source"])):
+            log("  Telegram refused the post. Is @OffThePitchBot an admin of the channel?")
+            return False
+        posts += 1
+        posted_today += 1
+        state["posted_titles"].append(item["title"])
+        recent.append([item["who"], now.isoformat()])
+        state["daily"][today] = posted_today
+        note(item["title"], "POSTED")
+        log("  POSTED:", item["title"][:90])
+        return True
+
+    def can_post():
+        return posts < MAX_POSTS_PER_RUN and posted_today < MAX_POSTS_PER_DAY
+
+    # first, stories approved in earlier runs and saved for a quiet slot
+    for item in list(queue):
+        if not can_post():
             break
+        if player_free(item["who"]):
+            queue.remove(item)
+            publish(item)
+
+    for c in candidates:
         if ai_checks >= MAX_AI_CHECKS_PER_RUN:
             break
-        if any(r[0] == c["who"] for r in recent):
-            continue  # posted this player recently; keep the story for later
+        if not can_post() and len(queue) >= MAX_QUEUE:
+            break
+        if not player_free(c["who"]) and can_post() and len(queue) >= MAX_QUEUE:
+            continue
         state["seen"][key_for(c["link"])] = now.isoformat()
         # skip the same story from another site
+        known = state["posted_titles"] + [q["title"] for q in queue]
         if any(difflib.SequenceMatcher(None, c["title"].lower(), t.lower()).ratio() > 0.55
-               for t in state["posted_titles"]):
-            log("  duplicate story, skipped:", c["title"][:80])
+               for t in known):
+            note(c["title"], "skipped", "same headline as an earlier story")
             continue
         log(f"Checking [{c['source']}] {c['title'][:100]}")
         big_img, body = read_article(c["link"])
         ai_checks += 1
-        already = [t for t in state["posted_titles"][-40:]]
-        ai = ask_ai(c["title"], c["summary"], body, already)
+        ai = ask_ai(c["title"], c["summary"], body, known[-40:])
         if ai is not None:
             if not ai.get("fits"):
-                log("  AI says it doesn't fit the channel, skipped")
+                note(c["title"], "rejected", str(ai.get("reason", "")))
+                log("  AI says no:", ai.get("reason", ""))
                 continue
             hook, summary = ai.get("hook", "").strip(), ai.get("summary", "").strip()
         else:
             if not TITLE_STRONG.search(c["title"]):
-                continue  # without AI, only take clear lifestyle stories
+                note(c["title"], "skipped", "no AI available and not clearly lifestyle")
+                continue
             hook = HOOKS_FALLBACK[int(key_for(c["link"]), 16) % len(HOOKS_FALLBACK)]
             summary = c["summary"] or c["title"]
             if len(summary) > 450:
                 summary = summary[:447].rsplit(" ", 1)[0] + "..."
         if not hook or not summary:
             continue
-        if not send(big_img or c["image"], make_caption(hook, summary, c["source"])):
-            # don't use the story up; try again next run
-            state["seen"].pop(key_for(c["link"]), None)
-            log("  Telegram refused the post. Is @OffThePitchBot an admin of the channel?")
-            break
-        else:
-            posts += 1
-            posted_today += 1
-            state["posted_titles"].append(c["title"])
-            recent.append([c["who"], now.isoformat()])
-            state["daily"][today] = posted_today
-            log("  POSTED")
-        time.sleep(3)
+        item = {"title": c["title"], "who": c["who"], "source": c["source"],
+                "image": big_img or c["image"], "hook": hook, "summary": summary,
+                "found": now.isoformat()}
+        if can_post() and player_free(c["who"]):
+            if not publish(item):
+                state["seen"].pop(key_for(c["link"]), None)  # try again next run
+                break
+            time.sleep(3)
+        elif len(queue) < MAX_QUEUE:
+            queue.append(item)
+            note(c["title"], "saved for later")
+            log("  saved for a later slot")
 
+    lines = [f"{d['time']}  {d['verdict'].upper():16} {d['title']}" + (f"  ({d['reason']})" if d['reason'] else "")
+             for d in reversed(decisions)]
+    (ROOT / "decisions.txt").write_text("What the bot decided recently (newest first)\n\n"
+                                        + "\n".join(lines) + "\n", encoding="utf-8")
     save_state(state)
-    log(f"Done. Posted {posts} now, {posted_today} today.")
+    log(f"Done. Posted {posts} now, {posted_today} today, {len(queue)} waiting.")
 
 
 def check_ai():
