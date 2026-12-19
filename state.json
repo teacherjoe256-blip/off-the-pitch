@@ -37,10 +37,11 @@
   "Cruz Beckham, 21, reveals he is on Tom Cruise's Christmas list as he receives coveted $140 coconut cake from the actor which he sends to his celebrity friends",
   "Wayne Rooney makes emergency dash to buy new clothes after losing 3st as he gives his lavish £20m Cheshire mansion a festive makeover",
   "Dominik Szoboszlai pays surprise visit to Kirkby foodbank as Liverpool star makes Christmas donation",
-  "Mauricio Pochettino reveals 'private' Marcus Rashford meeting after 3am nightclub visit"
+  "Mauricio Pochettino reveals 'private' Marcus Rashford meeting after 3am nightclub visit",
+  "Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 years on from his football retirement"
  ],
  "daily": {
-  "2026-12-19": 7
+  "2026-12-19": 8
  },
  "recent_players": [
   [
@@ -58,6 +59,10 @@
   [
    "Marcus Rashford",
    "2026-12-19T16:14:00.946278+03:00"
+  ],
+  [
+   "Thierry Henry",
+   "2026-12-19T16:30:21.158143+03:00"
   ]
  ],
  "queue": [
@@ -69,15 +74,6 @@
    "hook": "When a TV show goes too far, Borka Buzsik hits back with a fiery Instagram post! 🔥📱",
    "summary": "Liverpool midfielder Dominik Szoboszlai’s wife Borka Buzsik slammed a Hungarian TV segment that accused her of using weight‑loss injections after giving birth. She posted on Instagram calling the claims body‑shaming and demanded accountability. Fans rallied behind her, praising her for speaking out.",
    "found": "2026-12-19T16:10:33.947632+03:00"
-  },
-  {
-   "title": "Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 years on from his football retirement",
-   "who": "Thierry Henry",
-   "source": "Daily Mail",
-   "image": "https://i.dailymail.com/1s/2026/12/18/07/113161951-0-image-a-17_1797578313972.jpg",
-   "hook": "Thierry Henry’s got more abs than Arsenal’s defence! 💪😅",
-   "summary": "Arsenal legend Thierry Henry, 49, reveals he still trains twice a day, pushing past the pain barrier with hour‑long plank sessions. The former World Cup winner says the routine is his meditation and a way to avoid regrets. Fans are wowed by his relentless dedication as he nears his 50th birthday.",
-   "found": "2026-12-19T16:14:00.946278+03:00"
   }
  ],
  "decisions": [
@@ -158,6 +154,12 @@
    "title": "Brazil striker Endrick wants to leave Real Madrid",
    "verdict": "rejected",
    "reason": "Transfer news about playing time, not personal/lifestyle content"
+  },
+  {
+   "time": "19 Dec 16:30",
+   "title": "Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 yea",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ]
 }
