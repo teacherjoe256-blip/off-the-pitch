@@ -1,0 +1,138 @@
+# Players the bot watches. One player per line.
+# If a player has more than one spelling or name, separate them with |
+# The bot only posts a story when one of these names is in the headline.
+# Lines starting with # are ignored. Add or remove names any time.
+
+# ---- Current stars (top 5 leagues) ----
+Haaland
+Mbappe|Mbappé
+Vinicius|Vini Jr
+Bellingham
+Lamine Yamal|Yamal
+Mohamed Salah|Salah
+Bukayo Saka|Saka
+Cole Palmer
+Phil Foden|Foden
+Harry Kane|Kane
+Declan Rice
+Martin Odegaard|Ødegaard|Odegaard
+Gabriel Martinelli|Martinelli
+Florian Wirtz|Wirtz
+Jamal Musiala|Musiala
+Alexander Isak
+Gyokeres|Gyökeres
+Szoboszlai
+Mac Allister
+Virgil van Dijk|Van Dijk
+Trent Alexander-Arnold|Alexander-Arnold
+Kevin De Bruyne|De Bruyne
+Rodri
+Jack Grealish|Grealish
+Marcus Rashford|Rashford
+Bruno Fernandes
+Kobbie Mainoo|Mainoo
+Alejandro Garnacho|Garnacho
+Matheus Cunha
+Bryan Mbeumo|Mbeumo
+Rasmus Hojlund|Højlund|Hojlund
+Ollie Watkins
+Raphinha
+Pedri
+Gavi
+Lewandowski
+Frenkie de Jong
+Jude Bellingham
+Rodrygo
+Federico Valverde|Fede Valverde
+Arda Guler|Arda Güler
+Antoine Griezmann|Griezmann
+Julian Alvarez|Julián Álvarez
+Lautaro Martinez|Lautaro
+Rafael Leao|Leão|Leao
+Kvaratskhelia|Kvara
+Victor Osimhen|Osimhen
+Romelu Lukaku|Lukaku
+Paulo Dybala|Dybala
+Ousmane Dembele|Dembélé|Dembele
+Achraf Hakimi|Hakimi
+Donnarumma
+Joao Neves|João Neves
+Desire Doue|Désiré Doué
+Kylian
+Christian Pulisic|Pulisic
+Dusan Vlahovic|Vlahovic
+Kenan Yildiz|Yıldız
+Leroy Sane|Sané
+Thomas Muller|Thomas Müller
+Joshua Kimmich|Kimmich
+Michael Olise|Olise
+Jeremie Frimpong|Frimpong
+Victor Boniface|Boniface
+Jadon Sancho|Sancho
+Raheem Sterling
+Chido Obi
+Enzo Fernandez|Enzo Fernández
+Moises Caicedo|Caicedo
+Nicolas Jackson
+Marc Cucurella|Cucurella
+Joao Pedro|João Pedro
+Estevao|Estêvão
+Bruno Guimaraes|Guimarães
+Antony
+Casemiro
+Andre Onana|Onana
+Jordan Pickford|Pickford
+Aaron Ramsdale|Ramsdale
+Jarrod Bowen
+Eberechi Eze|Eze
+Ivan Toney|Toney
+Son Heung-min|Heung-min Son
+
+# ---- Global icons (outside the top 5 leagues but huge online) ----
+Cristiano Ronaldo|Ronaldo|CR7
+Lionel Messi|Messi
+Neymar
+Karim Benzema|Benzema
+Sergio Ramos
+
+# ---- Popular retired stars ----
+David Beckham|Beckham
+Ronaldinho
+Wayne Rooney|Rooney
+Zlatan|Ibrahimovic
+Kaka|Kaká
+Thierry Henry
+Didier Drogba|Drogba
+Gerard Pique|Piqué|Pique
+Gareth Bale
+Sergio Aguero|Agüero|Aguero
+Luis Suarez|Suárez
+Paul Pogba|Pogba
+Mesut Ozil|Özil|Ozil
+Steven Gerrard|Gerrard
+Frank Lampard|Lampard
+John Terry
+Rio Ferdinand
+Peter Crouch|Crouchy
+Andres Iniesta|Iniesta
+Iker Casillas|Casillas
+Gianluigi Buffon|Buffon
+Francesco Totti|Totti
+Andrea Pirlo|Pirlo
+Paolo Maldini|Maldini
+Eden Hazard
+Jesse Lingard|Lingard
+Mario Balotelli|Balotelli
+Samuel Eto'o|Eto'o|Etoo
+Jay-Jay Okocha|Okocha
+Roberto Carlos
+Ronaldo Nazario|R9
+Marcelo
+Dani Alves
+Jamie Carragher|Carragher
+Gary Neville
+Micah Richards
+Thiago Silva
+Luka Modric|Modrić|Modric
+Toni Kroos|Kroos
+Marco Reus|Reus

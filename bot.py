@@ -1,0 +1,349 @@
+"""
+Off The Pitch - Telegram channel auto-poster.
+
+Reads football news feeds, keeps only stories about famous players' lives
+off the pitch (social media posts, partners, holidays, cars, birthdays...),
+asks Gemini for a funny hook and a short summary, and posts them to the
+Telegram channel with the story's picture and the source site's name.
+
+Runs once and exits. GitHub Actions starts it every hour.
+
+Secrets (set in GitHub > Settings > Secrets and variables > Actions):
+  TELEGRAM_BOT_TOKEN   token from @BotFather
+  GEMINI_API_KEY       key from Google AI Studio (optional but recommended)
+"""
+
+import datetime as dt
+import difflib
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+from pathlib import Path
+
+import feedparser
+import requests
+
+# ------------------------------------------------------------------ settings
+CHANNEL = os.environ.get("CHANNEL", "@offthepitchofficial")
+MAX_POSTS_PER_DAY = int(os.environ.get("MAX_POSTS_PER_DAY", "12"))
+MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "1"))
+QUIET_START, QUIET_END = 0, 7          # no posts 00:00-06:59 Kampala time
+TZ = dt.timezone(dt.timedelta(hours=3))  # Africa/Kampala
+MAX_STORY_AGE_HOURS = 36
+DRY_RUN = os.environ.get("DRY_RUN") == "1"   # print instead of posting
+
+GEMINI_MODELS = [m for m in [os.environ.get("GEMINI_MODEL"),
+                 "gemini-3.5-flash-lite", "gemini-3.8-flash",
+                 "gemini-flash-lite-latest", "gemini-flash-latest"] if m]
+
+FEEDS = {
+    "https://www.dailymail.co.uk/sport/football/index.rss": "Daily Mail",
+    "https://www.dailystar.co.uk/sport/football/?service=rss": "Daily Star",
+    "https://www.thesun.co.uk/sport/football/feed/": "The Sun",
+    "https://www.mirror.co.uk/sport/football/?service=rss": "Mirror",
+    "https://www.independent.co.uk/sport/football/rss": "The Independent",
+}
+
+# Stories about these things are what the channel is about
+LIFESTYLE = re.compile(
+    r"instagram|tiktok|snapchat|social media|\binsta\b|selfie|\bsnaps?\b|"
+    r"\bposts?\b|posted|shares?\b|shared|took to|fans (react|go wild|spot|notice)|"
+    r"wife|girlfriend|boyfriend|partner|fianc|\bwags?\b|wedding|engaged|engagement|"
+    r"birthday|holiday|vacation|beach|yacht|mansion|house|home|supercar|"
+    r"lamborghini|ferrari|rolls[- ]royce|bugatti|mercedes|private jet|watch|"
+    r"outfit|fashion|tattoo|haircut|hairstyle|unrecognisable|loved-up|stuns|glam|"
+    r"christmas|santa|baby|newborn|son\b|daughter|family|kids|party|dinner|"
+    r"restaurant|music video|rapper|singer|celebrity|lavish|luxury|pictured",
+    re.I)
+
+# Stories about these things are NOT what the channel is about
+BLOCK = re.compile(
+    r"betting|free bets?|\bbet\b|predictions?|preview|\btips?\b|\bodds\b|"
+    r"\blive\b|how to watch|kick-off|on tv|player ratings|transfer news|"
+    r"darts|boxing|wwe|ufc|cricket|rugby|tennis|golf|\bf1\b|nfl|nba|"
+    r"died|death|dies|funeral|tragedy|arrested|court|charged|jailed|police|"
+    r"abuse|assault|suicide|cancer|drugs ban",
+    re.I)
+
+HOOKS_FALLBACK = [
+    "Life is good for some people 😮‍💨",
+    "Off the pitch, but still scoring 😏",
+    "The group chat is going to love this one 👀",
+    "Ballers gonna ball, even on their day off 💸",
+    "Football? Never heard of her 😂",
+    "Main character energy 🎬",
+]
+
+ROOT = Path(__file__).parent
+STATE_FILE = ROOT / "state.json"
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36"}
+
+
+# ------------------------------------------------------------------ helpers
+def log(*a):
+    print(*a, flush=True)
+
+
+def load_players():
+    players = []
+    for line in (ROOT / "players.txt").read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        names = [n.strip() for n in line.split("|") if n.strip()]
+        pat = re.compile(r"(?<![\w'])(" + "|".join(re.escape(n) for n in names) + r")(?![\w])", re.I)
+        players.append((names[0], pat))
+    return players
+
+
+def load_state():
+    if STATE_FILE.exists():
+        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    return {"seen": {}, "posted_titles": [], "daily": {}}
+
+
+def save_state(state):
+    cutoff = (dt.datetime.now(TZ) - dt.timedelta(days=7)).isoformat()
+    state["seen"] = {k: v for k, v in state["seen"].items() if v >= cutoff}
+    state["posted_titles"] = state["posted_titles"][-80:]
+    keep_days = sorted(state["daily"])[-7:]
+    state["daily"] = {d: state["daily"][d] for d in keep_days}
+    STATE_FILE.write_text(json.dumps(state, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def key_for(link):
+    return hashlib.sha1(link.split("?")[0].encode()).hexdigest()[:16]
+
+
+def clean(text):
+    text = re.sub(r"<[^>]+>", " ", text or "")
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def entry_image(e):
+    for k in ("media_content", "media_thumbnail"):
+        for m in e.get(k) or []:
+            if m.get("url"):
+                return m["url"]
+    for l in e.get("links", []):
+        if l.get("type", "").startswith("image"):
+            return l.get("href")
+    return None
+
+
+def entry_time(e):
+    for k in ("published_parsed", "updated_parsed"):
+        if e.get(k):
+            return dt.datetime.fromtimestamp(time.mktime(e[k]), dt.timezone.utc)
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def read_article(url):
+    """Get the big picture and the opening paragraphs of the article."""
+    try:
+        r = requests.get(url, headers=UA, timeout=25)
+        page = r.text
+    except Exception as ex:
+        log("  could not open article:", ex)
+        return None, ""
+    img = None
+    for tag in re.findall(r"<meta[^>]+>", page):
+        if re.search(r'(property|name)=["\'](og:image|twitter:image)["\']', tag):
+            m = re.search(r'content=["\']([^"\']+)', tag)
+            if m:
+                img = html.unescape(m.group(1))
+                break
+    paras = [clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page, re.S)]
+    paras = [p for p in paras if len(p) > 60 and "cookie" not in p.lower()]
+    return img, " ".join(paras)[:3500]
+
+
+# ------------------------------------------------------------------ AI
+def ask_gemini(title, summary, body):
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        return None
+    prompt = f"""You run a fun Telegram channel called "Off The Pitch" about famous
+footballers' lives away from football: their social media posts, stories,
+partners, holidays, cars, homes, fashion, families and celebrations.
+
+Here is a news story:
+HEADLINE: {title}
+FEED SUMMARY: {summary}
+ARTICLE TEXT: {body}
+
+1. Decide if it fits the channel. It fits ONLY if it is mainly about a famous
+   footballer's (or a famous retired footballer's) personal life, lifestyle or
+   social media. It does NOT fit if it is about matches, tactics, transfers,
+   contracts, injuries, managers, crime, court cases, illness, death or abuse.
+2. If it fits, write:
+   - "hook": ONE short funny line with 1-2 emojis that makes people want to
+     read. Playful banter, never mean, never about bodies or looks in a
+     sexual way.
+   - "summary": 2-4 short sentences in your own words (do not copy the
+     article's sentences), with the key details: who, what they posted or did,
+     and how fans reacted if mentioned. Max 450 characters. No links.
+
+Reply with JSON only: {{"fits": true/false, "hook": "...", "summary": "..."}}"""
+    body_json = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.9},
+    }
+    for model in GEMINI_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        try:
+            r = requests.post(url, headers={"x-goog-api-key": key}, json=body_json, timeout=60)
+        except Exception as ex:
+            log("  gemini error:", ex)
+            continue
+        if r.status_code == 404:
+            continue  # model name retired, try the next one
+        if r.status_code != 200:
+            log(f"  gemini {model} returned {r.status_code}: {r.text[:200]}")
+            continue
+        try:
+            text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            data = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
+            return data
+        except Exception as ex:
+            log("  could not read gemini reply:", ex)
+            return None
+    return None
+
+
+# ------------------------------------------------------------------ Telegram
+def send(photo, caption):
+    if DRY_RUN:
+        log("----- DRY RUN POST -----")
+        log("photo:", photo)
+        log(caption)
+        log("------------------------")
+        return True
+    token = os.environ["TELEGRAM_BOT_TOKEN"]
+    api = f"https://api.telegram.org/bot{token}"
+    if photo:
+        r = requests.post(f"{api}/sendPhoto", data={
+            "chat_id": CHANNEL, "photo": photo, "caption": caption, "parse_mode": "HTML"}, timeout=60)
+        if r.ok:
+            return True
+        log("  photo post failed, trying upload:", r.text[:200])
+        try:
+            img = requests.get(photo, headers=UA, timeout=30).content
+            r = requests.post(f"{api}/sendPhoto", data={
+                "chat_id": CHANNEL, "caption": caption, "parse_mode": "HTML"},
+                files={"photo": ("pic.jpg", img)}, timeout=60)
+            if r.ok:
+                return True
+            log("  upload failed:", r.text[:200])
+        except Exception as ex:
+            log("  upload failed:", ex)
+    r = requests.post(f"{api}/sendMessage", data={
+        "chat_id": CHANNEL, "text": caption, "parse_mode": "HTML"}, timeout=60)
+    if not r.ok:
+        log("  text post failed:", r.text[:300])
+    return r.ok
+
+
+def make_caption(hook, summary, source):
+    cap = (f"<b>{html.escape(hook, quote=False)}</b>\n\n{html.escape(summary, quote=False)}\n\n"
+           f"📰 Source: {html.escape(source, quote=False)}")
+    return cap[:1024]
+
+
+# ------------------------------------------------------------------ main
+def main():
+    now = dt.datetime.now(TZ)
+    today = now.date().isoformat()
+    state = load_state()
+    posted_today = state["daily"].get(today, 0)
+
+    if not DRY_RUN and QUIET_START <= now.hour < QUIET_END:
+        log("Quiet hours in Kampala, not posting now.")
+        return
+    if posted_today >= MAX_POSTS_PER_DAY:
+        log(f"Already posted {posted_today} today. Done.")
+        return
+
+    players = load_players()
+    candidates = []
+    for feed_url, source in FEEDS.items():
+        try:
+            feed = feedparser.parse(requests.get(feed_url, headers=UA, timeout=30).content)
+        except Exception as ex:
+            log("feed failed:", source, ex)
+            continue
+        for e in feed.entries:
+            title = clean(e.get("title"))
+            link = e.get("link", "")
+            if not title or not link or key_for(link) in state["seen"]:
+                continue
+            age = dt.datetime.now(dt.timezone.utc) - entry_time(e)
+            if age > dt.timedelta(hours=MAX_STORY_AGE_HOURS):
+                continue
+            summary = clean(e.get("summary"))
+            if BLOCK.search(title):
+                continue
+            who = next((n for n, p in players if p.search(title)), None)
+            if not who:
+                continue
+            score = 2 * len(LIFESTYLE.findall(title)) + len(LIFESTYLE.findall(summary))
+            if score == 0:
+                continue
+            candidates.append({"title": title, "link": link, "summary": summary,
+                               "source": source, "who": who, "score": score,
+                               "image": entry_image(e), "age": age})
+
+    # best first: most lifestyle-y, then newest
+    candidates.sort(key=lambda c: (-c["score"], c["age"]))
+    log(f"{len(candidates)} possible stories")
+
+    posts = 0
+    for c in candidates:
+        if posts >= MAX_POSTS_PER_RUN or posted_today >= MAX_POSTS_PER_DAY:
+            break
+        state["seen"][key_for(c["link"])] = now.isoformat()
+        # skip the same story from another site
+        if any(difflib.SequenceMatcher(None, c["title"].lower(), t.lower()).ratio() > 0.55
+               for t in state["posted_titles"]):
+            log("  duplicate story, skipped:", c["title"][:80])
+            continue
+        log(f"Checking [{c['source']}] {c['title'][:100]}")
+        big_img, body = read_article(c["link"])
+        ai = ask_gemini(c["title"], c["summary"], body)
+        if ai is not None:
+            if not ai.get("fits"):
+                log("  Gemini says it doesn't fit the channel, skipped")
+                continue
+            hook, summary = ai.get("hook", "").strip(), ai.get("summary", "").strip()
+        else:
+            if c["score"] < 2:
+                continue  # without AI, only take clear lifestyle stories
+            hook = HOOKS_FALLBACK[int(key_for(c["link"]), 16) % len(HOOKS_FALLBACK)]
+            summary = c["summary"] or c["title"]
+            if len(summary) > 450:
+                summary = summary[:447].rsplit(" ", 1)[0] + "..."
+        if not hook or not summary:
+            continue
+        if send(big_img or c["image"], make_caption(hook, summary, c["source"])):
+            posts += 1
+            posted_today += 1
+            state["posted_titles"].append(c["title"])
+            state["daily"][today] = posted_today
+            log("  POSTED")
+        time.sleep(3)
+
+    save_state(state)
+    log(f"Done. Posted {posts} now, {posted_today} today.")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except KeyError as ex:
+        log(f"Missing secret: {ex}. Add it in GitHub > Settings > Secrets and variables > Actions.")
+        sys.exit(1)
