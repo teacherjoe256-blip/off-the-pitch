@@ -1,0 +1,31 @@
+name: Check AI key
+
+# Runs when check-ai.txt changes. Tests the keys, posts nothing.
+on:
+  workflow_dispatch:
+  push:
+    paths: ["check-ai.txt"]
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install feedparser requests
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python bot.py --check-ai
+      - run: |
+          git config user.name "off-the-pitch-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add ai-check.txt
+          git diff --cached --quiet || (git commit -m "AI key check result" && git pull --rebase && git push)

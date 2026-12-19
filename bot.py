@@ -247,7 +247,7 @@ def parse_json(text):
 
 
 def ask_groq(prompt):
-    key = os.environ.get("GROQ_API_KEY")
+    key = os.environ.get("GROQ_API_KEY", "").strip()
     if not key:
         return None
     for model in GROQ_MODELS:
@@ -312,7 +312,7 @@ def send(photo, caption):
         log(caption)
         log("------------------------")
         return True
-    token = os.environ["TELEGRAM_BOT_TOKEN"]
+    token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
     api = f"https://api.telegram.org/bot{token}"
     if photo:
         r = requests.post(f"{api}/sendPhoto", data={
@@ -439,7 +439,33 @@ def main():
     log(f"Done. Posted {posts} now, {posted_today} today.")
 
 
+def check_ai():
+    """Test the AI keys without posting. Writes the result to ai-check.txt."""
+    out = [f"checked at {dt.datetime.now(TZ).isoformat()}"]
+    for name in ("TELEGRAM_BOT_TOKEN", "GROQ_API_KEY", "GEMINI_API_KEY"):
+        v = os.environ.get(name, "")
+        out.append(f"{name}: {'present, ' + str(len(v)) + ' characters' if v else 'MISSING'}"
+                   + (", has spaces/new lines around it" if v and v != v.strip() else ""))
+    key = os.environ.get("GROQ_API_KEY", "").strip()
+    if key:
+        for model in GROQ_MODELS:
+            try:
+                r = requests.post("https://api.groq.com/openai/v1/chat/completions",
+                                  headers={"Authorization": f"Bearer {key}"},
+                                  json={"model": model, "messages": [
+                                      {"role": "user", "content": "Reply with the word OK"}]},
+                                  timeout=60)
+                out.append(f"groq {model}: HTTP {r.status_code} {r.text[:300]}")
+            except Exception as ex:
+                out.append(f"groq {model}: error {ex}")
+    (ROOT / "ai-check.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
+    print("\n".join(out))
+
+
 if __name__ == "__main__":
+    if "--check-ai" in sys.argv:
+        check_ai()
+        sys.exit(0)
     try:
         main()
     except KeyError as ex:
