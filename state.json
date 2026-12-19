@@ -39,7 +39,8 @@
   "5f050727831d188d": "2026-12-19T21:00:19.968151+03:00",
   "bfe5fd7414759279": "2026-12-19T21:30:17.682189+03:00",
   "ea72cd2ff9a56d9a": "2026-12-19T21:30:17.682189+03:00",
-  "3e312b57d74fb423": "2026-12-19T21:30:17.682189+03:00"
+  "3e312b57d74fb423": "2026-12-19T21:30:17.682189+03:00",
+  "ea2601a9c33b50dd": "2026-12-19T22:00:36.824204+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -50,16 +51,13 @@
   "Dominik Szoboszlai pays surprise visit to Kirkby foodbank as Liverpool star makes Christmas donation",
   "Mauricio Pochettino reveals 'private' Marcus Rashford meeting after 3am nightclub visit",
   "Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 years on from his football retirement",
-  "Alejandro Garnacho Responds to Mauricio Pochettino’s Man Utd Comments"
+  "Alejandro Garnacho Responds to Mauricio Pochettino’s Man Utd Comments",
+  "Dominik Szoboszlai's wife says 'an attack of this kind cannot go unpunished' as statement issued"
  ],
  "daily": {
-  "2026-12-19": 9
+  "2026-12-19": 10
  },
  "recent_players": [
-  [
-   "Dominik Szoboszlai",
-   "2026-12-19T15:50:43.069298+03:00"
-  ],
   [
    "Marcus Rashford",
    "2026-12-19T16:14:00.946278+03:00"
@@ -71,19 +69,13 @@
   [
    "Alejandro Garnacho",
    "2026-12-19T21:30:17.682189+03:00"
+  ],
+  [
+   "Dominik Szoboszlai",
+   "2026-12-19T22:00:36.824204+03:00"
   ]
  ],
- "queue": [
-  {
-   "title": "Dominik Szoboszlai's wife says 'an attack of this kind cannot go unpunished' as statement issued",
-   "who": "Dominik Szoboszlai",
-   "source": "Liverpool Echo",
-   "image": "https://i2-prod.liverpoolecho.co.uk/article31305020.ece/ALTERNATES/s1200d/0_borkabuzsik_1738531015_3559378593382787170_184180131.jpg",
-   "hook": "When a TV show goes too far, Borka Buzsik hits back with a fiery Instagram post! 🔥📱",
-   "summary": "Liverpool midfielder Dominik Szoboszlai’s wife Borka Buzsik slammed a Hungarian TV segment that accused her of using weight‑loss injections after giving birth. She posted on Instagram calling the claims body‑shaming and demanded accountability. Fans rallied behind her, praising her for speaking out.",
-   "found": "2026-12-19T16:10:33.947632+03:00"
-  }
- ],
+ "queue": [],
  "decisions": [
   {
    "time": "19 Dec 16:10",
@@ -234,6 +226,18 @@
    "title": "Matheus Cunha makes admission on Man Utd team-mates - 'I can't look you in the eye'",
    "verdict": "rejected",
    "reason": "focuses on team dynamics, not personal lifestyle"
+  },
+  {
+   "time": "19 Dec 22:00",
+   "title": "Dominik Szoboszlai's wife says 'an attack of this kind cannot go unpunished' as statement issued",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "19 Dec 22:00",
+   "title": "Liverpool vs Spurs: Visitors level as James Maddison's clever finish cancels out Cody Gakpo's opener",
+   "verdict": "rejected",
+   "reason": "Mainly a match report, not about a player's personal life"
   }
  ]
 }
