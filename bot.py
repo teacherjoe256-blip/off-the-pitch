@@ -3,14 +3,15 @@ Off The Pitch - Telegram channel auto-poster.
 
 Reads football news feeds, keeps only stories about famous players' lives
 off the pitch (social media posts, partners, holidays, cars, birthdays...),
-asks Gemini for a funny hook and a short summary, and posts them to the
+asks an AI (Groq) for a funny hook and a short summary, and posts them to the
 Telegram channel with the story's picture and the source site's name.
 
 Runs once and exits. GitHub Actions starts it every hour.
 
 Secrets (set in GitHub > Settings > Secrets and variables > Actions):
   TELEGRAM_BOT_TOKEN   token from @BotFather
-  GEMINI_API_KEY       key from Google AI Studio (optional but recommended)
+  GROQ_API_KEY         key from console.groq.com (free; writes hooks + summaries)
+  GEMINI_API_KEY       optional backup AI
 """
 
 import datetime as dt
@@ -208,11 +209,13 @@ def read_article(url):
 
 
 # ------------------------------------------------------------------ AI
-def ask_gemini(title, summary, body):
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        return None
-    prompt = f"""You run a fun Telegram channel called "Off The Pitch" about famous
+GROQ_MODELS = [m for m in [os.environ.get("GROQ_MODEL"),
+               "openai/gpt-oss-120b", "llama-3.3-70b-versatile",
+               "openai/gpt-oss-20b", "llama-3.1-8b-instant"] if m]
+
+
+def build_prompt(title, summary, body):
+    return f"""You run a fun Telegram channel called "Off The Pitch" about famous
 footballers' lives away from football: their social media posts, stories,
 partners, holidays, cars, homes, fashion, families and celebrations.
 
@@ -223,17 +226,57 @@ ARTICLE TEXT: {body}
 
 1. Decide if it fits the channel. It fits ONLY if it is mainly about a famous
    footballer's (or a famous retired footballer's) personal life, lifestyle or
-   social media. It does NOT fit if it is about matches, tactics, transfers,
-   contracts, injuries, managers, crime, court cases, illness, death or abuse.
+   social media. It does NOT fit if it is mainly about matches, tactics,
+   transfers, contracts, injuries, managers, crime, court cases, illness,
+   death or abuse.
 2. If it fits, write:
-   - "hook": ONE short funny line with 1-2 emojis that makes people want to
-     read. Playful banter, never mean, never about bodies or looks in a
-     sexual way.
+   - "hook": ONE short funny line with 1-2 emojis about THIS story, that makes
+     people want to read. Playful banter, never mean, never sexual.
    - "summary": 2-4 short sentences in your own words (do not copy the
-     article's sentences), with the key details: who, what they posted or did,
-     and how fans reacted if mentioned. Max 450 characters. No links.
+     article's sentences). Always name the player in full in the first
+     sentence. Give the key details: who, what they posted or did, and how
+     fans reacted if mentioned. Max 450 characters. No links, no hashtags.
 
-Reply with JSON only: {{"fits": true/false, "hook": "...", "summary": "..."}}"""
+Reply with JSON only, no other text:
+{{"fits": true or false, "hook": "...", "summary": "..."}}"""
+
+
+def parse_json(text):
+    m = re.search(r"\{.*\}", text or "", re.S)
+    return json.loads(m.group(0)) if m else None
+
+
+def ask_groq(prompt):
+    key = os.environ.get("GROQ_API_KEY")
+    if not key:
+        return None
+    for model in GROQ_MODELS:
+        try:
+            r = requests.post("https://api.groq.com/openai/v1/chat/completions",
+                              headers={"Authorization": f"Bearer {key}"},
+                              json={"model": model, "temperature": 0.9,
+                                    "messages": [{"role": "user", "content": prompt}]},
+                              timeout=90)
+        except Exception as ex:
+            log("  groq error:", ex)
+            continue
+        if r.status_code != 200:
+            log(f"  groq {model} returned {r.status_code}: {r.text[:200]}")
+            continue  # model retired or busy: try the next one
+        try:
+            data = parse_json(r.json()["choices"][0]["message"]["content"])
+            if data is not None:
+                log(f"  (written by {model})")
+                return data
+        except Exception as ex:
+            log("  could not read groq reply:", ex)
+    return None
+
+
+def ask_gemini(prompt):
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        return None
     body_json = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.9},
@@ -245,19 +288,20 @@ Reply with JSON only: {{"fits": true/false, "hook": "...", "summary": "..."}}"""
         except Exception as ex:
             log("  gemini error:", ex)
             continue
-        if r.status_code == 404:
-            continue  # model name retired, try the next one
         if r.status_code != 200:
             log(f"  gemini {model} returned {r.status_code}: {r.text[:200]}")
             continue
         try:
-            text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-            data = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
-            return data
+            return parse_json(r.json()["candidates"][0]["content"]["parts"][0]["text"])
         except Exception as ex:
             log("  could not read gemini reply:", ex)
-            return None
     return None
+
+
+def ask_ai(title, summary, body):
+    """Groq first, Gemini as a backup. None means no AI is available."""
+    prompt = build_prompt(title, summary, body)
+    return ask_groq(prompt) or ask_gemini(prompt)
 
 
 # ------------------------------------------------------------------ Telegram
@@ -363,10 +407,10 @@ def main():
             continue
         log(f"Checking [{c['source']}] {c['title'][:100]}")
         big_img, body = read_article(c["link"])
-        ai = ask_gemini(c["title"], c["summary"], body)
+        ai = ask_ai(c["title"], c["summary"], body)
         if ai is not None:
             if not ai.get("fits"):
-                log("  Gemini says it doesn't fit the channel, skipped")
+                log("  AI says it doesn't fit the channel, skipped")
                 continue
             hook, summary = ai.get("hook", "").strip(), ai.get("summary", "").strip()
         else:
