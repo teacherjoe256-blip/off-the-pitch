@@ -31,9 +31,11 @@ import requests
 
 # ------------------------------------------------------------------ settings
 CHANNEL = os.environ.get("CHANNEL", "@offthepitchofficial")
-MAX_POSTS_PER_DAY = int(os.environ.get("MAX_POSTS_PER_DAY", "12"))
+MAX_POSTS_PER_DAY = int(os.environ.get("MAX_POSTS_PER_DAY", "48"))
+MAX_AI_CHECKS_PER_RUN = 6          # stories the AI looks at per run
+SAME_PLAYER_GAP_HOURS = 6          # no same player twice within this time
 MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "1"))
-QUIET_START, QUIET_END = 0, 7          # no posts 00:00-06:59 Kampala time
+QUIET_START, QUIET_END = 0, 0          # no quiet hours: posts day and night
 TZ = dt.timezone(dt.timedelta(hours=3))  # Africa/Kampala
 MAX_STORY_AGE_HOURS = 36
 DRY_RUN = os.environ.get("DRY_RUN") == "1"   # print instead of posting
@@ -43,11 +45,31 @@ GEMINI_MODELS = [m for m in [os.environ.get("GEMINI_MODEL"),
                  "gemini-flash-lite-latest", "gemini-flash-latest"] if m]
 
 FEEDS = {
+    # football news
     "https://www.dailymail.co.uk/sport/football/index.rss": "Daily Mail",
+    "https://www.dailymail.co.uk/sport/index.rss": "Daily Mail",
     "https://www.dailystar.co.uk/sport/football/?service=rss": "Daily Star",
     "https://www.thesun.co.uk/sport/football/feed/": "The Sun",
     "https://www.mirror.co.uk/sport/football/?service=rss": "Mirror",
     "https://www.independent.co.uk/sport/football/rss": "The Independent",
+    "https://www.standard.co.uk/sport/football/rss": "Evening Standard",
+    "https://metro.co.uk/sport/football/feed/": "Metro",
+    "https://www.express.co.uk/posts/rss/78/football": "Express",
+    "https://www.dailyrecord.co.uk/sport/football/?service=rss": "Daily Record",
+    "https://www.givemesport.com/feed/": "GiveMeSport",
+    "https://feeds.bbci.co.uk/sport/football/rss.xml": "BBC Sport",
+    "https://www.liverpoolecho.co.uk/sport/football/?service=rss": "Liverpool Echo",
+    "https://www.football.london/?service=rss": "Football.London",
+    "https://www.manchestereveningnews.co.uk/sport/football/?service=rss": "Manchester Evening News",
+    # Spain, Italy and beyond
+    "https://www.marca.com/en/rss/football.xml": "Marca",
+    "https://www.football-espana.net/feed": "Football Espana",
+    "https://football-italia.net/feed/": "Football Italia",
+    "https://kawowo.com/feed/": "Kawowo Sports",
+    # celebrity / showbiz desks (where WAG and lifestyle stories often land)
+    "https://www.dailymail.co.uk/tvshowbiz/index.rss": "Daily Mail",
+    "https://www.mirror.co.uk/3am/?service=rss": "Mirror",
+    "https://www.dailystar.co.uk/showbiz/?service=rss": "Daily Star",
 }
 
 # Stories about these things are what the channel is about
@@ -115,7 +137,8 @@ mendes lopes simeone thuram fofana traore diallo sarr gueye camara keita
 diarra kone toure ayew cole keane mohamed musa muller neves vieira junior
 bailey hall palmer gallagher mendy dia boateng neville owen wright terry
 richards carlos cafu becker alba busquets silva villa mata hazard kompany
-lewis martin williams vivian gaya abdul ali ahmed hegazi ashour tau
+lewis martin williams vivian larsson lorenzo maria paul roberto jesus
+angel luis jose juan gaya abdul ali ahmed hegazi ashour tau
 """.split())
 
 
@@ -213,7 +236,8 @@ GROQ_MODELS = [m for m in [os.environ.get("GROQ_MODEL"),
                "openai/gpt-oss-120b", "openai/gpt-oss-20b"] if m]
 
 
-def build_prompt(title, summary, body):
+def build_prompt(title, summary, body, already=()):
+    done = "\n".join("- " + t for t in already) or "- (none)"
     return f"""You run a fun Telegram channel called "Off The Pitch" about famous
 footballers' lives away from football: their social media posts, stories,
 partners, holidays, cars, homes, fashion, families and celebrations.
@@ -227,7 +251,8 @@ ARTICLE TEXT: {body}
    footballer's (or a famous retired footballer's) personal life, lifestyle or
    social media. It does NOT fit if it is mainly about matches, tactics,
    transfers, contracts, injuries, managers, crime, court cases, illness,
-   death or abuse.
+   death or abuse. Stories about a footballer's partner, children or family
+   fit if the footballer is part of the story.
 2. If it fits, write:
    - "hook": ONE short funny line with 1-2 emojis about THIS story, that makes
      people want to read. Playful banter, never mean, never sexual.
@@ -235,6 +260,11 @@ ARTICLE TEXT: {body}
      article's sentences). Always name the player in full in the first
      sentence. Give the key details: who, what they posted or did, and how
      fans reacted if mentioned. Max 450 characters. No links, no hashtags.
+
+3. These stories were ALREADY posted recently. If this news is about the same
+   event as any of them (even from a different site, with a different
+   headline), it does NOT fit:
+{done}
 
 Reply with JSON only, no other text:
 {{"fits": true or false, "hook": "...", "summary": "..."}}"""
@@ -297,9 +327,9 @@ def ask_gemini(prompt):
     return None
 
 
-def ask_ai(title, summary, body):
+def ask_ai(title, summary, body, already=()):
     """Groq first, Gemini as a backup. None means no AI is available."""
-    prompt = build_prompt(title, summary, body)
+    prompt = build_prompt(title, summary, body, already)
     return ask_groq(prompt) or ask_gemini(prompt)
 
 
@@ -392,12 +422,27 @@ def main():
 
     # best first: most lifestyle-y, then newest
     candidates.sort(key=lambda c: (-c["score"], c["age"]))
+    unique, titles = [], set()
+    for c in candidates:  # the same story often appears in two feeds
+        t = re.sub(r"[^a-z0-9]", "", plain(c["title"]))[:60]
+        if t not in titles:
+            titles.add(t)
+            unique.append(c)
+    candidates = unique
     log(f"{len(candidates)} possible stories")
 
     posts = 0
+    ai_checks = 0
+    recent = state.setdefault("recent_players", [])
+    gap_start = (now - dt.timedelta(hours=SAME_PLAYER_GAP_HOURS)).isoformat()
+    recent[:] = [r for r in recent if r[1] >= gap_start]
     for c in candidates:
         if posts >= MAX_POSTS_PER_RUN or posted_today >= MAX_POSTS_PER_DAY:
             break
+        if ai_checks >= MAX_AI_CHECKS_PER_RUN:
+            break
+        if any(r[0] == c["who"] for r in recent):
+            continue  # posted this player recently; keep the story for later
         state["seen"][key_for(c["link"])] = now.isoformat()
         # skip the same story from another site
         if any(difflib.SequenceMatcher(None, c["title"].lower(), t.lower()).ratio() > 0.55
@@ -406,7 +451,9 @@ def main():
             continue
         log(f"Checking [{c['source']}] {c['title'][:100]}")
         big_img, body = read_article(c["link"])
-        ai = ask_ai(c["title"], c["summary"], body)
+        ai_checks += 1
+        already = [t for t in state["posted_titles"][-40:]]
+        ai = ask_ai(c["title"], c["summary"], body, already)
         if ai is not None:
             if not ai.get("fits"):
                 log("  AI says it doesn't fit the channel, skipped")
@@ -430,6 +477,7 @@ def main():
             posts += 1
             posted_today += 1
             state["posted_titles"].append(c["title"])
+            recent.append([c["who"], now.isoformat()])
             state["daily"][today] = posted_today
             log("  POSTED")
         time.sleep(3)

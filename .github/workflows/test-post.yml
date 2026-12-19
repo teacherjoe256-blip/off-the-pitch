@@ -1,6 +1,6 @@
 name: Test posts
 
-# Runs when the file test-now.txt is changed. Posts up to 3 stories straight away.
+# Runs when the file test-now.txt is changed. Posts 1 story straight away.
 on:
   workflow_dispatch:
   push:
@@ -28,7 +28,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MAX_POSTS_PER_RUN: "3"
+          MAX_POSTS_PER_RUN: "1"
         run: python bot.py
       - name: Remember what was posted
         run: |
