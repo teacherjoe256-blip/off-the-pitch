@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+20 Dec 20:30  REJECTED         'Devastated David Beckham misses Brooklyn but there's 'always space at the Christmas table'  (duplicate of recent story)
 20 Dec 20:00  REJECTED         Bradley Barcola's biggest problem is masking obvious Liverpool progress  (focuses on on-field performance, not personal life)
 20 Dec 20:00  REJECTED         How do Everton fans go through this every week? Toffees lacked fight and were so easy to play through in 2-1 defeat by Nottingham Forest, wh  (Mainly a match report about Everton vs Nottingham Forest, not about a player's personal life.)
 20 Dec 19:30  POSTED           Tottenham star Richarlison accused of 'stalking model' as pregnant fiancee speaks out
