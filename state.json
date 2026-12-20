@@ -72,7 +72,10 @@
   "54d6e8674100e7f5": "2026-12-20T22:30:15.586358+03:00",
   "b0ac0cf71b3cf2f3": "2026-12-20T22:30:15.586358+03:00",
   "c5c4ba5587fcf514": "2026-12-20T23:00:17.497078+03:00",
-  "723b4868968e4d89": "2026-12-20T23:00:17.497078+03:00"
+  "723b4868968e4d89": "2026-12-20T23:00:17.497078+03:00",
+  "b7f5f116042b48a3": "2026-12-20T23:30:17.531100+03:00",
+  "3f76d027e87d9d79": "2026-12-20T23:30:17.531100+03:00",
+  "81c9271152016bf6": "2026-12-20T23:30:17.531100+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -90,17 +93,14 @@
   "Wayne Rooney's comments create awkward situation for son Kai at Man United",
   "David and Victoria Beckham's deep sadness at Christmas after worst year over Brooklyn",
   "Tottenham star Richarlison accused of 'stalking model' as pregnant fiancee speaks out",
-  "Mason Mount Names Two Best Stadiums He’s Played in"
+  "Mason Mount Names Two Best Stadiums He’s Played in",
+  "Lamine Yamal makes a bold fashion statement at Barcelona leaving Joao Cancelo with a priceless reaction"
  ],
  "daily": {
   "2026-12-19": 11,
-  "2026-12-20": 9
+  "2026-12-20": 10
  },
  "recent_players": [
-  [
-   "Wayne Rooney",
-   "2026-12-20T17:30:17.239598+03:00"
-  ],
   [
    "David Beckham",
    "2026-12-20T18:30:18.009871+03:00"
@@ -112,6 +112,10 @@
   [
    "Mason Mount",
    "2026-12-20T22:30:15.586358+03:00"
+  ],
+  [
+   "Lamine Yamal",
+   "2026-12-20T23:30:17.531100+03:00"
   ]
  ],
  "queue": [],
@@ -493,6 +497,24 @@
    "title": "Every word Mikel Arteta said on Arsenal vs Man Utd, Tzolis, Maguire penalty and 'creepy' game",
    "verdict": "rejected",
    "reason": "Focus on manager's press conference, not personal lifestyle"
+  },
+  {
+   "time": "20 Dec 23:30",
+   "title": "Bruno Fernandes makes Man Utd relegation admission with Red Devils bottom at Christmas",
+   "verdict": "rejected",
+   "reason": "focus on team relegation talk, not personal/lifestyle details"
+  },
+  {
+   "time": "20 Dec 23:30",
+   "title": "Mauricio Pochettino admits being BOTTOM at Christmas is a 'disaster' but he and captain Bruno Fernandes insist relegation won't happen to Ma",
+   "verdict": "rejected",
+   "reason": "Story is about manager/coach relegation talk, not personal lifestyle."
+  },
+  {
+   "time": "20 Dec 23:30",
+   "title": "Lamine Yamal makes a bold fashion statement at Barcelona leaving Joao Cancelo with a priceless reaction",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
