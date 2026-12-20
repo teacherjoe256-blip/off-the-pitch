@@ -46,7 +46,8 @@
   "a9c2ce71efa01eb7": "2026-12-20T00:30:18.319576+03:00",
   "9a2015bfcc237342": "2026-12-20T01:30:19.966590+03:00",
   "6770febbfab6f2b7": "2026-12-20T02:00:19.163206+03:00",
-  "b0804bc2f048adb3": "2026-12-20T03:30:19.436759+03:00"
+  "b0804bc2f048adb3": "2026-12-20T03:30:19.436759+03:00",
+  "3c01a114896ac5cd": "2026-12-20T04:30:16.815243+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -63,13 +64,9 @@
  ],
  "daily": {
   "2026-12-19": 11,
-  "2026-12-20": 1
+  "2026-12-20": 2
  },
  "recent_players": [
-  [
-   "Dominik Szoboszlai",
-   "2026-12-19T22:00:36.824204+03:00"
-  ],
   [
    "Peter Crouch",
    "2026-12-19T22:30:17.724938+03:00"
@@ -280,11 +277,24 @@
    "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
    "verdict": "rejected",
    "reason": "focuses on match blunder, not personal life"
+  },
+  {
+   "time": "20 Dec 04:30",
+   "title": "Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question",
+   "verdict": "rejected",
+   "reason": "focus on transfer speculation, not personal lifestyle"
+  },
+  {
+   "time": "20 Dec 04:30",
+   "title": "Poll: Whose garage of cars would you take? 🏎️",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-20T01:00:29.712609+03:00"
+   "2026-12-20T01:00:29.712609+03:00",
+   "2026-12-20T04:30:16.815243+03:00"
   ]
  }
 }
