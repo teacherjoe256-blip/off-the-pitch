@@ -48,7 +48,8 @@
   "6770febbfab6f2b7": "2026-12-20T02:00:19.163206+03:00",
   "b0804bc2f048adb3": "2026-12-20T03:30:19.436759+03:00",
   "3c01a114896ac5cd": "2026-12-20T04:30:16.815243+03:00",
-  "470f3f4033798f0b": "2026-12-20T05:30:17.140924+03:00"
+  "470f3f4033798f0b": "2026-12-20T05:30:17.140924+03:00",
+  "5cf90cd044280e7c": "2026-12-20T07:30:20.617051+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -65,7 +66,7 @@
  ],
  "daily": {
   "2026-12-19": 11,
-  "2026-12-20": 2
+  "2026-12-20": 3
  },
  "recent_players": [],
  "queue": [],
@@ -291,12 +292,25 @@
    "title": "Arsenal never planned to rely on Christos Tzolis but missing out on Vinicius Jr forced their hand. He's thrilled and infuriated fans in equa",
    "verdict": "rejected",
    "reason": "focuses on on‑field performance and tactics, not personal life or lifestyle"
+  },
+  {
+   "time": "20 Dec 07:30",
+   "title": "Manchester United line-up vs Arsenal predicted as bold call made and Marcus Rashford returns",
+   "verdict": "rejected",
+   "reason": "focuses on lineup and match preview, not personal life"
+  },
+  {
+   "time": "20 Dec 07:30",
+   "title": "Poll: Whose garage of cars would you take? 🏎️",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
    "2026-12-20T01:00:29.712609+03:00",
-   "2026-12-20T04:30:16.815243+03:00"
+   "2026-12-20T04:30:16.815243+03:00",
+   "2026-12-20T07:30:20.617051+03:00"
   ]
  }
 }
