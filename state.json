@@ -62,7 +62,9 @@
   "03219e694496a66d": "2026-12-20T17:30:17.239598+03:00",
   "1f43988a19eb2481": "2026-12-20T17:30:17.239598+03:00",
   "80514fbbcfd51dec": "2026-12-20T18:30:18.009871+03:00",
-  "a4d69512b541ac23": "2026-12-20T19:30:15.717964+03:00"
+  "a4d69512b541ac23": "2026-12-20T19:30:15.717964+03:00",
+  "d4778e9b1a685a6a": "2026-12-20T20:00:23.120168+03:00",
+  "c590e6ce9f43857f": "2026-12-20T20:00:23.120168+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -422,6 +424,18 @@
    "title": "Tottenham star Richarlison accused of 'stalking model' as pregnant fiancee speaks out",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "20 Dec 20:00",
+   "title": "How do Everton fans go through this every week? Toffees lacked fight and were so easy to play through in 2-1 defeat by Nottingham Forest, wh",
+   "verdict": "rejected",
+   "reason": "Mainly a match report about Everton vs Nottingham Forest, not about a player's personal life."
+  },
+  {
+   "time": "20 Dec 20:00",
+   "title": "Bradley Barcola's biggest problem is masking obvious Liverpool progress",
+   "verdict": "rejected",
+   "reason": "focuses on on-field performance, not personal life"
   }
  ],
  "extras": {
