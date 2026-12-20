@@ -66,7 +66,7 @@
  ],
  "daily": {
   "2026-12-19": 11,
-  "2026-12-20": 3
+  "2026-12-20": 4
  },
  "recent_players": [],
  "queue": [],
@@ -304,6 +304,12 @@
    "title": "Poll: Whose garage of cars would you take? 🏎️",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "20 Dec 08:00",
+   "title": "Birthday post",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
@@ -311,6 +317,7 @@
    "2026-12-20T01:00:29.712609+03:00",
    "2026-12-20T04:30:16.815243+03:00",
    "2026-12-20T07:30:20.617051+03:00"
-  ]
+  ],
+  "birthday": "2026-12-20"
  }
 }
