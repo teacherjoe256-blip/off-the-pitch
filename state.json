@@ -49,7 +49,8 @@
   "b0804bc2f048adb3": "2026-12-20T03:30:19.436759+03:00",
   "3c01a114896ac5cd": "2026-12-20T04:30:16.815243+03:00",
   "470f3f4033798f0b": "2026-12-20T05:30:17.140924+03:00",
-  "5cf90cd044280e7c": "2026-12-20T07:30:20.617051+03:00"
+  "5cf90cd044280e7c": "2026-12-20T07:30:20.617051+03:00",
+  "d7f4af1926cd44d2": "2026-12-20T09:00:20.210758+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -310,6 +311,12 @@
    "title": "Birthday post",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "20 Dec 09:00",
+   "title": "Cody Gakpo reminds Liverpool what they nearly lost as Andoni Iraola changes raise big questions",
+   "verdict": "rejected",
+   "reason": "Mainly a match analysis/talking points, not about personal life or off‑field moments"
   }
  ],
  "extras": {
