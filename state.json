@@ -76,7 +76,9 @@
   "b7f5f116042b48a3": "2026-12-20T23:30:17.531100+03:00",
   "3f76d027e87d9d79": "2026-12-20T23:30:17.531100+03:00",
   "81c9271152016bf6": "2026-12-20T23:30:17.531100+03:00",
-  "570683e1ecd64ffb": "2026-12-21T00:00:18.957617+03:00"
+  "570683e1ecd64ffb": "2026-12-21T00:00:18.957617+03:00",
+  "35ee6479428b118a": "2026-12-21T00:30:16.566416+03:00",
+  "fa61d050d7880641": "2026-12-21T00:30:16.566416+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -529,6 +531,18 @@
    "title": "Poll: Who would you swap lives with for a day? 💸",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "21 Dec 00:30",
+   "title": "Patrice Evra Comments on Idea Argentina is a ‘Racist’ Country",
+   "verdict": "rejected",
+   "reason": "focuses on political comment, not personal/lifestyle content"
+  },
+  {
+   "time": "21 Dec 00:30",
+   "title": "POLL: Do you agree with Bruno Fernandes that Manchester United definitely won't get relegated?",
+   "verdict": "rejected",
+   "reason": "focuses on club performance and relegation talk, not personal life"
   }
  ],
  "extras": {
