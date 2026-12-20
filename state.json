@@ -66,7 +66,11 @@
   "d4778e9b1a685a6a": "2026-12-20T20:00:23.120168+03:00",
   "c590e6ce9f43857f": "2026-12-20T20:00:23.120168+03:00",
   "f3a9b1f5e8875991": "2026-12-20T20:30:17.162520+03:00",
-  "e594864db9360d44": "2026-12-20T21:00:18.676873+03:00"
+  "e594864db9360d44": "2026-12-20T21:00:18.676873+03:00",
+  "0330a3b2a0a47ec7": "2026-12-20T22:30:15.586358+03:00",
+  "00c3079b1a533678": "2026-12-20T22:30:15.586358+03:00",
+  "54d6e8674100e7f5": "2026-12-20T22:30:15.586358+03:00",
+  "b0ac0cf71b3cf2f3": "2026-12-20T22:30:15.586358+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -83,11 +87,12 @@
   "Enzo Maresca offers sarcastic response to reporter who questions whether Gianluigi Donnarumma should stay in Man City's starting XI after goalkeeper's latest howler",
   "Wayne Rooney's comments create awkward situation for son Kai at Man United",
   "David and Victoria Beckham's deep sadness at Christmas after worst year over Brooklyn",
-  "Tottenham star Richarlison accused of 'stalking model' as pregnant fiancee speaks out"
+  "Tottenham star Richarlison accused of 'stalking model' as pregnant fiancee speaks out",
+  "Mason Mount Names Two Best Stadiums He’s Played in"
  ],
  "daily": {
   "2026-12-19": 11,
-  "2026-12-20": 8
+  "2026-12-20": 9
  },
  "recent_players": [
   [
@@ -101,6 +106,10 @@
   [
    "Richarlison",
    "2026-12-20T19:30:15.717964+03:00"
+  ],
+  [
+   "Mason Mount",
+   "2026-12-20T22:30:15.586358+03:00"
   ]
  ],
  "queue": [],
@@ -446,6 +455,30 @@
    "title": "Why Arsenal fans are booing Man Utd’s Harry Maguire after penalty controversy",
    "verdict": "rejected",
    "reason": "match controversy, not personal life"
+  },
+  {
+   "time": "20 Dec 22:30",
+   "title": "Furious Steelers fans demand Mike McCarthy bench QB Mason Rudolph as Aaron Rodgers's replacement is booed early against the rival Ravens",
+   "verdict": "rejected",
+   "reason": "Focuses on game performance and fan reaction, not personal life or lifestyle."
+  },
+  {
+   "time": "20 Dec 22:30",
+   "title": "Mason Mount Names Two Best Stadiums He’s Played in",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "20 Dec 22:30",
+   "title": "Bruno Fernandes dismisses Man Utd relegation fears despite being bottom at Christmas",
+   "verdict": "rejected",
+   "reason": "Story centers on Bruno Fernandes' comments about relegation fears, a team‑performance issue, not his personal life or li"
+  },
+  {
+   "time": "20 Dec 22:30",
+   "title": "Bruno Fernandes issues defiant message after Man Utd fall to bottom spot at Christmas",
+   "verdict": "rejected",
+   "reason": "focuses on match result and team morale, not personal life"
   }
  ],
  "extras": {
