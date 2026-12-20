@@ -65,7 +65,8 @@
   "a4d69512b541ac23": "2026-12-20T19:30:15.717964+03:00",
   "d4778e9b1a685a6a": "2026-12-20T20:00:23.120168+03:00",
   "c590e6ce9f43857f": "2026-12-20T20:00:23.120168+03:00",
-  "f3a9b1f5e8875991": "2026-12-20T20:30:17.162520+03:00"
+  "f3a9b1f5e8875991": "2026-12-20T20:30:17.162520+03:00",
+  "e594864db9360d44": "2026-12-20T21:00:18.676873+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -443,6 +444,12 @@
    "title": "'Devastated David Beckham misses Brooklyn but there's 'always space at the Christmas table'",
    "verdict": "rejected",
    "reason": "duplicate of recent story"
+  },
+  {
+   "time": "20 Dec 21:00",
+   "title": "Why Arsenal fans are booing Man Utd’s Harry Maguire after penalty controversy",
+   "verdict": "rejected",
+   "reason": "match controversy, not personal life"
   }
  ],
  "extras": {
