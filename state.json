@@ -147,42 +147,27 @@
   "Erling Haaland visits care home as Man City spread Christmas cheer",
   "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree",
   "David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in London",
-  "Thiago Silva’s Son, Iago Silva, Makes Step Up to England Under-16s"
+  "Thiago Silva’s Son, Iago Silva, Makes Step Up to England Under-16s",
+  "Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
   "2026-12-21": 11,
-  "2026-12-22": 1
+  "2026-12-22": 2
  },
  "recent_players": [
   [
-   "David Beckham",
-   "2026-12-21T18:30:18.971895+03:00"
-  ],
-  [
    "Igor Thiago",
    "2026-12-22T00:00:19.074393+03:00"
+  ],
+  [
+   "Wayne Rooney",
+   "2026-12-22T00:30:20.253766+03:00"
   ]
  ],
- "queue": [
-  {
-   "title": "Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers",
-   "who": "Wayne Rooney",
-   "source": "Daily Mail",
-   "image": "https://i.dailymail.com/1s/2026/12/21/20/113217845-0-image-a-48_1797884365945.jpg",
-   "hook": "Father‑son doppelgänger alert! 👀🎄",
-   "summary": "Wayne Rooney and his 17‑year‑old son Kai shared an Instagram snap that shows they’re practically twins during a festive day out with mum Coleen and the brothers. The family enjoyed a Manchester panto and then dined at Wing’s Lincoln Square. The post highlighted their recent fitness makeovers and sparked sweet family vibes.",
-   "found": "2026-12-22T00:00:19.074393+03:00"
-  }
- ],
+ "queue": [],
  "decisions": [
-  {
-   "time": "20 Dec 07:30",
-   "title": "Manchester United line-up vs Arsenal predicted as bold call made and Marcus Rashford returns",
-   "verdict": "rejected",
-   "reason": "focuses on lineup and match preview, not personal life"
-  },
   {
    "time": "20 Dec 07:30",
    "title": "Poll: Whose garage of cars would you take? 🏎️",
@@ -655,6 +640,12 @@
    "time": "22 Dec 00:00",
    "title": "Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers",
    "verdict": "saved for later",
+   "reason": ""
+  },
+  {
+   "time": "22 Dec 00:30",
+   "title": "Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers",
+   "verdict": "POSTED",
    "reason": ""
   }
  ],
