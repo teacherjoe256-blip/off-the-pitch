@@ -84,7 +84,8 @@
   "404524014031aad8": "2026-12-21T09:00:19.698188+03:00",
   "f37deb1a46cefcb9": "2026-12-21T10:00:19.590575+03:00",
   "828bd63dfd9a450f": "2026-12-21T10:30:16.824288+03:00",
-  "83093f833e848279": "2026-12-21T11:00:37.431709+03:00"
+  "83093f833e848279": "2026-12-21T11:00:37.431709+03:00",
+  "b04bd177d93f6e09": "2026-12-21T12:00:37.285844+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -104,17 +105,22 @@
   "Tottenham star Richarlison accused of 'stalking model' as pregnant fiancee speaks out",
   "Mason Mount Names Two Best Stadiums He’s Played in",
   "Lamine Yamal makes a bold fashion statement at Barcelona leaving Joao Cancelo with a priceless reaction",
-  "'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer around Manchester with quizzes, carol singing and a visit to children's hospital"
+  "'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer around Manchester with quizzes, carol singing and a visit to children's hospital",
+  "Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
-  "2026-12-21": 5
+  "2026-12-21": 6
  },
  "recent_players": [
   [
    "Phil Foden",
    "2026-12-21T11:00:37.431709+03:00"
+  ],
+  [
+   "David Beckham",
+   "2026-12-21T12:00:37.285844+03:00"
   ]
  ],
  "queue": [],
@@ -590,6 +596,12 @@
   {
    "time": "21 Dec 11:00",
    "title": "'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer aro",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "21 Dec 12:00",
+   "title": "Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas",
    "verdict": "POSTED",
    "reason": ""
   }
