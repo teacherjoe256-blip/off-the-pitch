@@ -111,7 +111,8 @@
   "794fec50ff73139c": "2026-12-21T19:00:24.618791+03:00",
   "4a5f1a0c6af53bb1": "2026-12-21T20:00:19.422250+03:00",
   "53965e4cc30eecc3": "2026-12-21T20:30:18.419792+03:00",
-  "f2c5d16f7109cdd6": "2026-12-21T20:30:18.419792+03:00"
+  "f2c5d16f7109cdd6": "2026-12-21T20:30:18.419792+03:00",
+  "6465b0f127045c29": "2026-12-21T21:00:21.805499+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -146,10 +147,6 @@
  },
  "recent_players": [
   [
-   "Lionel Messi",
-   "2026-12-21T14:30:18.936944+03:00"
-  ],
-  [
    "Erling Haaland",
    "2026-12-21T15:30:18.250293+03:00"
   ],
@@ -164,12 +161,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "20 Dec 00:00",
-   "title": "James Maddison left furious over VAR controversy in Tottenham's defeat by Liverpool",
-   "verdict": "rejected",
-   "reason": "focuses on match frustration and VAR, not personal/lifestyle content"
-  },
   {
    "time": "20 Dec 00:30",
    "title": "Andoni Iraola pays tribute to Dominik Szoboszlai for what Liverpool captain did against Tottenham",
@@ -643,6 +634,12 @@
    "title": "Inside the mindset of under-fire Man City star Gianluigi Donnarumma - 'he's got the jitters'",
    "verdict": "rejected",
    "reason": "focuses on form and mindset, not personal life"
+  },
+  {
+   "time": "21 Dec 21:00",
+   "title": "Man City star Jeremy Doku fined after his £200,000 Mercedes caught speeding",
+   "verdict": "rejected",
+   "reason": "Mainly about a court fine and legal issue, not personal lifestyle"
   }
  ],
  "extras": {

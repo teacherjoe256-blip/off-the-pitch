@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+21 Dec 21:00  REJECTED         Man City star Jeremy Doku fined after his £200,000 Mercedes caught speeding  (Mainly about a court fine and legal issue, not personal lifestyle)
 21 Dec 20:30  REJECTED         Inside the mindset of under-fire Man City star Gianluigi Donnarumma - 'he's got the jitters'  (focuses on form and mindset, not personal life)
 21 Dec 20:30  REJECTED         Romeo Lavia sends message to Liverpool fans after £65m transfer and makes Moises Caicedo claim  (Primarily transfer/club decision news)
 21 Dec 20:00  REJECTED         Chelsea drop major Instagram hint over Joao Pedro return vs Aston Villa in huge boost  (focuses on injury update and possible squad selection)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 20 Dec 01:30  REJECTED         Ex-Liverpool duo agree with furious James Maddison that Tottenham should have had penalty  (Match controversy, not personal lifestyle)
 20 Dec 01:00  POSTED           Poll: Which legend had the best style back in the day? 😎
 20 Dec 00:30  REJECTED         Andoni Iraola pays tribute to Dominik Szoboszlai for what Liverpool captain did against Tottenham  (It's a match‑related tribute about illness, not personal lifestyle)
-20 Dec 00:00  REJECTED         James Maddison left furious over VAR controversy in Tottenham's defeat by Liverpool  (focuses on match frustration and VAR, not personal/lifestyle content)
