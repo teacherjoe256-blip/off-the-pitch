@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+22 Dec 02:30  REJECTED         Steelers Fans Are Convinced Aaron Rodgers Was Right About Mike McCarthy  (Story is about NFL coaches/players, not a soccer player's personal life.)
+22 Dec 02:30  REJECTED         'I have no interest in going back to the Premier League': Ollie Watkins insists he is 'very happy' at Al-Hilal despite his wife seeking sanc  (Primarily transfer speculation, not personal lifestyle; duplicate of earlier story)
 22 Dec 02:00  REJECTED         Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?  (Mainly a match incident, not about personal life or off‑field moments)
 22 Dec 02:00  REJECTED         Chelsea vs Aston Villa RECAP - Alysson double sinks Blues as Joao Pedro goal ruled out  (Match report, focuses on game details not personal life)
 22 Dec 02:00  REJECTED         Only TWO Arsenal players make Gary Neville and Jamie Carragher's Premier League team of the season so far - as Liverpool legend says table-t  (Focuses on pundit team selection, not a player's personal life)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 20 Dec 15:00  POSTED           Enzo Maresca offers sarcastic response to reporter who questions whether Gianluigi Donnarumma should stay in Man City's starting XI after go
 20 Dec 13:30  REJECTED         James Maddison reveals what he told Chris Kavanagh as Tottenham penalty agreement reached  (Focuses on match controversy, not personal life)
 20 Dec 13:00  REJECTED         Liverpool vs Tottenham highlights: James Maddison goal but Cody Gakpo scores twice  (match report, not personal life)
-20 Dec 10:30  REJECTED         Tottenham's need for goals is getting more desperate by the game: Spurs must act in the transfer market as Dominic Solanke struggles and £60  (focuses on on‑pitch performance and transfer talk, not personal life)
-20 Dec 10:30  REJECTED         Jeremy Jacquet is a Rolls Royce defender in the making: Liverpool star has surpassed expectations, repaid Andoni Iraola's faith tenfold - an  (focuses on on‑field performance, not personal life)
