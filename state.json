@@ -103,7 +103,7 @@
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
-  "2026-12-21": 1
+  "2026-12-21": 2
  },
  "recent_players": [
   [
@@ -542,11 +542,18 @@
    "title": "Victoria Beckham shows off her abs in a low-cut crop top while lifting weights in the gym as she and husband David prepare for Christmas wit",
    "verdict": "rejected",
    "reason": "Duplicate of recent Christmas‑Brooklyn story"
+  },
+  {
+   "time": "21 Dec 03:30",
+   "title": "Poll: Who has the best drip? 👔🔥",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-21T00:00:18.957617+03:00"
+   "2026-12-21T00:00:18.957617+03:00",
+   "2026-12-21T03:30:17.151620+03:00"
   ],
   "birthday": "2026-12-20",
   "onthisday": "2026-12-20"
