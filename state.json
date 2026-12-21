@@ -93,7 +93,15 @@
   "bfa7dbc8f0549e26": "2026-12-21T14:00:20.566804+03:00",
   "130978d39e8edee9": "2026-12-21T14:00:20.566804+03:00",
   "80d104bf087b33eb": "2026-12-21T14:30:18.936944+03:00",
-  "2f01e5f1b567a78c": "2026-12-21T14:30:18.936944+03:00"
+  "2f01e5f1b567a78c": "2026-12-21T14:30:18.936944+03:00",
+  "a758adc5ccaa6084": "2026-12-21T15:30:18.250293+03:00",
+  "5e6def8a8b124300": "2026-12-21T15:30:18.250293+03:00",
+  "f0aae8182f4d1f4e": "2026-12-21T15:30:18.250293+03:00",
+  "3b16a7f38234015e": "2026-12-21T15:30:18.250293+03:00",
+  "5c4362d0c2d945a4": "2026-12-21T15:30:18.250293+03:00",
+  "1e43836eac0ef0a8": "2026-12-21T15:30:18.250293+03:00",
+  "e5b7664fb7dc7573": "2026-12-21T15:30:18.250293+03:00",
+  "3c94a17429aab3a7": "2026-12-21T15:30:18.250293+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -116,12 +124,13 @@
   "'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer around Manchester with quizzes, carol singing and a visit to children's hospital",
   "Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas",
   "Why Rio Ferdinand Kissed Carlos Tevez’s Shirt in His Farewell Match",
-  "Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match"
+  "Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match",
+  "Erling Haaland visits care home as Man City spread Christmas cheer"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
-  "2026-12-21": 8
+  "2026-12-21": 9
  },
  "recent_players": [
   [
@@ -139,6 +148,10 @@
   [
    "Lionel Messi",
    "2026-12-21T14:30:18.936944+03:00"
+  ],
+  [
+   "Erling Haaland",
+   "2026-12-21T15:30:18.250293+03:00"
   ]
  ],
  "queue": [
@@ -150,57 +163,18 @@
    "hook": "Beckham rolls into Bond Street with Romeo and his new flame—gift‑hunting in a Rolls‑Royce! 🎁🚗",
    "summary": "David Beckham was spotted on Bond Street in his black Rolls‑Royce Cullinan, picking up last‑minute Christmas presents with son Romeo and his girlfriend Kim Turnbull. The trio sported sleek winter looks – David in a navy jacket and cap, Romeo in a £95 Elwood hoodie, Kim in a cream trench coat and heeled boots. Fans noted the stylish family outing.",
    "found": "2026-12-21T13:30:16.610793+03:00"
+  },
+  {
+   "title": "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree",
+   "who": "Milos Kerkez",
+   "source": "Liverpool Echo",
+   "image": "https://i2-prod.liverpoolecho.co.uk/article35082514.ece/ALTERNATES/s1200d/1_GettyImages-2310834821.jpg",
+   "hook": "Milos Kerkez blocks haters like a pro! 🚫⚽",
+   "summary": "Milos Kerkez, Liverpool's left‑back, told reporters he’s fed up with fans whining about his low assist tally and revealed he’s been blocking critics on Instagram. The Serbian‑Hungarian explained the blocking spree was to protect his mental health, and supporters have mixed reactions, with some praising his honesty and others calling him a drama‑queen.",
+   "found": "2026-12-21T15:30:18.250293+03:00"
   }
  ],
  "decisions": [
-  {
-   "time": "19 Dec 16:10",
-   "title": "Arsenal boss Mikel Arteta backs Man United to avoid relegation",
-   "verdict": "rejected",
-   "reason": "focuses on a manager and match context, not a player’s personal life"
-  },
-  {
-   "time": "19 Dec 16:14",
-   "title": "Andoni Iraola makes 'difficult' Virgil van Dijk Liverpool injury admission before Tottenham clash",
-   "verdict": "rejected",
-   "reason": "Injury update, not personal lifestyle"
-  },
-  {
-   "time": "19 Dec 16:14",
-   "title": "Mauricio Pochettino reveals 'private' Marcus Rashford meeting after 3am nightclub visit",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "19 Dec 16:14",
-   "title": "Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 yea",
-   "verdict": "saved for later",
-   "reason": ""
-  },
-  {
-   "time": "19 Dec 16:14",
-   "title": "Brazil striker Endrick wants to leave Real Madrid",
-   "verdict": "rejected",
-   "reason": "Transfer news about playing time, not personal/lifestyle content"
-  },
-  {
-   "time": "19 Dec 16:30",
-   "title": "Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 yea",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "19 Dec 17:30",
-   "title": "Man Utd mega flop Antony accused of 'kicking and biting' ex-WAG in hotel room",
-   "verdict": "rejected",
-   "reason": "focus on alleged assault/criminal case"
-  },
-  {
-   "time": "19 Dec 19:00",
-   "title": "Yoane Wissa set for Premier League ban after celebration vs former team Brentford",
-   "verdict": "rejected",
-   "reason": "focuses on disciplinary ban rather than personal/lifestyle content"
-  },
   {
    "time": "19 Dec 20:00",
    "title": "Cruz Beckham surprises fans by bragging about unlikely present from Tom Cruise",
@@ -632,6 +606,54 @@
    "title": "Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "21 Dec 15:30",
+   "title": "Erling Haaland visits care home as Man City spread Christmas cheer",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "21 Dec 15:30",
+   "title": "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree",
+   "verdict": "saved for later",
+   "reason": ""
+  },
+  {
+   "time": "21 Dec 15:30",
+   "title": "I block critics on social media - Kerkez",
+   "verdict": "rejected",
+   "reason": "duplicate of recent Kerkez social media blocking story"
+  },
+  {
+   "time": "21 Dec 15:30",
+   "title": "Richarlison finally set for Tottenham exit with transfer agreed",
+   "verdict": "rejected",
+   "reason": "mainly a transfer/contract story"
+  },
+  {
+   "time": "21 Dec 15:30",
+   "title": "Why Andy Robertson reunion illustrated a crossroads for Milos Kerkez in Liverpool career",
+   "verdict": "rejected",
+   "reason": "Story is about on‑field performance and competition, not personal life or lifestyle"
+  },
+  {
+   "time": "21 Dec 15:30",
+   "title": "Kai Havertz insists Man Utd are a ‘top team’ despite new Christmas low",
+   "verdict": "rejected",
+   "reason": "Story is about match comments, not personal life"
+  },
+  {
+   "time": "21 Dec 15:30",
+   "title": "Roy Keane fires Bruno Fernandes warning after ‘worrying’ Manchester United claim",
+   "verdict": "rejected",
+   "reason": "focuses on match commentary and criticism, not personal life"
+  },
+  {
+   "time": "21 Dec 15:30",
+   "title": "Kai Havertz sends warning to Arsenal teammates after seeing trend continue vs Man Utd",
+   "verdict": "rejected",
+   "reason": "Focus on on‑pitch warning, not personal lifestyle"
   }
  ],
  "extras": {

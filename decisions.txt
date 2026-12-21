@@ -1,5 +1,13 @@
 What the bot decided recently (newest first)
 
+21 Dec 15:30  REJECTED         Kai Havertz sends warning to Arsenal teammates after seeing trend continue vs Man Utd  (Focus on on‑pitch warning, not personal lifestyle)
+21 Dec 15:30  REJECTED         Roy Keane fires Bruno Fernandes warning after ‘worrying’ Manchester United claim  (focuses on match commentary and criticism, not personal life)
+21 Dec 15:30  REJECTED         Kai Havertz insists Man Utd are a ‘top team’ despite new Christmas low  (Story is about match comments, not personal life)
+21 Dec 15:30  REJECTED         Why Andy Robertson reunion illustrated a crossroads for Milos Kerkez in Liverpool career  (Story is about on‑field performance and competition, not personal life or lifestyle)
+21 Dec 15:30  REJECTED         Richarlison finally set for Tottenham exit with transfer agreed  (mainly a transfer/contract story)
+21 Dec 15:30  REJECTED         I block critics on social media - Kerkez  (duplicate of recent Kerkez social media blocking story)
+21 Dec 15:30  SAVED FOR LATER  Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree
+21 Dec 15:30  POSTED           Erling Haaland visits care home as Man City spread Christmas cheer
 21 Dec 14:30  POSTED           Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match
 21 Dec 14:30  REJECTED         Man Utd on red alert as Tottenham strike £10m Richarlison transfer agreement  (transfer news, not personal life)
 21 Dec 14:00  REJECTED         Tottenham Reach Richarlison Transfer Agreement  (Mainly a transfer announcement, not personal life content)
@@ -72,11 +80,3 @@ What the bot decided recently (newest first)
 19 Dec 20:30  REJECTED         Erling Haaland offers respite to fans concerned about Man City's long-term future with double against Hull - but dithering Gianluigi Donnaru  (mainly a match report and club‑future discussion, not about Haaland's personal life)
 19 Dec 20:00  REJECTED         Krösche: ‘Milan right place for Camarda, won’t comment on Endrick and Mourinho controversy’  (Story focuses on club executive and transfer talk, not a player's personal life)
 19 Dec 20:00  REJECTED         Cruz Beckham surprises fans by bragging about unlikely present from Tom Cruise  (Not about a footballer and duplicate of earlier post)
-19 Dec 19:00  REJECTED         Yoane Wissa set for Premier League ban after celebration vs former team Brentford  (focuses on disciplinary ban rather than personal/lifestyle content)
-19 Dec 17:30  REJECTED         Man Utd mega flop Antony accused of 'kicking and biting' ex-WAG in hotel room  (focus on alleged assault/criminal case)
-19 Dec 16:30  POSTED           Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 yea
-19 Dec 16:14  REJECTED         Brazil striker Endrick wants to leave Real Madrid  (Transfer news about playing time, not personal/lifestyle content)
-19 Dec 16:14  SAVED FOR LATER  Arsenal legend Thierry Henry shows off his ripped physique and how his gruelling workout routine keeps him in incredible shape at 49, 12 yea
-19 Dec 16:14  POSTED           Mauricio Pochettino reveals 'private' Marcus Rashford meeting after 3am nightclub visit
-19 Dec 16:14  REJECTED         Andoni Iraola makes 'difficult' Virgil van Dijk Liverpool injury admission before Tottenham clash  (Injury update, not personal lifestyle)
-19 Dec 16:10  REJECTED         Arsenal boss Mikel Arteta backs Man United to avoid relegation  (focuses on a manager and match context, not a player’s personal life)
