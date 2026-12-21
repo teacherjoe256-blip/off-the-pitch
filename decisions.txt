@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+21 Dec 22:00  REJECTED         Chelsea vs Aston Villa: Emi Martinez and Morgan Rogers set to face former side in final crunch clash before Christmas  (Mainly a match preview/tactical story, not about a player's personal life)
+21 Dec 22:00  REJECTED         Xabi Alonso makes surprise Cole Palmer decision as Chelsea face Aston Villa in Premier League  (focuses on tactical bench decision)
 21 Dec 21:00  REJECTED         Man City star Jeremy Doku fined after his £200,000 Mercedes caught speeding  (Mainly about a court fine and legal issue, not personal lifestyle)
 21 Dec 20:30  REJECTED         Inside the mindset of under-fire Man City star Gianluigi Donnarumma - 'he's got the jitters'  (focuses on form and mindset, not personal life)
 21 Dec 20:30  REJECTED         Romeo Lavia sends message to Liverpool fans after £65m transfer and makes Moises Caicedo claim  (Primarily transfer/club decision news)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 20 Dec 03:30  REJECTED         'He's forcing it' - What went wrong with Donnarumma blunder?  (focuses on match blunder, not personal life)
 20 Dec 02:00  REJECTED         Waking up at 5:30am with no alarm, writing journal entries by the fire, overcoming 'fear' and seizing control: Mikel Arteta opens up on the   (Story focuses on manager Mikel Arteta, not a footballer)
 20 Dec 01:30  REJECTED         Ex-Liverpool duo agree with furious James Maddison that Tottenham should have had penalty  (Match controversy, not personal lifestyle)
-20 Dec 01:00  POSTED           Poll: Which legend had the best style back in the day? 😎
-20 Dec 00:30  REJECTED         Andoni Iraola pays tribute to Dominik Szoboszlai for what Liverpool captain did against Tottenham  (It's a match‑related tribute about illness, not personal lifestyle)
