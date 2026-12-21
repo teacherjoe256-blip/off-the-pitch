@@ -104,7 +104,7 @@
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
-  "2026-12-21": 2
+  "2026-12-21": 3
  },
  "recent_players": [],
  "queue": [],
@@ -546,12 +546,19 @@
    "title": "Fragile and nervous Arsenal survived another second-half slump but lacked control and Noni Madueke must find a ruthless streak, writes ISAAN",
    "verdict": "rejected",
    "reason": "Mainly a match/tactical report, not about a player's personal life"
+  },
+  {
+   "time": "21 Dec 06:30",
+   "title": "Poll: Who would you invite to your birthday party? 🎉",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
    "2026-12-21T00:00:18.957617+03:00",
-   "2026-12-21T03:30:17.151620+03:00"
+   "2026-12-21T03:30:17.151620+03:00",
+   "2026-12-21T06:30:18.463779+03:00"
   ],
   "birthday": "2026-12-20",
   "onthisday": "2026-12-20"
