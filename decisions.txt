@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+21 Dec 23:00  REJECTED         Man United have perfect welcome gift for Igor Thiago as 'contact made' over stunning transfer  (transfer-focused story)
+21 Dec 23:00  REJECTED         Gary Neville and Jamie Carragher name teams of the season as only TWO Arsenal stars picked  (focuses on pundit team picks, not personal life)
 21 Dec 22:00  REJECTED         Chelsea vs Aston Villa: Emi Martinez and Morgan Rogers set to face former side in final crunch clash before Christmas  (Mainly a match preview/tactical story, not about a player's personal life)
 21 Dec 22:00  REJECTED         Xabi Alonso makes surprise Cole Palmer decision as Chelsea face Aston Villa in Premier League  (focuses on tactical bench decision)
 21 Dec 21:00  REJECTED         Man City star Jeremy Doku fined after his £200,000 Mercedes caught speeding  (Mainly about a court fine and legal issue, not personal lifestyle)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 20 Dec 04:30  POSTED           Poll: Whose garage of cars would you take? 🏎️
 20 Dec 04:30  REJECTED         Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question  (focus on transfer speculation, not personal lifestyle)
 20 Dec 03:30  REJECTED         'He's forcing it' - What went wrong with Donnarumma blunder?  (focuses on match blunder, not personal life)
-20 Dec 02:00  REJECTED         Waking up at 5:30am with no alarm, writing journal entries by the fire, overcoming 'fear' and seizing control: Mikel Arteta opens up on the   (Story focuses on manager Mikel Arteta, not a footballer)
-20 Dec 01:30  REJECTED         Ex-Liverpool duo agree with furious James Maddison that Tottenham should have had penalty  (Match controversy, not personal lifestyle)
