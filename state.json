@@ -104,7 +104,7 @@
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
-  "2026-12-21": 3
+  "2026-12-21": 4
  },
  "recent_players": [],
  "queue": [],
@@ -552,6 +552,12 @@
    "title": "Poll: Who would you invite to your birthday party? 🎉",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "21 Dec 08:00",
+   "title": "Birthday post",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
@@ -560,7 +566,7 @@
    "2026-12-21T03:30:17.151620+03:00",
    "2026-12-21T06:30:18.463779+03:00"
   ],
-  "birthday": "2026-12-20",
+  "birthday": "2026-12-21",
   "onthisday": "2026-12-20"
  }
 }
