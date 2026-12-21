@@ -106,7 +106,8 @@
   "ef63bb96dff8fe7e": "2026-12-21T17:00:18.993130+03:00",
   "5f120acc086da733": "2026-12-21T17:30:22.821374+03:00",
   "a96f74af1fb7f556": "2026-12-21T17:30:22.821374+03:00",
-  "c5319634f2a876f6": "2026-12-21T18:00:18.826846+03:00"
+  "c5319634f2a876f6": "2026-12-21T18:00:18.826846+03:00",
+  "ac98240de743fa45": "2026-12-21T18:30:18.971895+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -131,22 +132,15 @@
   "Why Rio Ferdinand Kissed Carlos Tevez’s Shirt in His Farewell Match",
   "Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match",
   "Erling Haaland visits care home as Man City spread Christmas cheer",
-  "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree"
+  "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree",
+  "David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in London"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
-  "2026-12-21": 10
+  "2026-12-21": 11
  },
  "recent_players": [
-  [
-   "David Beckham",
-   "2026-12-21T12:00:37.285844+03:00"
-  ],
-  [
-   "Rio Ferdinand",
-   "2026-12-21T12:30:16.437528+03:00"
-  ],
   [
    "Lionel Messi",
    "2026-12-21T14:30:18.936944+03:00"
@@ -158,32 +152,14 @@
   [
    "Milos Kerkez",
    "2026-12-21T16:00:41.561236+03:00"
+  ],
+  [
+   "David Beckham",
+   "2026-12-21T18:30:18.971895+03:00"
   ]
  ],
- "queue": [
-  {
-   "title": "David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in London",
-   "who": "David Beckham",
-   "source": "Daily Mail",
-   "image": "https://i.dailymail.com/1s/2026/12/21/10/113207721-0-image-a-24_1797848130886.jpg",
-   "hook": "Beckham rolls into Bond Street with Romeo and his new flame—gift‑hunting in a Rolls‑Royce! 🎁🚗",
-   "summary": "David Beckham was spotted on Bond Street in his black Rolls‑Royce Cullinan, picking up last‑minute Christmas presents with son Romeo and his girlfriend Kim Turnbull. The trio sported sleek winter looks – David in a navy jacket and cap, Romeo in a £95 Elwood hoodie, Kim in a cream trench coat and heeled boots. Fans noted the stylish family outing.",
-   "found": "2026-12-21T13:30:16.610793+03:00"
-  }
- ],
+ "queue": [],
  "decisions": [
-  {
-   "time": "19 Dec 21:30",
-   "title": "Spiky Enzo Maresca snaps back at Gianluigi Donnarumma question and drops Man City hint",
-   "verdict": "rejected",
-   "reason": "Story focuses on manager Enzo Maresca and a tactical comment, not a player's personal life."
-  },
-  {
-   "time": "19 Dec 21:30",
-   "title": "Alejandro Garnacho Responds to Mauricio Pochettino’s Man Utd Comments",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "19 Dec 21:30",
    "title": "Matheus Cunha makes admission on Man Utd team-mates - 'I can't look you in the eye'",
@@ -651,6 +627,18 @@
    "title": "Man Utd given hope of signing Richarlison despite £10m Trabzonspor deal",
    "verdict": "rejected",
    "reason": "transfer news, not personal life"
+  },
+  {
+   "time": "21 Dec 18:30",
+   "title": "David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "21 Dec 18:30",
+   "title": "Welsh football legend Ryan Giggs mocked with anti-English chants by Argentina fans at Carlos Tevez farewell match - as ex-Man United star ro",
+   "verdict": "rejected",
+   "reason": "event already posted"
   }
  ],
  "extras": {
