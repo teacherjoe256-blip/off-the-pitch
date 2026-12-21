@@ -91,7 +91,9 @@
   "b3eb67fa28f1f03a": "2026-12-21T13:30:16.610793+03:00",
   "46ef1c7bd0d11751": "2026-12-21T14:00:20.566804+03:00",
   "bfa7dbc8f0549e26": "2026-12-21T14:00:20.566804+03:00",
-  "130978d39e8edee9": "2026-12-21T14:00:20.566804+03:00"
+  "130978d39e8edee9": "2026-12-21T14:00:20.566804+03:00",
+  "80d104bf087b33eb": "2026-12-21T14:30:18.936944+03:00",
+  "2f01e5f1b567a78c": "2026-12-21T14:30:18.936944+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -113,12 +115,13 @@
   "Lamine Yamal makes a bold fashion statement at Barcelona leaving Joao Cancelo with a priceless reaction",
   "'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer around Manchester with quizzes, carol singing and a visit to children's hospital",
   "Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas",
-  "Why Rio Ferdinand Kissed Carlos Tevez’s Shirt in His Farewell Match"
+  "Why Rio Ferdinand Kissed Carlos Tevez’s Shirt in His Farewell Match",
+  "Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
-  "2026-12-21": 7
+  "2026-12-21": 8
  },
  "recent_players": [
   [
@@ -132,6 +135,10 @@
   [
    "Rio Ferdinand",
    "2026-12-21T12:30:16.437528+03:00"
+  ],
+  [
+   "Lionel Messi",
+   "2026-12-21T14:30:18.936944+03:00"
   ]
  ],
  "queue": [
@@ -146,18 +153,6 @@
   }
  ],
  "decisions": [
-  {
-   "time": "19 Dec 16:10",
-   "title": "Victoria Beckham shows off her very muscular arms in tailored waistcoat as she plugs her make-up brushes",
-   "verdict": "rejected",
-   "reason": "Partner not central to story"
-  },
-  {
-   "time": "19 Dec 16:10",
-   "title": "Andoni Iraola press conference RECAP - Virgil van Dijk, Ryan Gravenberch and Liverpool injury latest",
-   "verdict": "rejected",
-   "reason": "manager not player"
-  },
   {
    "time": "19 Dec 16:10",
    "title": "Arsenal boss Mikel Arteta backs Man United to avoid relegation",
@@ -625,6 +620,18 @@
    "title": "Tottenham Reach Richarlison Transfer Agreement",
    "verdict": "rejected",
    "reason": "Mainly a transfer announcement, not personal life content"
+  },
+  {
+   "time": "21 Dec 14:30",
+   "title": "Man Utd on red alert as Tottenham strike £10m Richarlison transfer agreement",
+   "verdict": "rejected",
+   "reason": "transfer news, not personal life"
+  },
+  {
+   "time": "21 Dec 14:30",
+   "title": "Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
