@@ -108,7 +108,8 @@
   "a96f74af1fb7f556": "2026-12-21T17:30:22.821374+03:00",
   "c5319634f2a876f6": "2026-12-21T18:00:18.826846+03:00",
   "ac98240de743fa45": "2026-12-21T18:30:18.971895+03:00",
-  "794fec50ff73139c": "2026-12-21T19:00:24.618791+03:00"
+  "794fec50ff73139c": "2026-12-21T19:00:24.618791+03:00",
+  "4a5f1a0c6af53bb1": "2026-12-21T20:00:19.422250+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -161,12 +162,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "19 Dec 22:00",
-   "title": "Dominik Szoboszlai's wife says 'an attack of this kind cannot go unpunished' as statement issued",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "19 Dec 22:00",
    "title": "Liverpool vs Spurs: Visitors level as James Maddison's clever finish cancels out Cody Gakpo's opener",
@@ -640,6 +635,12 @@
    "title": "Mike Tomlin twists knife with analysis on Steelers' costly tie with Ravens as locker room turns on Mike McCarthy",
    "verdict": "rejected",
    "reason": "Story focuses on NFL coaches and a game critique, not a soccer player's personal life"
+  },
+  {
+   "time": "21 Dec 20:00",
+   "title": "Chelsea drop major Instagram hint over Joao Pedro return vs Aston Villa in huge boost",
+   "verdict": "rejected",
+   "reason": "focuses on injury update and possible squad selection"
   }
  ],
  "extras": {
