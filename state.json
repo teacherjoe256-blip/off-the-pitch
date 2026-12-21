@@ -117,7 +117,10 @@
   "3ca987a2406852c9": "2026-12-21T22:00:21.357011+03:00",
   "4d50119e04f64787": "2026-12-21T23:00:21.299625+03:00",
   "d280ade4aa56ec1f": "2026-12-21T23:00:21.299625+03:00",
-  "e13dd44576528ddb": "2026-12-21T23:30:17.849191+03:00"
+  "e13dd44576528ddb": "2026-12-21T23:30:17.849191+03:00",
+  "9eae614842991c3b": "2026-12-22T00:00:19.074393+03:00",
+  "3e7d6050d7427018": "2026-12-22T00:00:19.074393+03:00",
+  "ed7b2e32259b7365": "2026-12-22T00:00:19.074393+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -143,39 +146,37 @@
   "Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match",
   "Erling Haaland visits care home as Man City spread Christmas cheer",
   "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree",
-  "David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in London"
+  "David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in London",
+  "Thiago Silva’s Son, Iago Silva, Makes Step Up to England Under-16s"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
-  "2026-12-21": 11
+  "2026-12-21": 11,
+  "2026-12-22": 1
  },
  "recent_players": [
   [
    "David Beckham",
    "2026-12-21T18:30:18.971895+03:00"
+  ],
+  [
+   "Igor Thiago",
+   "2026-12-22T00:00:19.074393+03:00"
   ]
  ],
- "queue": [],
+ "queue": [
+  {
+   "title": "Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers",
+   "who": "Wayne Rooney",
+   "source": "Daily Mail",
+   "image": "https://i.dailymail.com/1s/2026/12/21/20/113217845-0-image-a-48_1797884365945.jpg",
+   "hook": "Father‑son doppelgänger alert! 👀🎄",
+   "summary": "Wayne Rooney and his 17‑year‑old son Kai shared an Instagram snap that shows they’re practically twins during a festive day out with mum Coleen and the brothers. The family enjoyed a Manchester panto and then dined at Wing’s Lincoln Square. The post highlighted their recent fitness makeovers and sparked sweet family vibes.",
+   "found": "2026-12-22T00:00:19.074393+03:00"
+  }
+ ],
  "decisions": [
-  {
-   "time": "20 Dec 04:30",
-   "title": "Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question",
-   "verdict": "rejected",
-   "reason": "focus on transfer speculation, not personal lifestyle"
-  },
-  {
-   "time": "20 Dec 04:30",
-   "title": "Poll: Whose garage of cars would you take? 🏎️",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "20 Dec 05:30",
-   "title": "Arsenal never planned to rely on Christos Tzolis but missing out on Vinicius Jr forced their hand. He's thrilled and infuriated fans in equa",
-   "verdict": "rejected",
-   "reason": "focuses on on‑field performance and tactics, not personal life or lifestyle"
-  },
   {
    "time": "20 Dec 07:30",
    "title": "Manchester United line-up vs Arsenal predicted as bold call made and Marcus Rashford returns",
@@ -637,6 +638,24 @@
    "title": "Rio Ferdinand kisses Diego Maradona’s shirt worn by Carlos Tevez in a touching moment at La Bombonera",
    "verdict": "rejected",
    "reason": "duplicate event already covered"
+  },
+  {
+   "time": "22 Dec 00:00",
+   "title": "Thiago Silva’s Son, Iago Silva, Makes Step Up to England Under-16s",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "22 Dec 00:00",
+   "title": "Mike McCarthy's Steelers nightmare worsens as injury to Aaron Rodgers' replacement forces his hand",
+   "verdict": "rejected",
+   "reason": "focuses on NFL coach and quarterback changes, not a soccer star's personal life"
+  },
+  {
+   "time": "22 Dec 00:00",
+   "title": "Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers",
+   "verdict": "saved for later",
+   "reason": ""
   }
  ],
  "extras": {
