@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+21 Dec 19:00  REJECTED         Mike Tomlin twists knife with analysis on Steelers' costly tie with Ravens as locker room turns on Mike McCarthy  (Story focuses on NFL coaches and a game critique, not a soccer player's personal life)
 21 Dec 18:30  REJECTED         Welsh football legend Ryan Giggs mocked with anti-English chants by Argentina fans at Carlos Tevez farewell match - as ex-Man United star ro  (event already posted)
 21 Dec 18:30  POSTED           David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in
 21 Dec 18:00  REJECTED         Man Utd given hope of signing Richarlison despite £10m Trabzonspor deal  (transfer news, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 19 Dec 22:30  POSTED           Peter Crouch suffers painful fall on stage at Kasabian gig in front of thousands
 19 Dec 22:00  REJECTED         Liverpool vs Spurs: Visitors level as James Maddison's clever finish cancels out Cody Gakpo's opener  (Mainly a match report, not about a player's personal life)
 19 Dec 22:00  POSTED           Dominik Szoboszlai's wife says 'an attack of this kind cannot go unpunished' as statement issued
-19 Dec 21:30  REJECTED         Matheus Cunha makes admission on Man Utd team-mates - 'I can't look you in the eye'  (focuses on team dynamics, not personal lifestyle)
