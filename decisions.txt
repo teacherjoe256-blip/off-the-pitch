@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+21 Dec 16:00  POSTED           Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree
 21 Dec 15:30  REJECTED         Kai Havertz sends warning to Arsenal teammates after seeing trend continue vs Man Utd  (Focus on on‑pitch warning, not personal lifestyle)
 21 Dec 15:30  REJECTED         Roy Keane fires Bruno Fernandes warning after ‘worrying’ Manchester United claim  (focuses on match commentary and criticism, not personal life)
 21 Dec 15:30  REJECTED         Kai Havertz insists Man Utd are a ‘top team’ despite new Christmas low  (Story is about match comments, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 19 Dec 20:30  REJECTED         Gianluigi Donnarumma howler stuns Enzo Maresca back into Man City reality  (Match report about a goalkeeping error, not personal life)
 19 Dec 20:30  REJECTED         Erling Haaland offers respite to fans concerned about Man City's long-term future with double against Hull - but dithering Gianluigi Donnaru  (mainly a match report and club‑future discussion, not about Haaland's personal life)
 19 Dec 20:00  REJECTED         Krösche: ‘Milan right place for Camarda, won’t comment on Endrick and Mourinho controversy’  (Story focuses on club executive and transfer talk, not a player's personal life)
-19 Dec 20:00  REJECTED         Cruz Beckham surprises fans by bragging about unlikely present from Tom Cruise  (Not about a footballer and duplicate of earlier post)

@@ -125,12 +125,13 @@
   "Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas",
   "Why Rio Ferdinand Kissed Carlos Tevez’s Shirt in His Farewell Match",
   "Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match",
-  "Erling Haaland visits care home as Man City spread Christmas cheer"
+  "Erling Haaland visits care home as Man City spread Christmas cheer",
+  "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
-  "2026-12-21": 9
+  "2026-12-21": 10
  },
  "recent_players": [
   [
@@ -152,6 +153,10 @@
   [
    "Erling Haaland",
    "2026-12-21T15:30:18.250293+03:00"
+  ],
+  [
+   "Milos Kerkez",
+   "2026-12-21T16:00:41.561236+03:00"
   ]
  ],
  "queue": [
@@ -163,24 +168,9 @@
    "hook": "Beckham rolls into Bond Street with Romeo and his new flame—gift‑hunting in a Rolls‑Royce! 🎁🚗",
    "summary": "David Beckham was spotted on Bond Street in his black Rolls‑Royce Cullinan, picking up last‑minute Christmas presents with son Romeo and his girlfriend Kim Turnbull. The trio sported sleek winter looks – David in a navy jacket and cap, Romeo in a £95 Elwood hoodie, Kim in a cream trench coat and heeled boots. Fans noted the stylish family outing.",
    "found": "2026-12-21T13:30:16.610793+03:00"
-  },
-  {
-   "title": "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree",
-   "who": "Milos Kerkez",
-   "source": "Liverpool Echo",
-   "image": "https://i2-prod.liverpoolecho.co.uk/article35082514.ece/ALTERNATES/s1200d/1_GettyImages-2310834821.jpg",
-   "hook": "Milos Kerkez blocks haters like a pro! 🚫⚽",
-   "summary": "Milos Kerkez, Liverpool's left‑back, told reporters he’s fed up with fans whining about his low assist tally and revealed he’s been blocking critics on Instagram. The Serbian‑Hungarian explained the blocking spree was to protect his mental health, and supporters have mixed reactions, with some praising his honesty and others calling him a drama‑queen.",
-   "found": "2026-12-21T15:30:18.250293+03:00"
   }
  ],
  "decisions": [
-  {
-   "time": "19 Dec 20:00",
-   "title": "Cruz Beckham surprises fans by bragging about unlikely present from Tom Cruise",
-   "verdict": "rejected",
-   "reason": "Not about a footballer and duplicate of earlier post"
-  },
   {
    "time": "19 Dec 20:00",
    "title": "Krösche: ‘Milan right place for Camarda, won’t comment on Endrick and Mourinho controversy’",
@@ -654,6 +644,12 @@
    "title": "Kai Havertz sends warning to Arsenal teammates after seeing trend continue vs Man Utd",
    "verdict": "rejected",
    "reason": "Focus on on‑pitch warning, not personal lifestyle"
+  },
+  {
+   "time": "21 Dec 16:00",
+   "title": "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
