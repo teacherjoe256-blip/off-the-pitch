@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+21 Dec 13:30  REJECTED         Tottenham 'strike agreement' for Richarlison transfer exit as £10m deal gets green light  (transfer news, not personal lifestyle)
+21 Dec 13:30  SAVED FOR LATER  David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in
 21 Dec 12:30  POSTED           Why Rio Ferdinand Kissed Carlos Tevez’s Shirt in His Farewell Match
 21 Dec 12:00  POSTED           Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas
 21 Dec 11:00  POSTED           'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer aro
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 19 Dec 16:10  REJECTED         Mikel Arteta drops Martin Odegaard contract bombshell and issues Bukayo Saka injury update  (Contract & injury update)
 19 Dec 16:10  SAVED FOR LATER  Dominik Szoboszlai's wife says 'an attack of this kind cannot go unpunished' as statement issued
 19 Dec 16:10  REJECTED         Every word De Zerbi said on Cody Gakpo transfer hint, Mudryk, Richarlison and Williams-Barnett absence  (Article focuses on manager Roberto De Zerbi's press conference, not a player's personal life or lifestyle.)
-19 Dec 16:10  REJECTED         Tottenham predicted team vs Liverpool - De Zerbi makes surprise Mateus Fernandes decision  (focuses on squad selection and tactics, not a player's personal life)
-19 Dec 16:10  REJECTED         Liverpool star Ronald Araujo reveals he relied on sleeping pills before taking a break from football for mental health reasons - and opens u  (Mainly about mental health struggles, which counts as illness)
