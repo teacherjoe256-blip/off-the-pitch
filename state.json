@@ -121,7 +121,10 @@
   "9eae614842991c3b": "2026-12-22T00:00:19.074393+03:00",
   "3e7d6050d7427018": "2026-12-22T00:00:19.074393+03:00",
   "ed7b2e32259b7365": "2026-12-22T00:00:19.074393+03:00",
-  "891b9a6a0b0386f8": "2026-12-22T01:30:41.147181+03:00"
+  "891b9a6a0b0386f8": "2026-12-22T01:30:41.147181+03:00",
+  "9fda306b1af549f1": "2026-12-22T02:00:20.462425+03:00",
+  "b5af39a0f6522c19": "2026-12-22T02:00:20.462425+03:00",
+  "fe2975a11c51d4e7": "2026-12-22T02:00:20.462425+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -169,24 +172,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "20 Dec 09:00",
-   "title": "Cody Gakpo reminds Liverpool what they nearly lost as Andoni Iraola changes raise big questions",
-   "verdict": "rejected",
-   "reason": "Mainly a match analysis/talking points, not about personal life or off‑field moments"
-  },
-  {
-   "time": "20 Dec 10:30",
-   "title": "Leeds United Should Sign 16-Goal Moylan to Replace Aaronson",
-   "verdict": "rejected",
-   "reason": "transfer rumor, not personal life"
-  },
-  {
-   "time": "20 Dec 10:30",
-   "title": "Trabzonspor Make Move to Sign Richarlison From Tottenham Ahead of January",
-   "verdict": "rejected",
-   "reason": "Transfer news, not personal life"
-  },
   {
    "time": "20 Dec 10:30",
    "title": "Jeremy Jacquet is a Rolls Royce defender in the making: Liverpool star has surpassed expectations, repaid Andoni Iraola's faith tenfold - an",
@@ -648,6 +633,24 @@
    "title": "Gary Neville and Jamie Carragher disagree on four stars in Premier League team of the season",
    "verdict": "rejected",
    "reason": "Story is about pundits' team of the season picks, not a player's personal life or lifestyle."
+  },
+  {
+   "time": "22 Dec 02:00",
+   "title": "Only TWO Arsenal players make Gary Neville and Jamie Carragher's Premier League team of the season so far - as Liverpool legend says table-t",
+   "verdict": "rejected",
+   "reason": "Focuses on pundit team selection, not a player's personal life"
+  },
+  {
+   "time": "22 Dec 02:00",
+   "title": "Chelsea vs Aston Villa RECAP - Alysson double sinks Blues as Joao Pedro goal ruled out",
+   "verdict": "rejected",
+   "reason": "Match report, focuses on game details not personal life"
+  },
+  {
+   "time": "22 Dec 02:00",
+   "title": "Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?",
+   "verdict": "rejected",
+   "reason": "Mainly a match incident, not about personal life or off‑field moments"
   }
  ],
  "extras": {

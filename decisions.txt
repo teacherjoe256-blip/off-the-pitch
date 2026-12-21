@@ -1,5 +1,8 @@
 What the bot decided recently (newest first)
 
+22 Dec 02:00  REJECTED         Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?  (Mainly a match incident, not about personal life or off‑field moments)
+22 Dec 02:00  REJECTED         Chelsea vs Aston Villa RECAP - Alysson double sinks Blues as Joao Pedro goal ruled out  (Match report, focuses on game details not personal life)
+22 Dec 02:00  REJECTED         Only TWO Arsenal players make Gary Neville and Jamie Carragher's Premier League team of the season so far - as Liverpool legend says table-t  (Focuses on pundit team selection, not a player's personal life)
 22 Dec 01:30  REJECTED         Gary Neville and Jamie Carragher disagree on four stars in Premier League team of the season  (Story is about pundits' team of the season picks, not a player's personal life or lifestyle.)
 22 Dec 01:00  POSTED           Poll: Who would you want as your neighbour? 🏡
 22 Dec 00:30  POSTED           Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers
@@ -77,6 +80,3 @@ What the bot decided recently (newest first)
 20 Dec 13:00  REJECTED         Liverpool vs Tottenham highlights: James Maddison goal but Cody Gakpo scores twice  (match report, not personal life)
 20 Dec 10:30  REJECTED         Tottenham's need for goals is getting more desperate by the game: Spurs must act in the transfer market as Dominic Solanke struggles and £60  (focuses on on‑pitch performance and transfer talk, not personal life)
 20 Dec 10:30  REJECTED         Jeremy Jacquet is a Rolls Royce defender in the making: Liverpool star has surpassed expectations, repaid Andoni Iraola's faith tenfold - an  (focuses on on‑field performance, not personal life)
-20 Dec 10:30  REJECTED         Trabzonspor Make Move to Sign Richarlison From Tottenham Ahead of January  (Transfer news, not personal life)
-20 Dec 10:30  REJECTED         Leeds United Should Sign 16-Goal Moylan to Replace Aaronson  (transfer rumor, not personal life)
-20 Dec 09:00  REJECTED         Cody Gakpo reminds Liverpool what they nearly lost as Andoni Iraola changes raise big questions  (Mainly a match analysis/talking points, not about personal life or off‑field moments)
