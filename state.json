@@ -85,7 +85,8 @@
   "f37deb1a46cefcb9": "2026-12-21T10:00:19.590575+03:00",
   "828bd63dfd9a450f": "2026-12-21T10:30:16.824288+03:00",
   "83093f833e848279": "2026-12-21T11:00:37.431709+03:00",
-  "b04bd177d93f6e09": "2026-12-21T12:00:37.285844+03:00"
+  "b04bd177d93f6e09": "2026-12-21T12:00:37.285844+03:00",
+  "dba2c9d23a360e0d": "2026-12-21T12:30:16.437528+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -106,12 +107,13 @@
   "Mason Mount Names Two Best Stadiums He’s Played in",
   "Lamine Yamal makes a bold fashion statement at Barcelona leaving Joao Cancelo with a priceless reaction",
   "'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer around Manchester with quizzes, carol singing and a visit to children's hospital",
-  "Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas"
+  "Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas",
+  "Why Rio Ferdinand Kissed Carlos Tevez’s Shirt in His Farewell Match"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
-  "2026-12-21": 6
+  "2026-12-21": 7
  },
  "recent_players": [
   [
@@ -121,16 +123,14 @@
   [
    "David Beckham",
    "2026-12-21T12:00:37.285844+03:00"
+  ],
+  [
+   "Rio Ferdinand",
+   "2026-12-21T12:30:16.437528+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "19 Dec 16:10",
-   "title": "Fitness troubles, a 'bitter' Belgium farewell and facing the axe at Fenerbahce after four months: Romelu Lukaku's goal-laden career faces fi",
-   "verdict": "rejected",
-   "reason": "focuses on fitness, contract and club issues, not personal lifestyle"
-  },
   {
    "time": "19 Dec 16:10",
    "title": "Liverpool star Ronald Araujo reveals he relied on sleeping pills before taking a break from football for mental health reasons - and opens u",
@@ -602,6 +602,12 @@
   {
    "time": "21 Dec 12:00",
    "title": "Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "21 Dec 12:30",
+   "title": "Why Rio Ferdinand Kissed Carlos Tevez’s Shirt in His Farewell Match",
    "verdict": "POSTED",
    "reason": ""
   }

@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+21 Dec 12:30  POSTED           Why Rio Ferdinand Kissed Carlos Tevez’s Shirt in His Farewell Match
 21 Dec 12:00  POSTED           Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas
 21 Dec 11:00  POSTED           'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer aro
 21 Dec 10:30  REJECTED         Boca Juniors Fans Sing Controversial Chant as Ryan Giggs Appeared  (focus on fan chant, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 19 Dec 16:10  REJECTED         Every word De Zerbi said on Cody Gakpo transfer hint, Mudryk, Richarlison and Williams-Barnett absence  (Article focuses on manager Roberto De Zerbi's press conference, not a player's personal life or lifestyle.)
 19 Dec 16:10  REJECTED         Tottenham predicted team vs Liverpool - De Zerbi makes surprise Mateus Fernandes decision  (focuses on squad selection and tactics, not a player's personal life)
 19 Dec 16:10  REJECTED         Liverpool star Ronald Araujo reveals he relied on sleeping pills before taking a break from football for mental health reasons - and opens u  (Mainly about mental health struggles, which counts as illness)
-19 Dec 16:10  REJECTED         Fitness troubles, a 'bitter' Belgium farewell and facing the axe at Fenerbahce after four months: Romelu Lukaku's goal-laden career faces fi  (focuses on fitness, contract and club issues, not personal lifestyle)
