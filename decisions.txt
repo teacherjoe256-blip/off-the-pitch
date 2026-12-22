@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+22 Dec 13:30  REJECTED         Gary Neville and Jamie Carragher disagree over Ronald Araujo selection as Liverpool point made  (Story focuses on pundits debating Ronald Araujo's selection, not his personal life or off‑field activities.)
 22 Dec 13:00  REJECTED         Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig  (focuses on club dispute rather than personal life)
 22 Dec 12:30  REJECTED         Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing  (Focus on Giggs' comment about a player, not personal lifestyle)
 22 Dec 12:00  REJECTED         Gary Neville and Jamie Carragher agree on 'ridiculous' Man United transfer suggestion  (focuses on transfer speculation, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 20 Dec 22:30  POSTED           Mason Mount Names Two Best Stadiums He’s Played in
 20 Dec 22:30  REJECTED         Furious Steelers fans demand Mike McCarthy bench QB Mason Rudolph as Aaron Rodgers's replacement is booed early against the rival Ravens  (Focuses on game performance and fan reaction, not personal life or lifestyle.)
 20 Dec 21:00  REJECTED         Why Arsenal fans are booing Man Utd’s Harry Maguire after penalty controversy  (match controversy, not personal life)
-20 Dec 20:30  REJECTED         'Devastated David Beckham misses Brooklyn but there's 'always space at the Christmas table'  (duplicate of recent story)
