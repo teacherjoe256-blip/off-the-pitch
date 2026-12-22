@@ -161,7 +161,7 @@
   "2026-12-19": 11,
   "2026-12-20": 10,
   "2026-12-21": 11,
-  "2026-12-22": 3
+  "2026-12-22": 4
  },
  "recent_players": [
   [
@@ -175,12 +175,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "20 Dec 13:30",
-   "title": "James Maddison reveals what he told Chris Kavanagh as Tottenham penalty agreement reached",
-   "verdict": "rejected",
-   "reason": "Focuses on match controversy, not personal life"
-  },
   {
    "time": "20 Dec 15:00",
    "title": "Enzo Maresca offers sarcastic response to reporter who questions whether Gianluigi Donnarumma should stay in Man City's starting XI after go",
@@ -654,11 +648,18 @@
    "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
    "verdict": "rejected",
    "reason": "It's a match report focusing on on‑pitch performance, not personal life."
+  },
+  {
+   "time": "22 Dec 04:30",
+   "title": "Poll: Which legend had the best style back in the day? 😎",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-22T01:00:20.102150+03:00"
+   "2026-12-22T01:00:20.102150+03:00",
+   "2026-12-22T04:30:15.243775+03:00"
   ],
   "birthday": "2026-12-21",
   "onthisday": "2026-12-21"
