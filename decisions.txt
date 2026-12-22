@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+23 Dec 00:00  POSTED           Poll: Which legend lived the best life off the pitch? 🌴
 22 Dec 22:30  REJECTED         Roberto De Zerbi offers Richarlison update and clarifies Tottenham's January transfer plan  (Focus on transfer rumors and manager comments, not personal lifestyle)
 22 Dec 22:00  REJECTED         Dixon Adol Okello: Ugandan to man security operations for epic MC Alger, Club Africain duel in Algeria | CAF Champions League 2026/27  (Story is about a security officer, not a footballer’s personal life.)
 22 Dec 21:00  REJECTED         Roberto De Zerbi sends Dominic Solanke message as Tottenham wait on Richarlison sale  (Article focuses on team news and manager comments, not personal life.)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 12:00  POSTED           Victoria Beckham flaunts abs in tiny sports bra ahead of bittersweet family Christmas
 21 Dec 11:00  POSTED           'It's great to make the kids happy': Enzo Maresca joins Jeremy Doku, Phil Foden and Elliot Anderson as City stars spread Christmas cheer aro
 21 Dec 10:30  REJECTED         Boca Juniors Fans Sing Controversial Chant as Ryan Giggs Appeared  (focus on fan chant, not personal life)
-21 Dec 10:00  SKIPPED          Alejandro Garnacho sums up what he thinks about Man United in 'sad' social media post  (same headline as an earlier story)
