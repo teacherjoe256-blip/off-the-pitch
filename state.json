@@ -142,7 +142,9 @@
   "2f403c6024554720": "2026-12-22T15:00:20.435323+03:00",
   "29a7991f9111df2c": "2026-12-22T15:00:20.435323+03:00",
   "151aa8343f2b84f8": "2026-12-22T15:00:20.435323+03:00",
-  "53e22804197826f8": "2026-12-22T15:30:21.915889+03:00"
+  "53e22804197826f8": "2026-12-22T15:30:21.915889+03:00",
+  "e1b845628e3ebd89": "2026-12-22T16:00:23.118908+03:00",
+  "a6fd238bc9f89fda": "2026-12-22T16:00:23.118908+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -175,13 +177,14 @@
   "Lionel Messi's stunning wife Antonela 'impossible to be more beautiful' in braless dress",
   "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
   "David Beckham’s Response After Ferguson Named Four World-Class Man Utd Players",
-  "England superstar Bellingham honoured by hometown"
+  "England superstar Bellingham honoured by hometown",
+  "Peter Crouch leaves Abbie Clancy raging after 'fit' comment – 'you're not my friend'"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
   "2026-12-21": 11,
-  "2026-12-22": 11
+  "2026-12-22": 12
  },
  "recent_players": [
   [
@@ -203,22 +206,14 @@
   [
    "Jude Bellingham",
    "2026-12-22T15:30:21.915889+03:00"
+  ],
+  [
+   "Peter Crouch",
+   "2026-12-22T16:00:23.118908+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "20 Dec 23:30",
-   "title": "Lamine Yamal makes a bold fashion statement at Barcelona leaving Joao Cancelo with a priceless reaction",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "21 Dec 00:00",
-   "title": "Mikel Arteta spells out penalty reality in Premier League after firm warning",
-   "verdict": "rejected",
-   "reason": "focus on manager and penalty decision, not personal life"
-  },
   {
    "time": "21 Dec 00:00",
    "title": "Poll: Who would you swap lives with for a day? 💸",
@@ -684,6 +679,18 @@
   {
    "time": "22 Dec 15:30",
    "title": "England superstar Bellingham honoured by hometown",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "22 Dec 16:00",
+   "title": "Wayne Rooney is flooded with gushing compliments from fans over his 'new lease of life' and 'glowing confidence' as he lands new BBC job aft",
+   "verdict": "rejected",
+   "reason": "Duplicate of already posted story about Rooney's new BBC show"
+  },
+  {
+   "time": "22 Dec 16:00",
+   "title": "Peter Crouch leaves Abbie Clancy raging after 'fit' comment – 'you're not my friend'",
    "verdict": "POSTED",
    "reason": ""
   }

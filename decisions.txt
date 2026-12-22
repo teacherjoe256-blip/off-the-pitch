@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+22 Dec 16:00  POSTED           Peter Crouch leaves Abbie Clancy raging after 'fit' comment – 'you're not my friend'
+22 Dec 16:00  REJECTED         Wayne Rooney is flooded with gushing compliments from fans over his 'new lease of life' and 'glowing confidence' as he lands new BBC job aft  (Duplicate of already posted story about Rooney's new BBC show)
 22 Dec 15:30  POSTED           England superstar Bellingham honoured by hometown
 22 Dec 15:00  REJECTED         Xabi Alonso Responds to Gary Neville Calling Chelsea 'Immature and Naive' v Aston Villa  (Story is about a footballing comment, not personal life or lifestyle)
 22 Dec 15:00  REJECTED         Danny Welbeck having just ELEVEN touches against Aston Villa underlines how crucial Joao Pedro is - and why Cole Palmer and Morgan Rogers ar  (focuses on match performance and tactics rather than personal life or lifestyle)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 00:30  REJECTED         POLL: Do you agree with Bruno Fernandes that Manchester United definitely won't get relegated?  (focuses on club performance and relegation talk, not personal life)
 21 Dec 00:30  REJECTED         Patrice Evra Comments on Idea Argentina is a ‘Racist’ Country  (focuses on political comment, not personal/lifestyle content)
 21 Dec 00:00  POSTED           Poll: Who would you swap lives with for a day? 💸
-21 Dec 00:00  REJECTED         Mikel Arteta spells out penalty reality in Premier League after firm warning  (focus on manager and penalty decision, not personal life)
-20 Dec 23:30  POSTED           Lamine Yamal makes a bold fashion statement at Barcelona leaving Joao Cancelo with a priceless reaction
