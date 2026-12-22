@@ -137,7 +137,11 @@
   "4d389adfb75e7d75": "2026-12-22T13:30:19.060806+03:00",
   "29b09d8d09c632b5": "2026-12-22T14:00:18.918068+03:00",
   "439e621b32cfd778": "2026-12-22T14:00:18.918068+03:00",
-  "ffacd09162d61cfc": "2026-12-22T14:30:36.419006+03:00"
+  "ffacd09162d61cfc": "2026-12-22T14:30:36.419006+03:00",
+  "01a42172befdd6bc": "2026-12-22T15:00:20.435323+03:00",
+  "2f403c6024554720": "2026-12-22T15:00:20.435323+03:00",
+  "29a7991f9111df2c": "2026-12-22T15:00:20.435323+03:00",
+  "151aa8343f2b84f8": "2026-12-22T15:00:20.435323+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -168,13 +172,14 @@
   "Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers",
   "Wayne Rooney lands new BBC show with TV comedian after I'm A Celebrity victory",
   "Lionel Messi's stunning wife Antonela 'impossible to be more beautiful' in braless dress",
-  "Juventus star McKennie surprises random streamer: ‘I want to feel normal’"
+  "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
+  "David Beckham’s Response After Ferguson Named Four World-Class Man Utd Players"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
   "2026-12-21": 11,
-  "2026-12-22": 9
+  "2026-12-22": 10
  },
  "recent_players": [
   [
@@ -188,34 +193,14 @@
   [
    "Weston McKennie",
    "2026-12-22T14:30:36.419006+03:00"
+  ],
+  [
+   "David Beckham",
+   "2026-12-22T15:00:20.435323+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "20 Dec 22:30",
-   "title": "Bruno Fernandes issues defiant message after Man Utd fall to bottom spot at Christmas",
-   "verdict": "rejected",
-   "reason": "focuses on match result and team morale, not personal life"
-  },
-  {
-   "time": "20 Dec 23:00",
-   "title": "Watch: Roy Keane gets into heated exchange over Manchester United star after missed chances vs Arsenal",
-   "verdict": "rejected",
-   "reason": "Focus on on‑pitch criticism, not personal life or lifestyle"
-  },
-  {
-   "time": "20 Dec 23:00",
-   "title": "Every word Mikel Arteta said on Arsenal vs Man Utd, Tzolis, Maguire penalty and 'creepy' game",
-   "verdict": "rejected",
-   "reason": "Focus on manager's press conference, not personal lifestyle"
-  },
-  {
-   "time": "20 Dec 23:30",
-   "title": "Bruno Fernandes makes Man Utd relegation admission with Red Devils bottom at Christmas",
-   "verdict": "rejected",
-   "reason": "focus on team relegation talk, not personal/lifestyle details"
-  },
   {
    "time": "20 Dec 23:30",
    "title": "Mauricio Pochettino admits being BOTTOM at Christmas is a 'disaster' but he and captain Bruno Fernandes insist relegation won't happen to Ma",
@@ -671,6 +656,30 @@
    "title": "Wayne Rooney says he ‘doesn’t like losing’ ahead of fronting new football quiz show",
    "verdict": "rejected",
    "reason": "Duplicate of already posted story about Rooney's new BBC show"
+  },
+  {
+   "time": "22 Dec 15:00",
+   "title": "David Beckham’s Response After Ferguson Named Four World-Class Man Utd Players",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "22 Dec 15:00",
+   "title": "Steven Gerrard in running to replace Rangers successor as insider shares Liverpool legend intel",
+   "verdict": "rejected",
+   "reason": "managerial appointment news, not personal lifestyle content"
+  },
+  {
+   "time": "22 Dec 15:00",
+   "title": "Danny Welbeck having just ELEVEN touches against Aston Villa underlines how crucial Joao Pedro is - and why Cole Palmer and Morgan Rogers ar",
+   "verdict": "rejected",
+   "reason": "focuses on match performance and tactics rather than personal life or lifestyle"
+  },
+  {
+   "time": "22 Dec 15:00",
+   "title": "Xabi Alonso Responds to Gary Neville Calling Chelsea 'Immature and Naive' v Aston Villa",
+   "verdict": "rejected",
+   "reason": "Story is about a footballing comment, not personal life or lifestyle"
   }
  ],
  "extras": {

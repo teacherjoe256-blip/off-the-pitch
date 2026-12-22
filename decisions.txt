@@ -1,5 +1,9 @@
 What the bot decided recently (newest first)
 
+22 Dec 15:00  REJECTED         Xabi Alonso Responds to Gary Neville Calling Chelsea 'Immature and Naive' v Aston Villa  (Story is about a footballing comment, not personal life or lifestyle)
+22 Dec 15:00  REJECTED         Danny Welbeck having just ELEVEN touches against Aston Villa underlines how crucial Joao Pedro is - and why Cole Palmer and Morgan Rogers ar  (focuses on match performance and tactics rather than personal life or lifestyle)
+22 Dec 15:00  REJECTED         Steven Gerrard in running to replace Rangers successor as insider shares Liverpool legend intel  (managerial appointment news, not personal lifestyle content)
+22 Dec 15:00  POSTED           David Beckham’s Response After Ferguson Named Four World-Class Man Utd Players
 22 Dec 14:30  REJECTED         Wayne Rooney says he ‘doesn’t like losing’ ahead of fronting new football quiz show  (Duplicate of already posted story about Rooney's new BBC show)
 22 Dec 14:30  POSTED           Juventus star McKennie surprises random streamer: ‘I want to feel normal’
 22 Dec 14:00  SAVED FOR LATER  Juventus star McKennie surprises random streamer: ‘I want to feel normal’
@@ -76,7 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 00:00  REJECTED         Mikel Arteta spells out penalty reality in Premier League after firm warning  (focus on manager and penalty decision, not personal life)
 20 Dec 23:30  POSTED           Lamine Yamal makes a bold fashion statement at Barcelona leaving Joao Cancelo with a priceless reaction
 20 Dec 23:30  REJECTED         Mauricio Pochettino admits being BOTTOM at Christmas is a 'disaster' but he and captain Bruno Fernandes insist relegation won't happen to Ma  (Story is about manager/coach relegation talk, not personal lifestyle.)
-20 Dec 23:30  REJECTED         Bruno Fernandes makes Man Utd relegation admission with Red Devils bottom at Christmas  (focus on team relegation talk, not personal/lifestyle details)
-20 Dec 23:00  REJECTED         Every word Mikel Arteta said on Arsenal vs Man Utd, Tzolis, Maguire penalty and 'creepy' game  (Focus on manager's press conference, not personal lifestyle)
-20 Dec 23:00  REJECTED         Watch: Roy Keane gets into heated exchange over Manchester United star after missed chances vs Arsenal  (Focus on on‑pitch criticism, not personal life or lifestyle)
-20 Dec 22:30  REJECTED         Bruno Fernandes issues defiant message after Man Utd fall to bottom spot at Christmas  (focuses on match result and team morale, not personal life)
