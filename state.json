@@ -161,17 +161,11 @@
   "2026-12-19": 11,
   "2026-12-20": 10,
   "2026-12-21": 11,
-  "2026-12-22": 4
+  "2026-12-22": 5
  },
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "20 Dec 15:00",
-   "title": "Enzo Maresca offers sarcastic response to reporter who questions whether Gianluigi Donnarumma should stay in Man City's starting XI after go",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "20 Dec 15:00",
    "title": "Ure and Vargas set up Sevilla’s 4-0 win over Racing as Scuri scores on LaLiga debut",
@@ -645,12 +639,19 @@
    "title": "Poll: Which legend had the best style back in the day? 😎",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "22 Dec 07:30",
+   "title": "Poll: Who's the funniest footballer on social media? 😂",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
    "2026-12-22T01:00:20.102150+03:00",
-   "2026-12-22T04:30:15.243775+03:00"
+   "2026-12-22T04:30:15.243775+03:00",
+   "2026-12-22T07:30:17.277183+03:00"
   ],
   "birthday": "2026-12-21",
   "onthisday": "2026-12-21"
