@@ -132,7 +132,8 @@
   "8ac4d5e059de009a": "2026-12-22T09:30:19.457070+03:00",
   "1b641948885e8356": "2026-12-22T12:00:33.303478+03:00",
   "7e7edbbbe9c90199": "2026-12-22T12:00:33.303478+03:00",
-  "9a20f7deb972ee61": "2026-12-22T12:30:16.996900+03:00"
+  "9a20f7deb972ee61": "2026-12-22T12:30:16.996900+03:00",
+  "5190aa5d867d20f3": "2026-12-22T13:00:26.471723+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -177,12 +178,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "20 Dec 20:00",
-   "title": "Bradley Barcola's biggest problem is masking obvious Liverpool progress",
-   "verdict": "rejected",
-   "reason": "focuses on on-field performance, not personal life"
-  },
   {
    "time": "20 Dec 20:30",
    "title": "'Devastated David Beckham misses Brooklyn but there's 'always space at the Christmas table'",
@@ -656,6 +651,12 @@
    "title": "Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing",
    "verdict": "rejected",
    "reason": "Focus on Giggs' comment about a player, not personal lifestyle"
+  },
+  {
+   "time": "22 Dec 13:00",
+   "title": "Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig",
+   "verdict": "rejected",
+   "reason": "focuses on club dispute rather than personal life"
   }
  ],
  "extras": {
