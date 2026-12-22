@@ -146,7 +146,9 @@
   "e1b845628e3ebd89": "2026-12-22T16:00:23.118908+03:00",
   "a6fd238bc9f89fda": "2026-12-22T16:00:23.118908+03:00",
   "cb0a2976e691a8af": "2026-12-22T16:30:21.188504+03:00",
-  "e20d2b6a3ff8b4d1": "2026-12-22T17:00:20.883564+03:00"
+  "e20d2b6a3ff8b4d1": "2026-12-22T17:00:20.883564+03:00",
+  "65f8acedc1c0c2fe": "2026-12-22T18:30:37.400763+03:00",
+  "679eb933f580fab2": "2026-12-22T18:30:37.400763+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -190,10 +192,6 @@
  },
  "recent_players": [
   [
-   "Wayne Rooney",
-   "2026-12-22T12:00:33.303478+03:00"
-  ],
-  [
    "Lionel Messi",
    "2026-12-22T14:00:18.918068+03:00"
   ],
@@ -216,18 +214,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 00:30",
-   "title": "POLL: Do you agree with Bruno Fernandes that Manchester United definitely won't get relegated?",
-   "verdict": "rejected",
-   "reason": "focuses on club performance and relegation talk, not personal life"
-  },
-  {
-   "time": "21 Dec 03:00",
-   "title": "Victoria Beckham shows off her abs in a low-cut crop top while lifting weights in the gym as she and husband David prepare for Christmas wit",
-   "verdict": "rejected",
-   "reason": "Duplicate of recent Christmas‑Brooklyn story"
-  },
   {
    "time": "21 Dec 03:30",
    "title": "Poll: Who has the best drip? 👔🔥",
@@ -695,6 +681,18 @@
    "title": "'When's the penny going to drop? Almost giving two fingers to the club and fans': Roy Keane slates nightclub-partying Marcus Rashford and su",
    "verdict": "rejected",
    "reason": "Duplicate of already posted nightclub‑visit story"
+  },
+  {
+   "time": "22 Dec 18:30",
+   "title": "The people's player! Jude Bellingham breaks down in tears as he makes moving tribute to his grandmother after being awarded the Freedom of D",
+   "verdict": "rejected",
+   "reason": "Duplicate of recent 'England superstar Bellingham honoured by hometown' story"
+  },
+  {
+   "time": "22 Dec 18:30",
+   "title": "Jude Bellingham reduced to tears as England superstar given freedom of Dudley",
+   "verdict": "rejected",
+   "reason": "Duplicate of already posted story about Bellingham being honoured by his hometown"
   }
  ],
  "extras": {
