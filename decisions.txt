@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+22 Dec 12:30  REJECTED         Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing  (Focus on Giggs' comment about a player, not personal lifestyle)
 22 Dec 12:00  REJECTED         Gary Neville and Jamie Carragher agree on 'ridiculous' Man United transfer suggestion  (focuses on transfer speculation, not personal life)
 22 Dec 12:00  POSTED           Wayne Rooney lands new BBC show with TV comedian after I'm A Celebrity victory
 22 Dec 09:30  REJECTED         INEOS Idiocy Proven as Evra Reveals He Offered Victor Osimhen to Man Utd  (Transfer speculation, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 20 Dec 21:00  REJECTED         Why Arsenal fans are booing Man Utd’s Harry Maguire after penalty controversy  (match controversy, not personal life)
 20 Dec 20:30  REJECTED         'Devastated David Beckham misses Brooklyn but there's 'always space at the Christmas table'  (duplicate of recent story)
 20 Dec 20:00  REJECTED         Bradley Barcola's biggest problem is masking obvious Liverpool progress  (focuses on on-field performance, not personal life)
-20 Dec 20:00  REJECTED         How do Everton fans go through this every week? Toffees lacked fight and were so easy to play through in 2-1 defeat by Nottingham Forest, wh  (Mainly a match report about Everton vs Nottingham Forest, not about a player's personal life.)
