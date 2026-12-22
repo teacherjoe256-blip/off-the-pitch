@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+22 Dec 03:30  REJECTED         Alysson outshines Estevao as Villa's £10m Brazilian find impresses again  (It's a match report focusing on on‑pitch performance, not personal life.)
 22 Dec 02:30  REJECTED         Steelers Fans Are Convinced Aaron Rodgers Was Right About Mike McCarthy  (Story is about NFL coaches/players, not a soccer player's personal life.)
 22 Dec 02:30  REJECTED         'I have no interest in going back to the Premier League': Ollie Watkins insists he is 'very happy' at Al-Hilal despite his wife seeking sanc  (Primarily transfer speculation, not personal lifestyle; duplicate of earlier story)
 22 Dec 02:00  REJECTED         Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?  (Mainly a match incident, not about personal life or off‑field moments)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 20 Dec 15:00  REJECTED         Ure and Vargas set up Sevilla’s 4-0 win over Racing as Scuri scores on LaLiga debut  (Pure match report, no personal lifestyle focus)
 20 Dec 15:00  POSTED           Enzo Maresca offers sarcastic response to reporter who questions whether Gianluigi Donnarumma should stay in Man City's starting XI after go
 20 Dec 13:30  REJECTED         James Maddison reveals what he told Chris Kavanagh as Tottenham penalty agreement reached  (Focuses on match controversy, not personal life)
-20 Dec 13:00  REJECTED         Liverpool vs Tottenham highlights: James Maddison goal but Cody Gakpo scores twice  (match report, not personal life)
