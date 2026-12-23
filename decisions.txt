@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+23 Dec 18:00  REJECTED         Xabi Alonso issues Cole Palmer update after Chelsea star’s £4.5m mansion robbed  (focuses on burglary crime rather than lifestyle)
 23 Dec 17:30  REJECTED         Xabi Alonso gives update on Cole Palmer after Chelsea star’s house burglary  (It's a crime story, not lifestyle/fun content)
 23 Dec 16:30  REJECTED         Fabrizio Romano Drops Update on Man Utd Signing Eder Militao  (transfer news, not personal life)
 23 Dec 16:30  REJECTED         Cole Palmer’s mansion burgled during Chelsea match against Aston Villa  (Story focuses on a burglary crime, not personal lifestyle)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 17:00  REJECTED         Mikel Arteta snaps back at reporter after Arsenal jibe with sarcastic response  (Story focuses on manager Mikel Arteta, not a player's personal life)
 21 Dec 16:30  REJECTED         Vinicius Jr transfer latest as Arsenal get update on £109m deal after as Jose Mourinho admission  (Transfer/benching news, not personal life)
 21 Dec 16:00  POSTED           Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree
-21 Dec 15:30  REJECTED         Kai Havertz sends warning to Arsenal teammates after seeing trend continue vs Man Utd  (Focus on on‑pitch warning, not personal lifestyle)
