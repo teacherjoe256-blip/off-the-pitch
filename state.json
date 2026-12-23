@@ -169,7 +169,9 @@
   "5bb2084a6b5d0264": "2026-12-23T16:30:22.082161+03:00",
   "17a1dedc81662599": "2026-12-23T16:30:22.082161+03:00",
   "d73b219e84f7b67a": "2026-12-23T17:30:18.737593+03:00",
-  "5bafe2c829401809": "2026-12-23T18:00:22.874991+03:00"
+  "5bafe2c829401809": "2026-12-23T18:00:22.874991+03:00",
+  "41eda6e11b8892fc": "2026-12-23T18:30:18.956088+03:00",
+  "067b4d278cfbfa56": "2026-12-23T18:30:18.956088+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -204,30 +206,24 @@
   "David Beckham’s Response After Ferguson Named Four World-Class Man Utd Players",
   "England superstar Bellingham honoured by hometown",
   "Peter Crouch leaves Abbie Clancy raging after 'fit' comment – 'you're not my friend'",
-  "‘We Never Lost a Game’ - Ronaldo Nazario Names His Favourite Strike Partner"
+  "‘We Never Lost a Game’ - Ronaldo Nazario Names His Favourite Strike Partner",
+  "David Beckham and Sir Alex Ferguson 'bitterly disappointed' as true Man United thoughts emerge"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
   "2026-12-21": 11,
   "2026-12-22": 12,
-  "2026-12-23": 5
+  "2026-12-23": 6
  },
- "recent_players": [],
+ "recent_players": [
+  [
+   "David Beckham",
+   "2026-12-23T18:30:18.956088+03:00"
+  ]
+ ],
  "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 16:00",
-   "title": "Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "21 Dec 16:30",
-   "title": "Vinicius Jr transfer latest as Arsenal get update on £109m deal after as Jose Mourinho admission",
-   "verdict": "rejected",
-   "reason": "Transfer/benching news, not personal life"
-  },
   {
    "time": "21 Dec 17:00",
    "title": "Mikel Arteta snaps back at reporter after Arsenal jibe with sarcastic response",
@@ -695,6 +691,18 @@
    "title": "Xabi Alonso issues Cole Palmer update after Chelsea star’s £4.5m mansion robbed",
    "verdict": "rejected",
    "reason": "focuses on burglary crime rather than lifestyle"
+  },
+  {
+   "time": "23 Dec 18:30",
+   "title": "David Beckham and Sir Alex Ferguson 'bitterly disappointed' as true Man United thoughts emerge",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "23 Dec 18:30",
+   "title": "Dan Skelton and Sean Bowen in stitches as stars get gag gifts for 'Festive Four'",
+   "verdict": "rejected",
+   "reason": "no footballer involved, horse‑racing gag‑gift story"
   }
  ],
  "extras": {

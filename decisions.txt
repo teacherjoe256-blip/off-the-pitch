@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+23 Dec 18:30  REJECTED         Dan Skelton and Sean Bowen in stitches as stars get gag gifts for 'Festive Four'  (no footballer involved, horse‑racing gag‑gift story)
+23 Dec 18:30  POSTED           David Beckham and Sir Alex Ferguson 'bitterly disappointed' as true Man United thoughts emerge
 23 Dec 18:00  REJECTED         Xabi Alonso issues Cole Palmer update after Chelsea star’s £4.5m mansion robbed  (focuses on burglary crime rather than lifestyle)
 23 Dec 17:30  REJECTED         Xabi Alonso gives update on Cole Palmer after Chelsea star’s house burglary  (It's a crime story, not lifestyle/fun content)
 23 Dec 16:30  REJECTED         Fabrizio Romano Drops Update on Man Utd Signing Eder Militao  (transfer news, not personal life)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 17:30  REJECTED         Chelsea’s £65m summer transfer proving Cole Palmer right ahead of reunion  (focuses on transfer and on‑field partnership, not personal life)
 21 Dec 17:30  REJECTED         Man Utd given hope of signing Richarlison despite £10m Trabzonspor deal  (Mainly transfer rumor, not personal lifestyle content)
 21 Dec 17:00  REJECTED         Mikel Arteta snaps back at reporter after Arsenal jibe with sarcastic response  (Story focuses on manager Mikel Arteta, not a player's personal life)
-21 Dec 16:30  REJECTED         Vinicius Jr transfer latest as Arsenal get update on £109m deal after as Jose Mourinho admission  (Transfer/benching news, not personal life)
-21 Dec 16:00  POSTED           Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree
