@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+23 Dec 12:30  REJECTED         Cole Palmer’s £4.5m home burgled during Chelsea match while girlfriend was inside  (focus on burglary crime)
+23 Dec 12:30  REJECTED         Cole Palmer’s £4.5 million mansion robbed while Chelsea star’s girlfriend inside  (crime-focused burglary story)
 23 Dec 10:30  REJECTED         Jamie Carragher and Gary Neville overlooked Liverpool star who is now impossible to ignore  (focus on performance not personal life)
 23 Dec 10:30  REJECTED         Cole Palmer’s £4.5m mansion 'raided while he was playing and girlfriend was inside'  (focus on burglary crime)
 23 Dec 09:30  POSTED           ‘We Never Lost a Game’ - Ronaldo Nazario Names His Favourite Strike Partner
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 15:30  REJECTED         I block critics on social media - Kerkez  (duplicate of recent Kerkez social media blocking story)
 21 Dec 15:30  SAVED FOR LATER  Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree
 21 Dec 15:30  POSTED           Erling Haaland visits care home as Man City spread Christmas cheer
-21 Dec 14:30  POSTED           Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match
-21 Dec 14:30  REJECTED         Man Utd on red alert as Tottenham strike £10m Richarlison transfer agreement  (transfer news, not personal life)

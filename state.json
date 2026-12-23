@@ -159,7 +159,9 @@
   "6d974dee3861e5b5": "2026-12-23T02:30:16.375259+03:00",
   "a04350c51d4be993": "2026-12-23T09:30:35.120170+03:00",
   "37fa557c593f1554": "2026-12-23T10:30:16.338729+03:00",
-  "1e793dbd1f08017c": "2026-12-23T10:30:16.338729+03:00"
+  "1e793dbd1f08017c": "2026-12-23T10:30:16.338729+03:00",
+  "5207bda15fd032b4": "2026-12-23T12:30:18.466077+03:00",
+  "e4e312474e37e713": "2026-12-23T12:30:18.466077+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -211,18 +213,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 14:30",
-   "title": "Man Utd on red alert as Tottenham strike £10m Richarlison transfer agreement",
-   "verdict": "rejected",
-   "reason": "transfer news, not personal life"
-  },
-  {
-   "time": "21 Dec 14:30",
-   "title": "Lionel Messi stars and Ryan Giggs scores outrageous chip in emotional Carlos Tevez farewell match",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "21 Dec 15:30",
    "title": "Erling Haaland visits care home as Man City spread Christmas cheer",
@@ -690,6 +680,18 @@
    "title": "Jamie Carragher and Gary Neville overlooked Liverpool star who is now impossible to ignore",
    "verdict": "rejected",
    "reason": "focus on performance not personal life"
+  },
+  {
+   "time": "23 Dec 12:30",
+   "title": "Cole Palmer’s £4.5 million mansion robbed while Chelsea star’s girlfriend inside",
+   "verdict": "rejected",
+   "reason": "crime-focused burglary story"
+  },
+  {
+   "time": "23 Dec 12:30",
+   "title": "Cole Palmer’s £4.5m home burgled during Chelsea match while girlfriend was inside",
+   "verdict": "rejected",
+   "reason": "focus on burglary crime"
   }
  ],
  "extras": {
