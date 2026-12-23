@@ -175,7 +175,8 @@
   "8dd9afa9b3fc06fd": "2026-12-23T19:00:40.766167+03:00",
   "010d87252dfd6686": "2026-12-23T19:00:40.766167+03:00",
   "650888a05af56d79": "2026-12-23T20:00:23.862694+03:00",
-  "efda3c1f89516db5": "2026-12-23T20:00:23.862694+03:00"
+  "efda3c1f89516db5": "2026-12-23T20:00:23.862694+03:00",
+  "8ce65e54f42a75f8": "2026-12-23T20:30:17.841177+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -228,12 +229,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 18:30",
-   "title": "David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "21 Dec 18:30",
    "title": "Welsh football legend Ryan Giggs mocked with anti-English chants by Argentina fans at Carlos Tevez farewell match - as ex-Man United star ro",
@@ -707,6 +702,12 @@
    "title": "‘Manchester United should have been awarded a penalty’ for challenge on Patrick Dorgu in Crystal Palace loss",
    "verdict": "rejected",
    "reason": "Mainly a match incident and referee decision, not about a player's personal life or lifestyle."
+  },
+  {
+   "time": "23 Dec 20:30",
+   "title": "Brutal moment young Pittsburgh Penguins fan uses his moment in the spotlight to try and get Steelers coach Mike McCarthy fired",
+   "verdict": "rejected",
+   "reason": "Story focuses on NFL coach and a hockey fan, not a soccer player’s personal life."
   }
  ],
  "extras": {

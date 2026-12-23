@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+23 Dec 20:30  REJECTED         Brutal moment young Pittsburgh Penguins fan uses his moment in the spotlight to try and get Steelers coach Mike McCarthy fired  (Story focuses on NFL coach and a hockey fan, not a soccer player’s personal life.)
 23 Dec 20:00  REJECTED         ‘Manchester United should have been awarded a penalty’ for challenge on Patrick Dorgu in Crystal Palace loss  (Mainly a match incident and referee decision, not about a player's personal life or lifestyle.)
 23 Dec 20:00  REJECTED         Report Bremer targeted by Manchester United as Juventus set €50m asking price  (Transfer news, not personal life)
 23 Dec 19:00  REJECTED         Man United's January striker targets RANKED: Why Ivan Toney fits the profile, reasons for avoiding Jean-Philippe Mateta - and is Paul Schole  (focuses on transfer/strategic talk, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 20:00  REJECTED         Chelsea drop major Instagram hint over Joao Pedro return vs Aston Villa in huge boost  (focuses on injury update and possible squad selection)
 21 Dec 19:00  REJECTED         Mike Tomlin twists knife with analysis on Steelers' costly tie with Ravens as locker room turns on Mike McCarthy  (Story focuses on NFL coaches and a game critique, not a soccer player's personal life)
 21 Dec 18:30  REJECTED         Welsh football legend Ryan Giggs mocked with anti-English chants by Argentina fans at Carlos Tevez farewell match - as ex-Man United star ro  (event already posted)
-21 Dec 18:30  POSTED           David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in
