@@ -167,7 +167,8 @@
   "5a4be575f93e36bd": "2026-12-23T15:00:23.397055+03:00",
   "7b4596d10bb030cd": "2026-12-23T15:30:18.036773+03:00",
   "5bb2084a6b5d0264": "2026-12-23T16:30:22.082161+03:00",
-  "17a1dedc81662599": "2026-12-23T16:30:22.082161+03:00"
+  "17a1dedc81662599": "2026-12-23T16:30:22.082161+03:00",
+  "d73b219e84f7b67a": "2026-12-23T17:30:18.737593+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -214,12 +215,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 15:30",
-   "title": "Roy Keane fires Bruno Fernandes warning after ‘worrying’ Manchester United claim",
-   "verdict": "rejected",
-   "reason": "focuses on match commentary and criticism, not personal life"
-  },
   {
    "time": "21 Dec 15:30",
    "title": "Kai Havertz sends warning to Arsenal teammates after seeing trend continue vs Man Utd",
@@ -693,6 +688,12 @@
    "title": "Fabrizio Romano Drops Update on Man Utd Signing Eder Militao",
    "verdict": "rejected",
    "reason": "transfer news, not personal life"
+  },
+  {
+   "time": "23 Dec 17:30",
+   "title": "Xabi Alonso gives update on Cole Palmer after Chelsea star’s house burglary",
+   "verdict": "rejected",
+   "reason": "It's a crime story, not lifestyle/fun content"
   }
  ],
  "extras": {
