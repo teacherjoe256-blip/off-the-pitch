@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+23 Dec 20:00  REJECTED         ‘Manchester United should have been awarded a penalty’ for challenge on Patrick Dorgu in Crystal Palace loss  (Mainly a match incident and referee decision, not about a player's personal life or lifestyle.)
+23 Dec 20:00  REJECTED         Report Bremer targeted by Manchester United as Juventus set €50m asking price  (Transfer news, not personal life)
 23 Dec 19:00  REJECTED         Man United's January striker targets RANKED: Why Ivan Toney fits the profile, reasons for avoiding Jean-Philippe Mateta - and is Paul Schole  (focuses on transfer/strategic talk, not personal life)
 23 Dec 19:00  REJECTED         Cole Palmer update given after Chelsea star's home burgled with girlfriend inside  (focuses on burglary crime rather than lifestyle)
 23 Dec 18:30  REJECTED         Dan Skelton and Sean Bowen in stitches as stars get gag gifts for 'Festive Four'  (no footballer involved, horse‑racing gag‑gift story)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 19:00  REJECTED         Mike Tomlin twists knife with analysis on Steelers' costly tie with Ravens as locker room turns on Mike McCarthy  (Story focuses on NFL coaches and a game critique, not a soccer player's personal life)
 21 Dec 18:30  REJECTED         Welsh football legend Ryan Giggs mocked with anti-English chants by Argentina fans at Carlos Tevez farewell match - as ex-Man United star ro  (event already posted)
 21 Dec 18:30  POSTED           David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in
-21 Dec 18:00  REJECTED         Man Utd given hope of signing Richarlison despite £10m Trabzonspor deal  (transfer news, not personal life)
-21 Dec 17:30  REJECTED         Chelsea’s £65m summer transfer proving Cole Palmer right ahead of reunion  (focuses on transfer and on‑field partnership, not personal life)
