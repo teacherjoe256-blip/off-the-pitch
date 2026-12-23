@@ -186,7 +186,8 @@
   "fff7160533a45592": "2026-12-23T22:30:15.789831+03:00",
   "89c296675ab7bd18": "2026-12-23T23:30:31.157772+03:00",
   "5aacfad3d884003e": "2026-12-23T23:30:31.157772+03:00",
-  "69a4ca0b3eca152c": "2026-12-24T00:30:16.848944+03:00"
+  "69a4ca0b3eca152c": "2026-12-24T00:30:16.848944+03:00",
+  "842719fffcc66c8c": "2026-12-24T02:00:18.222490+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -225,7 +226,8 @@
   "David Beckham and Sir Alex Ferguson 'bitterly disappointed' as true Man United thoughts emerge",
   "Messi sends Christmas holiday greetings to \"his\" fans... Eldense's",
   "Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery",
-  "Coleen Rooney looks chic in a grey co-ord as she runs last minute Christmas errands in Cheshire"
+  "Coleen Rooney looks chic in a grey co-ord as she runs last minute Christmas errands in Cheshire",
+  "Kevin De Bruyne begins new life after Napoli nightmare: Ex-Man City star 'set to join PSV' after bitter end to time in Italy as player's frustrated wife finally gets her wish"
  ],
  "daily": {
   "2026-12-19": 11,
@@ -233,7 +235,7 @@
   "2026-12-21": 11,
   "2026-12-22": 12,
   "2026-12-23": 9,
-  "2026-12-24": 1
+  "2026-12-24": 2
  },
  "recent_players": [
   [
@@ -247,16 +249,14 @@
   [
    "Wayne Rooney",
    "2026-12-23T23:30:31.157772+03:00"
+  ],
+  [
+   "Kevin De Bruyne",
+   "2026-12-24T02:00:18.222490+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 00:00",
-   "title": "Mike McCarthy's Steelers nightmare worsens as injury to Aaron Rodgers' replacement forces his hand",
-   "verdict": "rejected",
-   "reason": "focuses on NFL coach and quarterback changes, not a soccer star's personal life"
-  },
   {
    "time": "22 Dec 00:00",
    "title": "Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers",
@@ -730,6 +730,12 @@
    "title": "Cristiano Ronaldo is a champion, scores, and crushes Messi in the race for 1,000 goals",
    "verdict": "rejected",
    "reason": "Story is about a match win and goal tally, not personal lifestyle"
+  },
+  {
+   "time": "24 Dec 02:00",
+   "title": "Kevin De Bruyne begins new life after Napoli nightmare: Ex-Man City star 'set to join PSV' after bitter end to time in Italy as player's fru",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
