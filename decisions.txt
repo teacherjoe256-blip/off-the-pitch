@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+23 Dec 13:00  REJECTED         How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed  (Story centers on team victory and celebration, not personal lifestyle of a single footballer.)
 23 Dec 12:30  REJECTED         Cole Palmer’s £4.5m home burgled during Chelsea match while girlfriend was inside  (focus on burglary crime)
 23 Dec 12:30  REJECTED         Cole Palmer’s £4.5 million mansion robbed while Chelsea star’s girlfriend inside  (crime-focused burglary story)
 23 Dec 10:30  REJECTED         Jamie Carragher and Gary Neville overlooked Liverpool star who is now impossible to ignore  (focus on performance not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 15:30  REJECTED         Richarlison finally set for Tottenham exit with transfer agreed  (mainly a transfer/contract story)
 21 Dec 15:30  REJECTED         I block critics on social media - Kerkez  (duplicate of recent Kerkez social media blocking story)
 21 Dec 15:30  SAVED FOR LATER  Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree
-21 Dec 15:30  POSTED           Erling Haaland visits care home as Man City spread Christmas cheer
