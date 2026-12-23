@@ -163,7 +163,8 @@
   "5207bda15fd032b4": "2026-12-23T12:30:18.466077+03:00",
   "e4e312474e37e713": "2026-12-23T12:30:18.466077+03:00",
   "a74602262985cdd2": "2026-12-23T13:00:24.011325+03:00",
-  "5e86771d6621beaf": "2026-12-23T14:00:21.265670+03:00"
+  "5e86771d6621beaf": "2026-12-23T14:00:21.265670+03:00",
+  "5a4be575f93e36bd": "2026-12-23T15:00:23.397055+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -215,12 +216,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 15:30",
-   "title": "I block critics on social media - Kerkez",
-   "verdict": "rejected",
-   "reason": "duplicate of recent Kerkez social media blocking story"
-  },
   {
    "time": "21 Dec 15:30",
    "title": "Richarlison finally set for Tottenham exit with transfer agreed",
@@ -694,6 +689,12 @@
    "title": "Paul Scholes tells Man United to sign Robert Lewandowski, 38, on loan to save them from relegation - after his wife raised concerns about ne",
    "verdict": "rejected",
    "reason": "Mainly transfer speculation, not a personal lifestyle story"
+  },
+  {
+   "time": "23 Dec 15:00",
+   "title": "Maresca insists releasing Trafford was not a mistake amid Donnarumma struggles",
+   "verdict": "rejected",
+   "reason": "Focuses on on‑pitch errors and manager comments, not personal life; already covered elsewhere"
   }
  ],
  "extras": {
