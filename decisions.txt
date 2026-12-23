@@ -1,5 +1,8 @@
 What the bot decided recently (newest first)
 
+23 Dec 22:30  REJECTED         Leeds Want El Khannouss to Form Dream Partnership With Calvert-Lewin  (Transfer speculation, not about personal life or lifestyle)
+23 Dec 22:30  REJECTED         Sir Alex Ferguson and David Beckham on the same page as they admit to Man Utd frustration  (Focuses on football frustration, not personal lifestyle)
+23 Dec 22:30  POSTED           Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery
 23 Dec 22:00  SAVED FOR LATER  Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery
 23 Dec 22:00  POSTED           Messi sends Christmas holiday greetings to "his" fans... Eldense's
 23 Dec 21:30  REJECTED         Dominic Calvert-Lewin backed to fire Leeds United into Europe - 'He's their talisman'  (focus on on‑field form, not personal life)
@@ -77,6 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 23:30  REJECTED         Rio Ferdinand kisses Diego Maradona’s shirt worn by Carlos Tevez in a touching moment at La Bombonera  (duplicate event already covered)
 21 Dec 23:00  REJECTED         Man United have perfect welcome gift for Igor Thiago as 'contact made' over stunning transfer  (transfer-focused story)
 21 Dec 23:00  REJECTED         Gary Neville and Jamie Carragher name teams of the season as only TWO Arsenal stars picked  (focuses on pundit team picks, not personal life)
-21 Dec 22:00  REJECTED         Chelsea vs Aston Villa: Emi Martinez and Morgan Rogers set to face former side in final crunch clash before Christmas  (Mainly a match preview/tactical story, not about a player's personal life)
-21 Dec 22:00  REJECTED         Xabi Alonso makes surprise Cole Palmer decision as Chelsea face Aston Villa in Premier League  (focuses on tactical bench decision)
-21 Dec 21:00  REJECTED         Man City star Jeremy Doku fined after his £200,000 Mercedes caught speeding  (Mainly about a court fine and legal issue, not personal lifestyle)

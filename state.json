@@ -181,7 +181,9 @@
   "6bbb0bc2e47175a4": "2026-12-23T21:30:30.750478+03:00",
   "e0a401a6c70c25c6": "2026-12-23T21:30:30.750478+03:00",
   "1c35acf6361ef855": "2026-12-23T22:00:19.621056+03:00",
-  "45002febe379ef37": "2026-12-23T22:00:19.621056+03:00"
+  "45002febe379ef37": "2026-12-23T22:00:19.621056+03:00",
+  "d569c6bcbc7ef4b0": "2026-12-23T22:30:15.789831+03:00",
+  "fff7160533a45592": "2026-12-23T22:30:15.789831+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -218,14 +220,15 @@
   "Peter Crouch leaves Abbie Clancy raging after 'fit' comment – 'you're not my friend'",
   "‘We Never Lost a Game’ - Ronaldo Nazario Names His Favourite Strike Partner",
   "David Beckham and Sir Alex Ferguson 'bitterly disappointed' as true Man United thoughts emerge",
-  "Messi sends Christmas holiday greetings to \"his\" fans... Eldense's"
+  "Messi sends Christmas holiday greetings to \"his\" fans... Eldense's",
+  "Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
   "2026-12-21": 11,
   "2026-12-22": 12,
-  "2026-12-23": 7
+  "2026-12-23": 8
  },
  "recent_players": [
   [
@@ -235,38 +238,14 @@
   [
    "Lionel Messi",
    "2026-12-23T22:00:19.621056+03:00"
+  ],
+  [
+   "Lamine Yamal",
+   "2026-12-23T22:30:15.789831+03:00"
   ]
  ],
- "queue": [
-  {
-   "title": "Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery",
-   "who": "Lamine Yamal",
-   "source": "Marca",
-   "image": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat/uploads/2026/12/23/Kw1hB1aaBMDztO.jpeg",
-   "hook": "Lamine Yamal’s dad hits the jackpot 🎉💰",
-   "summary": "Lamine Yamal’s father went absolutely bonkers after scooping €60,000 in Spain’s Christmas lottery. The ecstatic reaction was shared online, with fans cheering the lucky family. It’s a festive flash of fortune that adds a bright spot to the young Barcelona star’s off‑pitch life.",
-   "found": "2026-12-23T22:00:19.621056+03:00"
-  }
- ],
+ "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 21:00",
-   "title": "Man City star Jeremy Doku fined after his £200,000 Mercedes caught speeding",
-   "verdict": "rejected",
-   "reason": "Mainly about a court fine and legal issue, not personal lifestyle"
-  },
-  {
-   "time": "21 Dec 22:00",
-   "title": "Xabi Alonso makes surprise Cole Palmer decision as Chelsea face Aston Villa in Premier League",
-   "verdict": "rejected",
-   "reason": "focuses on tactical bench decision"
-  },
-  {
-   "time": "21 Dec 22:00",
-   "title": "Chelsea vs Aston Villa: Emi Martinez and Morgan Rogers set to face former side in final crunch clash before Christmas",
-   "verdict": "rejected",
-   "reason": "Mainly a match preview/tactical story, not about a player's personal life"
-  },
   {
    "time": "21 Dec 23:00",
    "title": "Gary Neville and Jamie Carragher name teams of the season as only TWO Arsenal stars picked",
@@ -728,6 +707,24 @@
    "title": "Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery",
    "verdict": "saved for later",
    "reason": ""
+  },
+  {
+   "time": "23 Dec 22:30",
+   "title": "Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "23 Dec 22:30",
+   "title": "Sir Alex Ferguson and David Beckham on the same page as they admit to Man Utd frustration",
+   "verdict": "rejected",
+   "reason": "Focuses on football frustration, not personal lifestyle"
+  },
+  {
+   "time": "23 Dec 22:30",
+   "title": "Leeds Want El Khannouss to Form Dream Partnership With Calvert-Lewin",
+   "verdict": "rejected",
+   "reason": "Transfer speculation, not about personal life or lifestyle"
   }
  ],
  "extras": {
