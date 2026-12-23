@@ -185,7 +185,8 @@
   "d569c6bcbc7ef4b0": "2026-12-23T22:30:15.789831+03:00",
   "fff7160533a45592": "2026-12-23T22:30:15.789831+03:00",
   "89c296675ab7bd18": "2026-12-23T23:30:31.157772+03:00",
-  "5aacfad3d884003e": "2026-12-23T23:30:31.157772+03:00"
+  "5aacfad3d884003e": "2026-12-23T23:30:31.157772+03:00",
+  "69a4ca0b3eca152c": "2026-12-24T00:30:16.848944+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -254,12 +255,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 00:00",
-   "title": "Thiago Silva’s Son, Iago Silva, Makes Step Up to England Under-16s",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "22 Dec 00:00",
    "title": "Mike McCarthy's Steelers nightmare worsens as injury to Aaron Rodgers' replacement forces his hand",
@@ -733,6 +728,12 @@
    "title": "Poll: Who would you want as your neighbour? 🏡",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "24 Dec 00:30",
+   "title": "Cristiano Ronaldo is a champion, scores, and crushes Messi in the race for 1,000 goals",
+   "verdict": "rejected",
+   "reason": "Story is about a match win and goal tally, not personal lifestyle"
   }
  ],
  "extras": {
