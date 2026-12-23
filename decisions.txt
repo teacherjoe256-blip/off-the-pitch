@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+23 Dec 22:00  SAVED FOR LATER  Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery
+23 Dec 22:00  POSTED           Messi sends Christmas holiday greetings to "his" fans... Eldense's
 23 Dec 21:30  REJECTED         Dominic Calvert-Lewin backed to fire Leeds United into Europe - 'He's their talisman'  (focus on on‑field form, not personal life)
 23 Dec 21:30  REJECTED         Roberto Lewandowski ‘to Manchester United on loan’ as Mauricio Pochettino draws up striker shortlist  (mainly transfer speculation)
 23 Dec 21:30  REJECTED         David Beckham's telling Man United comment after he's told takeover would be a 'statement'  (Story focuses on Beckham's comment about a Man United takeover, not his personal life or lifestyle.)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 22:00  REJECTED         Chelsea vs Aston Villa: Emi Martinez and Morgan Rogers set to face former side in final crunch clash before Christmas  (Mainly a match preview/tactical story, not about a player's personal life)
 21 Dec 22:00  REJECTED         Xabi Alonso makes surprise Cole Palmer decision as Chelsea face Aston Villa in Premier League  (focuses on tactical bench decision)
 21 Dec 21:00  REJECTED         Man City star Jeremy Doku fined after his £200,000 Mercedes caught speeding  (Mainly about a court fine and legal issue, not personal lifestyle)
-21 Dec 20:30  REJECTED         Inside the mindset of under-fire Man City star Gianluigi Donnarumma - 'he's got the jitters'  (focuses on form and mindset, not personal life)
-21 Dec 20:30  REJECTED         Romeo Lavia sends message to Liverpool fans after £65m transfer and makes Moises Caicedo claim  (Primarily transfer/club decision news)
