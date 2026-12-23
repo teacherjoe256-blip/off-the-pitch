@@ -176,7 +176,10 @@
   "010d87252dfd6686": "2026-12-23T19:00:40.766167+03:00",
   "650888a05af56d79": "2026-12-23T20:00:23.862694+03:00",
   "efda3c1f89516db5": "2026-12-23T20:00:23.862694+03:00",
-  "8ce65e54f42a75f8": "2026-12-23T20:30:17.841177+03:00"
+  "8ce65e54f42a75f8": "2026-12-23T20:30:17.841177+03:00",
+  "8f4f1e202d8b191e": "2026-12-23T21:30:30.750478+03:00",
+  "6bbb0bc2e47175a4": "2026-12-23T21:30:30.750478+03:00",
+  "e0a401a6c70c25c6": "2026-12-23T21:30:30.750478+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -229,24 +232,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 18:30",
-   "title": "Welsh football legend Ryan Giggs mocked with anti-English chants by Argentina fans at Carlos Tevez farewell match - as ex-Man United star ro",
-   "verdict": "rejected",
-   "reason": "event already posted"
-  },
-  {
-   "time": "21 Dec 19:00",
-   "title": "Mike Tomlin twists knife with analysis on Steelers' costly tie with Ravens as locker room turns on Mike McCarthy",
-   "verdict": "rejected",
-   "reason": "Story focuses on NFL coaches and a game critique, not a soccer player's personal life"
-  },
-  {
-   "time": "21 Dec 20:00",
-   "title": "Chelsea drop major Instagram hint over Joao Pedro return vs Aston Villa in huge boost",
-   "verdict": "rejected",
-   "reason": "focuses on injury update and possible squad selection"
-  },
   {
    "time": "21 Dec 20:30",
    "title": "Romeo Lavia sends message to Liverpool fans after £65m transfer and makes Moises Caicedo claim",
@@ -708,6 +693,24 @@
    "title": "Brutal moment young Pittsburgh Penguins fan uses his moment in the spotlight to try and get Steelers coach Mike McCarthy fired",
    "verdict": "rejected",
    "reason": "Story focuses on NFL coach and a hockey fan, not a soccer player’s personal life."
+  },
+  {
+   "time": "23 Dec 21:30",
+   "title": "David Beckham's telling Man United comment after he's told takeover would be a 'statement'",
+   "verdict": "rejected",
+   "reason": "Story focuses on Beckham's comment about a Man United takeover, not his personal life or lifestyle."
+  },
+  {
+   "time": "23 Dec 21:30",
+   "title": "Roberto Lewandowski ‘to Manchester United on loan’ as Mauricio Pochettino draws up striker shortlist",
+   "verdict": "rejected",
+   "reason": "mainly transfer speculation"
+  },
+  {
+   "time": "23 Dec 21:30",
+   "title": "Dominic Calvert-Lewin backed to fire Leeds United into Europe - 'He's their talisman'",
+   "verdict": "rejected",
+   "reason": "focus on on‑field form, not personal life"
   }
  ],
  "extras": {
