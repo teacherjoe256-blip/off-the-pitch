@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+23 Dec 03:00  POSTED           Poll: Who's the funniest footballer on social media? 😂
 23 Dec 02:30  REJECTED         Cole Palmer's £4.5million mansion 'burgled during Chelsea defeat' with girlfriend inside  (Story centers on a burglary (crime) rather than lifestyle)
 23 Dec 02:00  REJECTED         Cole Palmer's £4.5m Surrey mansion burgled during Chelsea match while his girlfriend was home  (crime-focused burglary story)
 23 Dec 02:00  REJECTED         Chelsea and England star Cole Palmer's '£4.5m mansion is ROBBED during Blues' 2-0 defeat by Aston Villa with his girlfriend Olivia Holder in  (Story centers on a burglary (crime) rather than lifestyle)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 14:00  REJECTED         Tottenham reach agreement to sell Richarlison for £10m... but Brazilian forward has not said yes to move  (transfer news, not personal lifestyle)
 21 Dec 13:30  REJECTED         Tottenham 'strike agreement' for Richarlison transfer exit as £10m deal gets green light  (transfer news, not personal lifestyle)
 21 Dec 13:30  SAVED FOR LATER  David Beckham is joined by his son Romeo and his girlfriend Kim Turnbull as they pick up last minute gifts during Christmas shopping trip in
-21 Dec 12:30  POSTED           Why Rio Ferdinand Kissed Carlos Tevez’s Shirt in His Farewell Match
