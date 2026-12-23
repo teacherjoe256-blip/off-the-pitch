@@ -156,7 +156,8 @@
   "e117a37c3d79cae4": "2026-12-22T22:30:20.717245+03:00",
   "ff7f6508ba5f759a": "2026-12-23T02:00:29.284889+03:00",
   "602bb83d188c3dd2": "2026-12-23T02:00:29.284889+03:00",
-  "6d974dee3861e5b5": "2026-12-23T02:30:16.375259+03:00"
+  "6d974dee3861e5b5": "2026-12-23T02:30:16.375259+03:00",
+  "a04350c51d4be993": "2026-12-23T09:30:35.120170+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -190,24 +191,24 @@
   "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
   "David Beckham’s Response After Ferguson Named Four World-Class Man Utd Players",
   "England superstar Bellingham honoured by hometown",
-  "Peter Crouch leaves Abbie Clancy raging after 'fit' comment – 'you're not my friend'"
+  "Peter Crouch leaves Abbie Clancy raging after 'fit' comment – 'you're not my friend'",
+  "‘We Never Lost a Game’ - Ronaldo Nazario Names His Favourite Strike Partner"
  ],
  "daily": {
   "2026-12-19": 11,
   "2026-12-20": 10,
   "2026-12-21": 11,
   "2026-12-22": 12,
-  "2026-12-23": 4
+  "2026-12-23": 5
  },
- "recent_players": [],
+ "recent_players": [
+  [
+   "Cristiano Ronaldo",
+   "2026-12-23T09:30:35.120170+03:00"
+  ]
+ ],
  "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 14:00",
-   "title": "Tottenham reach agreement to sell Richarlison for £10m... but Brazilian forward has not said yes to move",
-   "verdict": "rejected",
-   "reason": "transfer news, not personal lifestyle"
-  },
   {
    "time": "21 Dec 14:00",
    "title": "Tottenham agree to sell Richarlison to Trabzonspor",
@@ -679,6 +680,12 @@
   {
    "time": "23 Dec 08:00",
    "title": "Birthday post",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "23 Dec 09:30",
+   "title": "‘We Never Lost a Game’ - Ronaldo Nazario Names His Favourite Strike Partner",
    "verdict": "POSTED",
    "reason": ""
   }

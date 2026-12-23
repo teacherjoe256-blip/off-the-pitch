@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+23 Dec 09:30  POSTED           ‘We Never Lost a Game’ - Ronaldo Nazario Names His Favourite Strike Partner
 23 Dec 08:00  POSTED           Birthday post
 23 Dec 06:30  POSTED           Poll: Who would you want as your neighbour? 🏡
 23 Dec 03:00  POSTED           Poll: Who's the funniest footballer on social media? 😂
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 14:30  REJECTED         Man Utd on red alert as Tottenham strike £10m Richarlison transfer agreement  (transfer news, not personal life)
 21 Dec 14:00  REJECTED         Tottenham Reach Richarlison Transfer Agreement  (Mainly a transfer announcement, not personal life content)
 21 Dec 14:00  REJECTED         Tottenham agree to sell Richarlison to Trabzonspor  (Transfer news, not personal/lifestyle focus)
-21 Dec 14:00  REJECTED         Tottenham reach agreement to sell Richarlison for £10m... but Brazilian forward has not said yes to move  (transfer news, not personal lifestyle)
