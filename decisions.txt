@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+23 Dec 14:00  REJECTED         Paul Scholes tells Man United to sign Robert Lewandowski, 38, on loan to save them from relegation - after his wife raised concerns about ne  (Mainly transfer speculation, not a personal lifestyle story)
 23 Dec 13:00  REJECTED         How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed  (Story centers on team victory and celebration, not personal lifestyle of a single footballer.)
 23 Dec 12:30  REJECTED         Cole Palmer’s £4.5m home burgled during Chelsea match while girlfriend was inside  (focus on burglary crime)
 23 Dec 12:30  REJECTED         Cole Palmer’s £4.5 million mansion robbed while Chelsea star’s girlfriend inside  (crime-focused burglary story)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 15:30  REJECTED         Why Andy Robertson reunion illustrated a crossroads for Milos Kerkez in Liverpool career  (Story is about on‑field performance and competition, not personal life or lifestyle)
 21 Dec 15:30  REJECTED         Richarlison finally set for Tottenham exit with transfer agreed  (mainly a transfer/contract story)
 21 Dec 15:30  REJECTED         I block critics on social media - Kerkez  (duplicate of recent Kerkez social media blocking story)
-21 Dec 15:30  SAVED FOR LATER  Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree
