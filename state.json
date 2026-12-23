@@ -197,17 +197,11 @@
   "2026-12-20": 10,
   "2026-12-21": 11,
   "2026-12-22": 12,
-  "2026-12-23": 3
+  "2026-12-23": 4
  },
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 13:30",
-   "title": "Tottenham 'strike agreement' for Richarlison transfer exit as £10m deal gets green light",
-   "verdict": "rejected",
-   "reason": "transfer news, not personal lifestyle"
-  },
   {
    "time": "21 Dec 14:00",
    "title": "Tottenham reach agreement to sell Richarlison for £10m... but Brazilian forward has not said yes to move",
@@ -681,6 +675,12 @@
    "title": "Poll: Who would you want as your neighbour? 🏡",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "23 Dec 08:00",
+   "title": "Birthday post",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
@@ -689,7 +689,7 @@
    "2026-12-23T03:00:21.243853+03:00",
    "2026-12-23T06:30:15.776032+03:00"
   ],
-  "birthday": "2026-12-22",
+  "birthday": "2026-12-23",
   "onthisday": "2026-12-22"
  }
 }
