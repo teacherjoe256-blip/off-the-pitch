@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+24 Dec 02:30  REJECTED         Nicole Kidman's niece Lucia Hawley, 28, announces engagement to long-term boyfriend Henry Poole as she celebrates at Hollywood star's luxury  (story is about Nicole Kidman's niece, not a footballer)
 24 Dec 02:00  POSTED           Kevin De Bruyne begins new life after Napoli nightmare: Ex-Man City star 'set to join PSV' after bitter end to time in Italy as player's fru
 24 Dec 00:30  REJECTED         Cristiano Ronaldo is a champion, scores, and crushes Messi in the race for 1,000 goals  (Story is about a match win and goal tally, not personal lifestyle)
 24 Dec 00:00  POSTED           Poll: Who would you want as your neighbour? 🏡
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 22 Dec 01:30  REJECTED         Gary Neville and Jamie Carragher disagree on four stars in Premier League team of the season  (Story is about pundits' team of the season picks, not a player's personal life or lifestyle.)
 22 Dec 01:00  POSTED           Poll: Who would you want as your neighbour? 🏡
 22 Dec 00:30  POSTED           Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers
-22 Dec 00:00  SAVED FOR LATER  Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers

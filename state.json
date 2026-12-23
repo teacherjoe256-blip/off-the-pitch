@@ -187,7 +187,8 @@
   "89c296675ab7bd18": "2026-12-23T23:30:31.157772+03:00",
   "5aacfad3d884003e": "2026-12-23T23:30:31.157772+03:00",
   "69a4ca0b3eca152c": "2026-12-24T00:30:16.848944+03:00",
-  "842719fffcc66c8c": "2026-12-24T02:00:18.222490+03:00"
+  "842719fffcc66c8c": "2026-12-24T02:00:18.222490+03:00",
+  "c846861e57f0aade": "2026-12-24T02:30:18.887889+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -257,12 +258,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 00:00",
-   "title": "Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers",
-   "verdict": "saved for later",
-   "reason": ""
-  },
   {
    "time": "22 Dec 00:30",
    "title": "Kai Rooney, 17, bears uncanny resemblance to his dad Wayne as he enjoys festive day out with mum Coleen and three brothers",
@@ -736,6 +731,12 @@
    "title": "Kevin De Bruyne begins new life after Napoli nightmare: Ex-Man City star 'set to join PSV' after bitter end to time in Italy as player's fru",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "24 Dec 02:30",
+   "title": "Nicole Kidman's niece Lucia Hawley, 28, announces engagement to long-term boyfriend Henry Poole as she celebrates at Hollywood star's luxury",
+   "verdict": "rejected",
+   "reason": "story is about Nicole Kidman's niece, not a footballer"
   }
  ],
  "extras": {
