@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+23 Dec 16:30  REJECTED         Fabrizio Romano Drops Update on Man Utd Signing Eder Militao  (transfer news, not personal life)
+23 Dec 16:30  REJECTED         Cole Palmer’s mansion burgled during Chelsea match against Aston Villa  (Story focuses on a burglary crime, not personal lifestyle)
 23 Dec 15:30  REJECTED         Piero Hincapie has three career aims after signing new Arsenal contract  (Mainly about contract and career goals, not personal life or lifestyle)
 23 Dec 15:00  REJECTED         Maresca insists releasing Trafford was not a mistake amid Donnarumma struggles  (Focuses on on‑pitch errors and manager comments, not personal life; already covered elsewhere)
 23 Dec 14:00  REJECTED         Paul Scholes tells Man United to sign Robert Lewandowski, 38, on loan to save them from relegation - after his wife raised concerns about ne  (Mainly transfer speculation, not a personal lifestyle story)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 21 Dec 16:00  POSTED           Milos Kerkez hits back at Liverpool assists criticism and explains social media blocking spree
 21 Dec 15:30  REJECTED         Kai Havertz sends warning to Arsenal teammates after seeing trend continue vs Man Utd  (Focus on on‑pitch warning, not personal lifestyle)
 21 Dec 15:30  REJECTED         Roy Keane fires Bruno Fernandes warning after ‘worrying’ Manchester United claim  (focuses on match commentary and criticism, not personal life)
-21 Dec 15:30  REJECTED         Kai Havertz insists Man Utd are a ‘top team’ despite new Christmas low  (Story is about match comments, not personal life)
-21 Dec 15:30  REJECTED         Why Andy Robertson reunion illustrated a crossroads for Milos Kerkez in Liverpool career  (Story is about on‑field performance and competition, not personal life or lifestyle)
