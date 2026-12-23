@@ -231,7 +231,8 @@
   "2026-12-20": 10,
   "2026-12-21": 11,
   "2026-12-22": 12,
-  "2026-12-23": 9
+  "2026-12-23": 9,
+  "2026-12-24": 1
  },
  "recent_players": [
   [
@@ -253,12 +254,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "21 Dec 23:30",
-   "title": "Rio Ferdinand kisses Diego Maradona’s shirt worn by Carlos Tevez in a touching moment at La Bombonera",
-   "verdict": "rejected",
-   "reason": "duplicate event already covered"
-  },
   {
    "time": "22 Dec 00:00",
    "title": "Thiago Silva’s Son, Iago Silva, Makes Step Up to England Under-16s",
@@ -732,13 +727,17 @@
    "title": "Coleen Rooney looks chic in a grey co-ord as she runs last minute Christmas errands in Cheshire",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "24 Dec 00:00",
+   "title": "Poll: Who would you want as your neighbour? 🏡",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-23T00:00:21.075373+03:00",
-   "2026-12-23T03:00:21.243853+03:00",
-   "2026-12-23T06:30:15.776032+03:00"
+   "2026-12-24T00:00:18.784784+03:00"
   ],
   "birthday": "2026-12-23",
   "onthisday": "2026-12-23"
