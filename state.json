@@ -257,7 +257,8 @@
   "Stunning model puts grin back on Man Utd star Matthijs de Ligt's face after tough year",
   "David Beckham dons his festive jumper while Wayne and Coleen Rooney's boys pose in matching pyjamas as they lead the stars in celebrating Christmas Eve",
   "Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer",
-  "Lionel Messi Sent Savage Christmas Present to 160 Opponents"
+  "Lionel Messi Sent Savage Christmas Present to 160 Opponents",
+  "Lamine Yamal’s little brother spreads Christmas joy with a heartwarming gesture"
  ],
  "daily": {
   "2026-12-19": 11,
@@ -266,36 +267,20 @@
   "2026-12-22": 12,
   "2026-12-23": 9,
   "2026-12-24": 10,
-  "2026-12-25": 1
+  "2026-12-25": 2
  },
  "recent_players": [
   [
-   "Lamine Yamal",
-   "2026-12-24T20:30:19.489910+03:00"
-  ],
-  [
    "Lionel Messi",
    "2026-12-24T21:00:22.608542+03:00"
+  ],
+  [
+   "Lamine Yamal",
+   "2026-12-25T02:30:20.974272+03:00"
   ]
  ],
- "queue": [
-  {
-   "title": "Lamine Yamal’s little brother spreads Christmas joy with a heartwarming gesture",
-   "who": "Lamine Yamal",
-   "source": "Marca",
-   "image": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat/uploads/2026/12/24/6b2d89396daf9.png",
-   "hook": "Yamal’s sib turns Santa mode on! 🎅✨",
-   "summary": "Barcelona prodigy Lamine Yamal saw his little brother spread Christmas cheer with a sweet surprise for fans. The youngster’s heartfelt gesture quickly went viral, earning loads of love and festive emojis online. It’s a feel‑good family moment that’s lighting up the holiday feed.",
-   "found": "2026-12-25T00:30:34.649008+03:00"
-  }
- ],
+ "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 16:00",
-   "title": "Wayne Rooney is flooded with gushing compliments from fans over his 'new lease of life' and 'glowing confidence' as he lands new BBC job aft",
-   "verdict": "rejected",
-   "reason": "Duplicate of already posted story about Rooney's new BBC show"
-  },
   {
    "time": "22 Dec 16:00",
    "title": "Peter Crouch leaves Abbie Clancy raging after 'fit' comment – 'you're not my friend'",
@@ -769,6 +754,12 @@
    "title": "Richarlison's deal to play alongside Mo Salah: Trabzonspor reveal exact details of striker's salary after he agreed £10m move to end outcast",
    "verdict": "rejected",
    "reason": "focuses on transfer and contract details"
+  },
+  {
+   "time": "25 Dec 02:30",
+   "title": "Lamine Yamal’s little brother spreads Christmas joy with a heartwarming gesture",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
