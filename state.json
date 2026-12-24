@@ -209,7 +209,8 @@
   "1a607742e05832f1": "2026-12-24T19:30:15.614878+03:00",
   "5e066cd96813b854": "2026-12-24T20:30:19.489910+03:00",
   "ff59521918fca85e": "2026-12-24T20:30:19.489910+03:00",
-  "552d8f670939e42a": "2026-12-24T21:00:22.608542+03:00"
+  "552d8f670939e42a": "2026-12-24T21:00:22.608542+03:00",
+  "53336c93bd930e8e": "2026-12-25T00:00:17.465057+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -262,7 +263,8 @@
   "2026-12-21": 11,
   "2026-12-22": 12,
   "2026-12-23": 9,
-  "2026-12-24": 10
+  "2026-12-24": 10,
+  "2026-12-25": 1
  },
  "recent_players": [
   [
@@ -280,18 +282,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 15:00",
-   "title": "Steven Gerrard in running to replace Rangers successor as insider shares Liverpool legend intel",
-   "verdict": "rejected",
-   "reason": "managerial appointment news, not personal lifestyle content"
-  },
-  {
-   "time": "22 Dec 15:00",
-   "title": "Danny Welbeck having just ELEVEN touches against Aston Villa underlines how crucial Joao Pedro is - and why Cole Palmer and Morgan Rogers ar",
-   "verdict": "rejected",
-   "reason": "focuses on match performance and tactics rather than personal life or lifestyle"
-  },
   {
    "time": "22 Dec 15:00",
    "title": "Xabi Alonso Responds to Gary Neville Calling Chelsea 'Immature and Naive' v Aston Villa",
@@ -759,13 +749,23 @@
    "title": "Lionel Messi Sent Savage Christmas Present to 160 Opponents",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "25 Dec 00:00",
+   "title": "Rita Ora, David Beckham and more stars celebrate Christmas Eve in style",
+   "verdict": "rejected",
+   "reason": "Duplicate Christmas Eve celebration already covered"
+  },
+  {
+   "time": "25 Dec 00:00",
+   "title": "Poll: Who would win a FIFA/EA FC match between them? 🎮",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-24T00:00:18.784784+03:00",
-   "2026-12-24T03:30:35.151685+03:00",
-   "2026-12-24T07:00:22.515737+03:00"
+   "2026-12-25T00:00:17.465057+03:00"
   ],
   "birthday": "2026-12-24",
   "onthisday": "2026-12-24"
