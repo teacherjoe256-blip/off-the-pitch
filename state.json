@@ -200,7 +200,9 @@
   "cd3958d7e8a20781": "2026-12-24T15:30:22.883253+03:00",
   "bb057cb77789ba41": "2026-12-24T15:30:22.883253+03:00",
   "3d66ac4fbfab22c5": "2026-12-24T16:00:26.381454+03:00",
-  "77739c80167103ca": "2026-12-24T16:30:19.910782+03:00"
+  "77739c80167103ca": "2026-12-24T16:30:19.910782+03:00",
+  "19235d820ea89090": "2026-12-24T17:00:23.610713+03:00",
+  "9d21ac13529e830e": "2026-12-24T17:00:23.610713+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -260,18 +262,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 12:00",
-   "title": "Gary Neville and Jamie Carragher agree on 'ridiculous' Man United transfer suggestion",
-   "verdict": "rejected",
-   "reason": "focuses on transfer speculation, not personal life"
-  },
-  {
-   "time": "22 Dec 12:30",
-   "title": "Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing",
-   "verdict": "rejected",
-   "reason": "Focus on Giggs' comment about a player, not personal lifestyle"
-  },
   {
    "time": "22 Dec 13:00",
    "title": "Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig",
@@ -739,6 +729,18 @@
    "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
    "verdict": "rejected",
    "reason": "Mainly a transfer news piece, not about his personal life or off‑pitch activities."
+  },
+  {
+   "time": "24 Dec 17:00",
+   "title": "David Moyes makes Everton transfer budget admission and addresses Luis Suarez and Michael Keane claims",
+   "verdict": "rejected",
+   "reason": "about manager and transfers, not player lifestyle"
+  },
+  {
+   "time": "24 Dec 17:00",
+   "title": "David Moyes press conference RECAP - Luis Suarez bid, Michael Keane interest and Everton transfer latest",
+   "verdict": "rejected",
+   "reason": "focuses on manager press conference and transfer speculation, not a player's personal life"
   }
  ],
  "extras": {
