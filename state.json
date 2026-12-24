@@ -196,7 +196,9 @@
   "9fa4b50ca2143ec1": "2026-12-24T11:00:21.768636+03:00",
   "f90759b818ce1771": "2026-12-24T12:30:17.122838+03:00",
   "847a8aefdf48cf4d": "2026-12-24T13:30:23.715287+03:00",
-  "c8ae54c4c6737407": "2026-12-24T14:00:19.513168+03:00"
+  "c8ae54c4c6737407": "2026-12-24T14:00:19.513168+03:00",
+  "cd3958d7e8a20781": "2026-12-24T15:30:22.883253+03:00",
+  "bb057cb77789ba41": "2026-12-24T15:30:22.883253+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -250,18 +252,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 08:00",
-   "title": "Birthday post",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "22 Dec 09:30",
-   "title": "Forget Alysson: Pau Torres Was Aston Villa's Star Man vs Chelsea, He Needs a New Deal",
-   "verdict": "rejected",
-   "reason": "Story focuses on performance and contract talks, not personal life"
-  },
   {
    "time": "22 Dec 09:30",
    "title": "INEOS Idiocy Proven as Evra Reveals He Offered Victor Osimhen to Man Utd",
@@ -729,6 +719,18 @@
    "title": "Roma to meet Chelsea winger Gittens’ agents after Christmas",
    "verdict": "rejected",
    "reason": "focus on transfer negotiations and fitness, not personal lifestyle"
+  },
+  {
+   "time": "24 Dec 15:30",
+   "title": "Tottenham confirm Richarlison transfer exit to finally put end to messy saga",
+   "verdict": "rejected",
+   "reason": "transfer news"
+  },
+  {
+   "time": "24 Dec 15:30",
+   "title": "Tottenham confirm £10m Richarlison exit ahead of January transfer window",
+   "verdict": "rejected",
+   "reason": "Mainly a transfer news piece, not personal lifestyle"
   }
  ],
  "extras": {

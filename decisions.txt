@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+24 Dec 15:30  REJECTED         Tottenham confirm £10m Richarlison exit ahead of January transfer window  (Mainly a transfer news piece, not personal lifestyle)
+24 Dec 15:30  REJECTED         Tottenham confirm Richarlison transfer exit to finally put end to messy saga  (transfer news)
 24 Dec 14:00  REJECTED         Roma to meet Chelsea winger Gittens’ agents after Christmas  (focus on transfer negotiations and fitness, not personal lifestyle)
 24 Dec 13:30  REJECTED         De Bruyne already begins new chapter away from Napoli  (Duplicate of existing Kevin De Bruyne new‑life story)
 24 Dec 12:30  REJECTED         Fiorentina and Real Madrid weigh up early end to Mastantuono loan  (Story is about loan/playing‑time issues, not personal life)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 22 Dec 12:00  REJECTED         Gary Neville and Jamie Carragher agree on 'ridiculous' Man United transfer suggestion  (focuses on transfer speculation, not personal life)
 22 Dec 12:00  POSTED           Wayne Rooney lands new BBC show with TV comedian after I'm A Celebrity victory
 22 Dec 09:30  REJECTED         INEOS Idiocy Proven as Evra Reveals He Offered Victor Osimhen to Man Utd  (Transfer speculation, not personal life)
-22 Dec 09:30  REJECTED         Forget Alysson: Pau Torres Was Aston Villa's Star Man vs Chelsea, He Needs a New Deal  (Story focuses on performance and contract talks, not personal life)
-22 Dec 08:00  POSTED           Birthday post
