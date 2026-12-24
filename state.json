@@ -203,7 +203,8 @@
   "77739c80167103ca": "2026-12-24T16:30:19.910782+03:00",
   "19235d820ea89090": "2026-12-24T17:00:23.610713+03:00",
   "9d21ac13529e830e": "2026-12-24T17:00:23.610713+03:00",
-  "3c4fd39cee0c6d06": "2026-12-24T17:30:20.112315+03:00"
+  "3c4fd39cee0c6d06": "2026-12-24T17:30:20.112315+03:00",
+  "108cfe24919e6630": "2026-12-24T18:00:21.627036+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -245,7 +246,8 @@
   "Coleen Rooney looks chic in a grey co-ord as she runs last minute Christmas errands in Cheshire",
   "Kevin De Bruyne begins new life after Napoli nightmare: Ex-Man City star 'set to join PSV' after bitter end to time in Italy as player's frustrated wife finally gets her wish",
   "Tini brings a Disney fairy tale to life with her Rapunzel-inspired wedding dress for Rodrigo De Paul",
-  "Stunning model puts grin back on Man Utd star Matthijs de Ligt's face after tough year"
+  "Stunning model puts grin back on Man Utd star Matthijs de Ligt's face after tough year",
+  "David Beckham dons his festive jumper while Wayne and Coleen Rooney's boys pose in matching pyjamas as they lead the stars in celebrating Christmas Eve"
  ],
  "daily": {
   "2026-12-19": 11,
@@ -253,22 +255,20 @@
   "2026-12-21": 11,
   "2026-12-22": 12,
   "2026-12-23": 9,
-  "2026-12-24": 7
+  "2026-12-24": 8
  },
  "recent_players": [
   [
    "Matthijs de Ligt",
    "2026-12-24T16:00:26.381454+03:00"
+  ],
+  [
+   "David Beckham",
+   "2026-12-24T18:00:21.627036+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 13:30",
-   "title": "Gary Neville and Jamie Carragher disagree over Ronald Araujo selection as Liverpool point made",
-   "verdict": "rejected",
-   "reason": "Story focuses on pundits debating Ronald Araujo's selection, not his personal life or off‑field activities."
-  },
   {
    "time": "22 Dec 14:00",
    "title": "Lionel Messi's stunning wife Antonela 'impossible to be more beautiful' in braless dress",
@@ -742,6 +742,12 @@
    "title": "Arsenal on alert as Real Madrid ‘ready to agree Vinicius Jr loan exit’",
    "verdict": "rejected",
    "reason": "Mainly about a transfer/loan saga, not personal life or off‑pitch content"
+  },
+  {
+   "time": "24 Dec 18:00",
+   "title": "David Beckham dons his festive jumper while Wayne and Coleen Rooney's boys pose in matching pyjamas as they lead the stars in celebrating Ch",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
