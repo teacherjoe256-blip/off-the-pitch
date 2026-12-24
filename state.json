@@ -238,13 +238,9 @@
   "2026-12-21": 11,
   "2026-12-22": 12,
   "2026-12-23": 9,
-  "2026-12-24": 5
+  "2026-12-24": 6
  },
  "recent_players": [
-  [
-   "Kevin De Bruyne",
-   "2026-12-24T02:00:18.222490+03:00"
-  ],
   [
    "Rodrigo De Paul",
    "2026-12-24T03:00:25.194155+03:00"
@@ -252,12 +248,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 02:00",
-   "title": "Only TWO Arsenal players make Gary Neville and Jamie Carragher's Premier League team of the season so far - as Liverpool legend says table-t",
-   "verdict": "rejected",
-   "reason": "Focuses on pundit team selection, not a player's personal life"
-  },
   {
    "time": "22 Dec 02:00",
    "title": "Chelsea vs Aston Villa RECAP - Alysson double sinks Blues as Joao Pedro goal ruled out",
@@ -731,6 +721,12 @@
    "title": "Poll: Who would you swap lives with for a day? 💸",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "24 Dec 08:00",
+   "title": "Birthday post",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
@@ -739,7 +735,7 @@
    "2026-12-24T03:30:35.151685+03:00",
    "2026-12-24T07:00:22.515737+03:00"
   ],
-  "birthday": "2026-12-23",
+  "birthday": "2026-12-24",
   "onthisday": "2026-12-23"
  }
 }
