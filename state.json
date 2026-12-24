@@ -198,7 +198,8 @@
   "847a8aefdf48cf4d": "2026-12-24T13:30:23.715287+03:00",
   "c8ae54c4c6737407": "2026-12-24T14:00:19.513168+03:00",
   "cd3958d7e8a20781": "2026-12-24T15:30:22.883253+03:00",
-  "bb057cb77789ba41": "2026-12-24T15:30:22.883253+03:00"
+  "bb057cb77789ba41": "2026-12-24T15:30:22.883253+03:00",
+  "3d66ac4fbfab22c5": "2026-12-24T16:00:26.381454+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -239,7 +240,8 @@
   "Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery",
   "Coleen Rooney looks chic in a grey co-ord as she runs last minute Christmas errands in Cheshire",
   "Kevin De Bruyne begins new life after Napoli nightmare: Ex-Man City star 'set to join PSV' after bitter end to time in Italy as player's frustrated wife finally gets her wish",
-  "Tini brings a Disney fairy tale to life with her Rapunzel-inspired wedding dress for Rodrigo De Paul"
+  "Tini brings a Disney fairy tale to life with her Rapunzel-inspired wedding dress for Rodrigo De Paul",
+  "Stunning model puts grin back on Man Utd star Matthijs de Ligt's face after tough year"
  ],
  "daily": {
   "2026-12-19": 11,
@@ -247,17 +249,16 @@
   "2026-12-21": 11,
   "2026-12-22": 12,
   "2026-12-23": 9,
-  "2026-12-24": 6
+  "2026-12-24": 7
  },
- "recent_players": [],
+ "recent_players": [
+  [
+   "Matthijs de Ligt",
+   "2026-12-24T16:00:26.381454+03:00"
+  ]
+ ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 09:30",
-   "title": "INEOS Idiocy Proven as Evra Reveals He Offered Victor Osimhen to Man Utd",
-   "verdict": "rejected",
-   "reason": "Transfer speculation, not personal life"
-  },
   {
    "time": "22 Dec 12:00",
    "title": "Wayne Rooney lands new BBC show with TV comedian after I'm A Celebrity victory",
@@ -731,6 +732,12 @@
    "title": "Tottenham confirm £10m Richarlison exit ahead of January transfer window",
    "verdict": "rejected",
    "reason": "Mainly a transfer news piece, not personal lifestyle"
+  },
+  {
+   "time": "24 Dec 16:00",
+   "title": "Stunning model puts grin back on Man Utd star Matthijs de Ligt's face after tough year",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {

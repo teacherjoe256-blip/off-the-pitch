@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+24 Dec 16:00  POSTED           Stunning model puts grin back on Man Utd star Matthijs de Ligt's face after tough year
 24 Dec 15:30  REJECTED         Tottenham confirm £10m Richarlison exit ahead of January transfer window  (Mainly a transfer news piece, not personal lifestyle)
 24 Dec 15:30  REJECTED         Tottenham confirm Richarlison transfer exit to finally put end to messy saga  (transfer news)
 24 Dec 14:00  REJECTED         Roma to meet Chelsea winger Gittens’ agents after Christmas  (focus on transfer negotiations and fitness, not personal lifestyle)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 22 Dec 12:30  REJECTED         Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing  (Focus on Giggs' comment about a player, not personal lifestyle)
 22 Dec 12:00  REJECTED         Gary Neville and Jamie Carragher agree on 'ridiculous' Man United transfer suggestion  (focuses on transfer speculation, not personal life)
 22 Dec 12:00  POSTED           Wayne Rooney lands new BBC show with TV comedian after I'm A Celebrity victory
-22 Dec 09:30  REJECTED         INEOS Idiocy Proven as Evra Reveals He Offered Victor Osimhen to Man Utd  (Transfer speculation, not personal life)
