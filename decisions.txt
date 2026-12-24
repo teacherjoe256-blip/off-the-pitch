@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+24 Dec 08:30  REJECTED         Alexander Isak may have found just what he needs as Liverpool seek perfect Christmas present  (Mainly about football news/club speculation, not personal life)
 24 Dec 08:00  POSTED           Birthday post
 24 Dec 07:00  POSTED           Poll: Who would you swap lives with for a day? 💸
 24 Dec 03:30  POSTED           Poll: Who has the best hairstyle? 💇‍♂️
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 22 Dec 02:30  REJECTED         Steelers Fans Are Convinced Aaron Rodgers Was Right About Mike McCarthy  (Story is about NFL coaches/players, not a soccer player's personal life.)
 22 Dec 02:30  REJECTED         'I have no interest in going back to the Premier League': Ollie Watkins insists he is 'very happy' at Al-Hilal despite his wife seeking sanc  (Primarily transfer speculation, not personal lifestyle; duplicate of earlier story)
 22 Dec 02:00  REJECTED         Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?  (Mainly a match incident, not about personal life or off‑field moments)
-22 Dec 02:00  REJECTED         Chelsea vs Aston Villa RECAP - Alysson double sinks Blues as Joao Pedro goal ruled out  (Match report, focuses on game details not personal life)

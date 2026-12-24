@@ -189,7 +189,8 @@
   "69a4ca0b3eca152c": "2026-12-24T00:30:16.848944+03:00",
   "842719fffcc66c8c": "2026-12-24T02:00:18.222490+03:00",
   "c846861e57f0aade": "2026-12-24T02:30:18.887889+03:00",
-  "09670f5f7f1f583c": "2026-12-24T03:00:25.194155+03:00"
+  "09670f5f7f1f583c": "2026-12-24T03:00:25.194155+03:00",
+  "a21ff8496d0a47e6": "2026-12-24T08:30:18.718563+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -248,12 +249,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 02:00",
-   "title": "Chelsea vs Aston Villa RECAP - Alysson double sinks Blues as Joao Pedro goal ruled out",
-   "verdict": "rejected",
-   "reason": "Match report, focuses on game details not personal life"
-  },
   {
    "time": "22 Dec 02:00",
    "title": "Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?",
@@ -727,6 +722,12 @@
    "title": "Birthday post",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "24 Dec 08:30",
+   "title": "Alexander Isak may have found just what he needs as Liverpool seek perfect Christmas present",
+   "verdict": "rejected",
+   "reason": "Mainly about football news/club speculation, not personal life"
   }
  ],
  "extras": {
