@@ -195,7 +195,8 @@
   "ec99a83d727dbeb3": "2026-12-24T11:00:21.768636+03:00",
   "9fa4b50ca2143ec1": "2026-12-24T11:00:21.768636+03:00",
   "f90759b818ce1771": "2026-12-24T12:30:17.122838+03:00",
-  "847a8aefdf48cf4d": "2026-12-24T13:30:23.715287+03:00"
+  "847a8aefdf48cf4d": "2026-12-24T13:30:23.715287+03:00",
+  "c8ae54c4c6737407": "2026-12-24T14:00:19.513168+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -249,12 +250,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 07:30",
-   "title": "Poll: Who's the funniest footballer on social media? 😂",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "22 Dec 08:00",
    "title": "Birthday post",
@@ -728,6 +723,12 @@
    "title": "De Bruyne already begins new chapter away from Napoli",
    "verdict": "rejected",
    "reason": "Duplicate of existing Kevin De Bruyne new‑life story"
+  },
+  {
+   "time": "24 Dec 14:00",
+   "title": "Roma to meet Chelsea winger Gittens’ agents after Christmas",
+   "verdict": "rejected",
+   "reason": "focus on transfer negotiations and fitness, not personal lifestyle"
   }
  ],
  "extras": {
@@ -737,6 +738,6 @@
    "2026-12-24T07:00:22.515737+03:00"
   ],
   "birthday": "2026-12-24",
-  "onthisday": "2026-12-23"
+  "onthisday": "2026-12-24"
  }
 }
