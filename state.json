@@ -206,7 +206,9 @@
   "3c4fd39cee0c6d06": "2026-12-24T17:30:20.112315+03:00",
   "108cfe24919e6630": "2026-12-24T18:00:21.627036+03:00",
   "d704ac8ff07aee24": "2026-12-24T19:00:23.008889+03:00",
-  "1a607742e05832f1": "2026-12-24T19:30:15.614878+03:00"
+  "1a607742e05832f1": "2026-12-24T19:30:15.614878+03:00",
+  "5e066cd96813b854": "2026-12-24T20:30:19.489910+03:00",
+  "ff59521918fca85e": "2026-12-24T20:30:19.489910+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -249,7 +251,8 @@
   "Kevin De Bruyne begins new life after Napoli nightmare: Ex-Man City star 'set to join PSV' after bitter end to time in Italy as player's frustrated wife finally gets her wish",
   "Tini brings a Disney fairy tale to life with her Rapunzel-inspired wedding dress for Rodrigo De Paul",
   "Stunning model puts grin back on Man Utd star Matthijs de Ligt's face after tough year",
-  "David Beckham dons his festive jumper while Wayne and Coleen Rooney's boys pose in matching pyjamas as they lead the stars in celebrating Christmas Eve"
+  "David Beckham dons his festive jumper while Wayne and Coleen Rooney's boys pose in matching pyjamas as they lead the stars in celebrating Christmas Eve",
+  "Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer"
  ],
  "daily": {
   "2026-12-19": 11,
@@ -257,7 +260,7 @@
   "2026-12-21": 11,
   "2026-12-22": 12,
   "2026-12-23": 9,
-  "2026-12-24": 8
+  "2026-12-24": 9
  },
  "recent_players": [
   [
@@ -267,22 +270,14 @@
   [
    "David Beckham",
    "2026-12-24T18:00:21.627036+03:00"
+  ],
+  [
+   "Lamine Yamal",
+   "2026-12-24T20:30:19.489910+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 14:30",
-   "title": "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "22 Dec 14:30",
-   "title": "Wayne Rooney says he ‘doesn’t like losing’ ahead of fronting new football quiz show",
-   "verdict": "rejected",
-   "reason": "Duplicate of already posted story about Rooney's new BBC show"
-  },
   {
    "time": "22 Dec 15:00",
    "title": "David Beckham’s Response After Ferguson Named Four World-Class Man Utd Players",
@@ -750,6 +745,18 @@
    "title": "Richarlison aims Tottenham dig in farewell message to those 'who let him down' after transfer",
    "verdict": "rejected",
    "reason": "mainly about transfer and farewell message"
+  },
+  {
+   "time": "24 Dec 20:30",
+   "title": "Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "24 Dec 20:30",
+   "title": "Lenny Henry petrified after spine-chilling encounter in the dead of night",
+   "verdict": "rejected",
+   "reason": "Story is about comedian Sir Lenny Henry, not a footballer"
   }
  ],
  "extras": {

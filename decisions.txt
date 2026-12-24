@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+24 Dec 20:30  REJECTED         Lenny Henry petrified after spine-chilling encounter in the dead of night  (Story is about comedian Sir Lenny Henry, not a footballer)
+24 Dec 20:30  POSTED           Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer
 24 Dec 19:30  REJECTED         Richarlison aims Tottenham dig in farewell message to those 'who let him down' after transfer  (mainly about transfer and farewell message)
 24 Dec 19:00  REJECTED         Alexis Mac Allister may finally get what he wants at Liverpool - but just not yet  (contract negotiation not personal life)
 24 Dec 18:00  POSTED           David Beckham dons his festive jumper while Wayne and Coleen Rooney's boys pose in matching pyjamas as they lead the stars in celebrating Ch
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 22 Dec 15:00  REJECTED         Danny Welbeck having just ELEVEN touches against Aston Villa underlines how crucial Joao Pedro is - and why Cole Palmer and Morgan Rogers ar  (focuses on match performance and tactics rather than personal life or lifestyle)
 22 Dec 15:00  REJECTED         Steven Gerrard in running to replace Rangers successor as insider shares Liverpool legend intel  (managerial appointment news, not personal lifestyle content)
 22 Dec 15:00  POSTED           David Beckham’s Response After Ferguson Named Four World-Class Man Utd Players
-22 Dec 14:30  REJECTED         Wayne Rooney says he ‘doesn’t like losing’ ahead of fronting new football quiz show  (Duplicate of already posted story about Rooney's new BBC show)
-22 Dec 14:30  POSTED           Juventus star McKennie surprises random streamer: ‘I want to feel normal’
