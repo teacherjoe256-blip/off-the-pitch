@@ -190,7 +190,8 @@
   "842719fffcc66c8c": "2026-12-24T02:00:18.222490+03:00",
   "c846861e57f0aade": "2026-12-24T02:30:18.887889+03:00",
   "09670f5f7f1f583c": "2026-12-24T03:00:25.194155+03:00",
-  "a21ff8496d0a47e6": "2026-12-24T08:30:18.718563+03:00"
+  "a21ff8496d0a47e6": "2026-12-24T08:30:18.718563+03:00",
+  "a6172be2f06fad62": "2026-12-24T09:30:19.774785+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -241,20 +242,9 @@
   "2026-12-23": 9,
   "2026-12-24": 6
  },
- "recent_players": [
-  [
-   "Rodrigo De Paul",
-   "2026-12-24T03:00:25.194155+03:00"
-  ]
- ],
+ "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 02:00",
-   "title": "Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?",
-   "verdict": "rejected",
-   "reason": "Mainly a match incident, not about personal life or off‑field moments"
-  },
   {
    "time": "22 Dec 02:30",
    "title": "'I have no interest in going back to the Premier League': Ollie Watkins insists he is 'very happy' at Al-Hilal despite his wife seeking sanc",
@@ -728,6 +718,12 @@
    "title": "Alexander Isak may have found just what he needs as Liverpool seek perfect Christmas present",
    "verdict": "rejected",
    "reason": "Mainly about football news/club speculation, not personal life"
+  },
+  {
+   "time": "24 Dec 09:30",
+   "title": "Deal Completed: Man Utd Make 'Last-Minute' Richarlison Move But INEOS Miss Out",
+   "verdict": "rejected",
+   "reason": "Mainly transfer news, not personal lifestyle content"
   }
  ],
  "extras": {
