@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+24 Dec 13:30  REJECTED         De Bruyne already begins new chapter away from Napoli  (Duplicate of existing Kevin De Bruyne new‑life story)
 24 Dec 12:30  REJECTED         Fiorentina and Real Madrid weigh up early end to Mastantuono loan  (Story is about loan/playing‑time issues, not personal life)
 24 Dec 11:00  REJECTED         Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season  (Story is about his on‑field performance and goal record, not his personal life or lifestyle.)
 24 Dec 11:00  REJECTED         Brooklyn Beckham and wife Nicola look cosier than ever in steamy snap amid family tension  (Story focuses on Brooklyn Beckham, not a footballer himself; David Beckham isn’t part of the piece.)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 22 Dec 09:30  REJECTED         Forget Alysson: Pau Torres Was Aston Villa's Star Man vs Chelsea, He Needs a New Deal  (Story focuses on performance and contract talks, not personal life)
 22 Dec 08:00  POSTED           Birthday post
 22 Dec 07:30  POSTED           Poll: Who's the funniest footballer on social media? 😂
-22 Dec 04:30  POSTED           Poll: Which legend had the best style back in the day? 😎
