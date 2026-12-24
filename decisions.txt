@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+24 Dec 17:30  REJECTED         Arsenal on alert as Real Madrid ‘ready to agree Vinicius Jr loan exit’  (Mainly about a transfer/loan saga, not personal life or off‑pitch content)
 24 Dec 17:00  REJECTED         David Moyes press conference RECAP - Luis Suarez bid, Michael Keane interest and Everton transfer latest  (focuses on manager press conference and transfer speculation, not a player's personal life)
 24 Dec 17:00  REJECTED         David Moyes makes Everton transfer budget admission and addresses Luis Suarez and Michael Keane claims  (about manager and transfers, not player lifestyle)
 24 Dec 16:30  REJECTED         Richarlison departs Spurs to join Trabzonspor in £10m deal  (Mainly a transfer news piece, not about his personal life or off‑pitch activities.)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 22 Dec 14:00  SAVED FOR LATER  Juventus star McKennie surprises random streamer: ‘I want to feel normal’
 22 Dec 14:00  POSTED           Lionel Messi's stunning wife Antonela 'impossible to be more beautiful' in braless dress
 22 Dec 13:30  REJECTED         Gary Neville and Jamie Carragher disagree over Ronald Araujo selection as Liverpool point made  (Story focuses on pundits debating Ronald Araujo's selection, not his personal life or off‑field activities.)
-22 Dec 13:00  REJECTED         Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig  (focuses on club dispute rather than personal life)
