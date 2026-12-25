@@ -281,19 +281,15 @@
   "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027"
  ],
  "daily": {
-  "2026-12-19": 11,
   "2026-12-20": 10,
   "2026-12-21": 11,
   "2026-12-22": 12,
   "2026-12-23": 9,
   "2026-12-24": 10,
-  "2026-12-25": 11
+  "2026-12-25": 11,
+  "2026-12-26": 1
  },
  "recent_players": [
-  [
-   "Mohamed Salah",
-   "2026-12-25T18:00:19.111815+03:00"
-  ],
   [
    "Erling Haaland",
    "2026-12-25T20:00:22.067030+03:00"
@@ -305,12 +301,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 09:30",
-   "title": "‘We Never Lost a Game’ - Ronaldo Nazario Names His Favourite Strike Partner",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "23 Dec 10:30",
    "title": "Cole Palmer’s £4.5m mansion 'raided while he was playing and girlfriend was inside'",
@@ -784,13 +774,17 @@
    "title": "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "26 Dec 00:00",
+   "title": "Poll: Who's the funniest footballer on social media? 😂",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-25T00:00:17.465057+03:00",
-   "2026-12-25T03:00:37.064555+03:00",
-   "2026-12-25T06:30:18.819587+03:00"
+   "2026-12-26T00:00:20.197783+03:00"
   ],
   "birthday": "2026-12-25",
   "onthisday": "2026-12-25"
