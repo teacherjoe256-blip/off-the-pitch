@@ -221,7 +221,8 @@
   "3ec17a23a0cadcd4": "2026-12-25T12:00:23.434485+03:00",
   "9097a58775322e43": "2026-12-25T12:30:18.033622+03:00",
   "9e381288a37e5e8c": "2026-12-25T14:00:20.263028+03:00",
-  "3b60a98fd3de495b": "2026-12-25T14:30:18.342664+03:00"
+  "3b60a98fd3de495b": "2026-12-25T14:30:18.342664+03:00",
+  "ca3f510cb63ecc2d": "2026-12-25T16:00:21.479638+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -297,12 +298,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 02:00",
-   "title": "Cole Palmer's £4.5m Surrey mansion burgled during Chelsea match while his girlfriend was home",
-   "verdict": "rejected",
-   "reason": "crime-focused burglary story"
-  },
   {
    "time": "23 Dec 02:30",
    "title": "Cole Palmer's £4.5million mansion 'burgled during Chelsea defeat' with girlfriend inside",
@@ -776,6 +771,12 @@
    "title": "Tottenham: Richarlison reacts with message to supporters as Spurs confirm £10m January transfer",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "25 Dec 16:00",
+   "title": "He Played With Robin van Persie & Rejected Newcastle - Now He's Doing 7 Years in Prison",
+   "verdict": "rejected",
+   "reason": "story focuses on crime and prison, not personal lifestyle"
   }
  ],
  "extras": {
