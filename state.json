@@ -226,7 +226,8 @@
   "a72b44d38d1e0da9": "2026-12-25T18:00:19.111815+03:00",
   "0709282e0b6c17e7": "2026-12-25T20:00:22.067030+03:00",
   "ff61e8eb52244977": "2026-12-25T21:30:18.314066+03:00",
-  "09725c7b9d8212fa": "2026-12-25T22:30:31.968028+03:00"
+  "09725c7b9d8212fa": "2026-12-25T22:30:31.968028+03:00",
+  "dad9f6e734cf0e0b": "2026-12-26T01:00:20.086905+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -278,7 +279,8 @@
   "Tottenham: Richarlison reacts with message to supporters as Spurs confirm £10m January transfer",
   "Why Mohamed Salah Posts Annual Photo Celebrating Christmas",
   "Man City: Erling Haaland Responds to Pep Guardiola's Christmas Threat",
-  "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027"
+  "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
+  "David and Victoria Beckham get into the festive cheer as they sing along to son Cruz's 2016 Christmas song in fun family video"
  ],
  "daily": {
   "2026-12-20": 10,
@@ -287,7 +289,7 @@
   "2026-12-23": 9,
   "2026-12-24": 10,
   "2026-12-25": 11,
-  "2026-12-26": 1
+  "2026-12-26": 2
  },
  "recent_players": [
   [
@@ -297,16 +299,14 @@
   [
    "Wayne Rooney",
    "2026-12-25T22:30:31.968028+03:00"
+  ],
+  [
+   "David Beckham",
+   "2026-12-26T01:00:20.086905+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 10:30",
-   "title": "Cole Palmer’s £4.5m mansion 'raided while he was playing and girlfriend was inside'",
-   "verdict": "rejected",
-   "reason": "focus on burglary crime"
-  },
   {
    "time": "23 Dec 10:30",
    "title": "Jamie Carragher and Gary Neville overlooked Liverpool star who is now impossible to ignore",
@@ -778,6 +778,12 @@
   {
    "time": "26 Dec 00:00",
    "title": "Poll: Who's the funniest footballer on social media? 😂",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "26 Dec 01:00",
+   "title": "David and Victoria Beckham get into the festive cheer as they sing along to son Cruz's 2016 Christmas song in fun family video",
    "verdict": "POSTED",
    "reason": ""
   }
