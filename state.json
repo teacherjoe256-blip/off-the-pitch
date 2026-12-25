@@ -218,7 +218,8 @@
   "eb0b346689cea8a5": "2026-12-25T11:30:18.579280+03:00",
   "6076c6cdb89d4b55": "2026-12-25T11:30:18.579280+03:00",
   "9fac64488e9c6807": "2026-12-25T12:00:23.434485+03:00",
-  "3ec17a23a0cadcd4": "2026-12-25T12:00:23.434485+03:00"
+  "3ec17a23a0cadcd4": "2026-12-25T12:00:23.434485+03:00",
+  "9097a58775322e43": "2026-12-25T12:30:18.033622+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -284,12 +285,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 22:30",
-   "title": "Roberto De Zerbi offers Richarlison update and clarifies Tottenham's January transfer plan",
-   "verdict": "rejected",
-   "reason": "Focus on transfer rumors and manager comments, not personal lifestyle"
-  },
   {
    "time": "23 Dec 00:00",
    "title": "Poll: Which legend lived the best life off the pitch? 🌴",
@@ -763,6 +758,12 @@
    "title": "Rayan Cherki Names the 6 ‘Best Dribblers’ in Football History",
    "verdict": "rejected",
    "reason": "focuses on Cherki's football opinion, not his personal life or lifestyle"
+  },
+  {
+   "time": "25 Dec 12:30",
+   "title": "5 Arsenal Gifts Mikel Arteta Would Like This Christmas",
+   "verdict": "rejected",
+   "reason": "Story focuses on manager Mikel Arteta, not personal lifestyle of a player"
   }
  ],
  "extras": {

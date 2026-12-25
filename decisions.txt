@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+25 Dec 12:30  REJECTED         5 Arsenal Gifts Mikel Arteta Would Like This Christmas  (Story focuses on manager Mikel Arteta, not personal lifestyle of a player)
 25 Dec 12:00  REJECTED         Rayan Cherki Names the 6 ‘Best Dribblers’ in Football History  (focuses on Cherki's football opinion, not his personal life or lifestyle)
 25 Dec 12:00  REJECTED         Vargas takes Masembe’s zero  (Story is about a boxer, not a footballer)
 25 Dec 11:30  REJECTED         Man Utd sign off on £46M defender and Mateta transfer in dream January window  (transfer news)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 23 Dec 02:00  REJECTED         Cole Palmer's £4.5m Surrey mansion burgled during Chelsea match while his girlfriend was home  (crime-focused burglary story)
 23 Dec 02:00  REJECTED         Chelsea and England star Cole Palmer's '£4.5m mansion is ROBBED during Blues' 2-0 defeat by Aston Villa with his girlfriend Olivia Holder in  (Story centers on a burglary (crime) rather than lifestyle)
 23 Dec 00:00  POSTED           Poll: Which legend lived the best life off the pitch? 🌴
-22 Dec 22:30  REJECTED         Roberto De Zerbi offers Richarlison update and clarifies Tottenham's January transfer plan  (Focus on transfer rumors and manager comments, not personal lifestyle)
