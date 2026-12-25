@@ -267,7 +267,7 @@
   "2026-12-22": 12,
   "2026-12-23": 9,
   "2026-12-24": 10,
-  "2026-12-25": 3
+  "2026-12-25": 4
  },
  "recent_players": [
   [
@@ -277,12 +277,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 16:30",
-   "title": "Tottenham Set For £10m Transfer Windfall As Richarlison Agrees Terms On Move",
-   "verdict": "rejected",
-   "reason": "transfer news, not personal lifestyle"
-  },
   {
    "time": "22 Dec 17:00",
    "title": "'When's the penny going to drop? Almost giving two fingers to the club and fans': Roy Keane slates nightclub-partying Marcus Rashford and su",
@@ -756,12 +750,19 @@
    "title": "Poll: Who has the best drip? 👔🔥",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "25 Dec 06:30",
+   "title": "Poll: Whose garage of cars would you take? 🏎️",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
    "2026-12-25T00:00:17.465057+03:00",
-   "2026-12-25T03:00:37.064555+03:00"
+   "2026-12-25T03:00:37.064555+03:00",
+   "2026-12-25T06:30:18.819587+03:00"
   ],
   "birthday": "2026-12-24",
   "onthisday": "2026-12-24"
