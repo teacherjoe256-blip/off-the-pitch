@@ -220,7 +220,8 @@
   "9fac64488e9c6807": "2026-12-25T12:00:23.434485+03:00",
   "3ec17a23a0cadcd4": "2026-12-25T12:00:23.434485+03:00",
   "9097a58775322e43": "2026-12-25T12:30:18.033622+03:00",
-  "9e381288a37e5e8c": "2026-12-25T14:00:20.263028+03:00"
+  "9e381288a37e5e8c": "2026-12-25T14:00:20.263028+03:00",
+  "3b60a98fd3de495b": "2026-12-25T14:30:18.342664+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -268,7 +269,8 @@
   "Lionel Messi Sent Savage Christmas Present to 160 Opponents",
   "Lamine Yamal’s little brother spreads Christmas joy with a heartwarming gesture",
   "Peter Crouch Recalled 2 Presents he Bought Rafa Benitez for Liverpool's Secret Santa",
-  "Celebrities who hate Christmas from 'Grinch' Wayne Rooney to miserable Noel Gallagher"
+  "Celebrities who hate Christmas from 'Grinch' Wayne Rooney to miserable Noel Gallagher",
+  "Tottenham: Richarlison reacts with message to supporters as Spurs confirm £10m January transfer"
  ],
  "daily": {
   "2026-12-19": 11,
@@ -277,7 +279,7 @@
   "2026-12-22": 12,
   "2026-12-23": 9,
   "2026-12-24": 10,
-  "2026-12-25": 7
+  "2026-12-25": 8
  },
  "recent_players": [
   [
@@ -287,16 +289,14 @@
   [
    "Wayne Rooney",
    "2026-12-25T14:00:20.263028+03:00"
+  ],
+  [
+   "Richarlison",
+   "2026-12-25T14:30:18.342664+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 02:00",
-   "title": "Chelsea and England star Cole Palmer's '£4.5m mansion is ROBBED during Blues' 2-0 defeat by Aston Villa with his girlfriend Olivia Holder in",
-   "verdict": "rejected",
-   "reason": "Story centers on a burglary (crime) rather than lifestyle"
-  },
   {
    "time": "23 Dec 02:00",
    "title": "Cole Palmer's £4.5m Surrey mansion burgled during Chelsea match while his girlfriend was home",
@@ -768,6 +768,12 @@
   {
    "time": "25 Dec 14:00",
    "title": "Celebrities who hate Christmas from 'Grinch' Wayne Rooney to miserable Noel Gallagher",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "25 Dec 14:30",
+   "title": "Tottenham: Richarlison reacts with message to supporters as Spurs confirm £10m January transfer",
    "verdict": "POSTED",
    "reason": ""
   }
