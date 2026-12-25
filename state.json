@@ -225,7 +225,8 @@
   "ca3f510cb63ecc2d": "2026-12-25T16:00:21.479638+03:00",
   "a72b44d38d1e0da9": "2026-12-25T18:00:19.111815+03:00",
   "0709282e0b6c17e7": "2026-12-25T20:00:22.067030+03:00",
-  "ff61e8eb52244977": "2026-12-25T21:30:18.314066+03:00"
+  "ff61e8eb52244977": "2026-12-25T21:30:18.314066+03:00",
+  "09725c7b9d8212fa": "2026-12-25T22:30:31.968028+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -276,7 +277,8 @@
   "Celebrities who hate Christmas from 'Grinch' Wayne Rooney to miserable Noel Gallagher",
   "Tottenham: Richarlison reacts with message to supporters as Spurs confirm £10m January transfer",
   "Why Mohamed Salah Posts Annual Photo Celebrating Christmas",
-  "Man City: Erling Haaland Responds to Pep Guardiola's Christmas Threat"
+  "Man City: Erling Haaland Responds to Pep Guardiola's Christmas Threat",
+  "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027"
  ],
  "daily": {
   "2026-12-19": 11,
@@ -285,7 +287,7 @@
   "2026-12-22": 12,
   "2026-12-23": 9,
   "2026-12-24": 10,
-  "2026-12-25": 10
+  "2026-12-25": 11
  },
  "recent_players": [
   [
@@ -295,16 +297,14 @@
   [
    "Erling Haaland",
    "2026-12-25T20:00:22.067030+03:00"
+  ],
+  [
+   "Wayne Rooney",
+   "2026-12-25T22:30:31.968028+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 08:00",
-   "title": "Birthday post",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "23 Dec 09:30",
    "title": "‘We Never Lost a Game’ - Ronaldo Nazario Names His Favourite Strike Partner",
@@ -778,6 +778,12 @@
    "title": "Watkins Transfer U-Turn, Simons Return - De Zerbi's Dream Tottenham Christmas",
    "verdict": "rejected",
    "reason": "Transfer news about players, not personal life"
+  },
+  {
+   "time": "25 Dec 22:30",
+   "title": "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
