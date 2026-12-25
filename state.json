@@ -267,13 +267,9 @@
   "2026-12-22": 12,
   "2026-12-23": 9,
   "2026-12-24": 10,
-  "2026-12-25": 2
+  "2026-12-25": 3
  },
  "recent_players": [
-  [
-   "Lionel Messi",
-   "2026-12-24T21:00:22.608542+03:00"
-  ],
   [
    "Lamine Yamal",
    "2026-12-25T02:30:20.974272+03:00"
@@ -281,12 +277,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 16:00",
-   "title": "Peter Crouch leaves Abbie Clancy raging after 'fit' comment – 'you're not my friend'",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "22 Dec 16:30",
    "title": "Tottenham Set For £10m Transfer Windfall As Richarlison Agrees Terms On Move",
@@ -760,11 +750,18 @@
    "title": "Lamine Yamal’s little brother spreads Christmas joy with a heartwarming gesture",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "25 Dec 03:00",
+   "title": "Poll: Who has the best drip? 👔🔥",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-25T00:00:17.465057+03:00"
+   "2026-12-25T00:00:17.465057+03:00",
+   "2026-12-25T03:00:37.064555+03:00"
   ],
   "birthday": "2026-12-24",
   "onthisday": "2026-12-24"
