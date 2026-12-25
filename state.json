@@ -214,7 +214,9 @@
   "b216adaf971eea1e": "2026-12-25T00:30:34.649008+03:00",
   "d219168e31474df6": "2026-12-25T00:30:34.649008+03:00",
   "828e6e5146643015": "2026-12-25T09:30:31.381483+03:00",
-  "8b40f8932d1529cb": "2026-12-25T10:30:15.179966+03:00"
+  "8b40f8932d1529cb": "2026-12-25T10:30:15.179966+03:00",
+  "eb0b346689cea8a5": "2026-12-25T11:30:18.579280+03:00",
+  "6076c6cdb89d4b55": "2026-12-25T11:30:18.579280+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -260,7 +262,8 @@
   "David Beckham dons his festive jumper while Wayne and Coleen Rooney's boys pose in matching pyjamas as they lead the stars in celebrating Christmas Eve",
   "Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer",
   "Lionel Messi Sent Savage Christmas Present to 160 Opponents",
-  "Lamine Yamal’s little brother spreads Christmas joy with a heartwarming gesture"
+  "Lamine Yamal’s little brother spreads Christmas joy with a heartwarming gesture",
+  "Peter Crouch Recalled 2 Presents he Bought Rafa Benitez for Liverpool's Secret Santa"
  ],
  "daily": {
   "2026-12-19": 11,
@@ -269,23 +272,16 @@
   "2026-12-22": 12,
   "2026-12-23": 9,
   "2026-12-24": 10,
-  "2026-12-25": 5
+  "2026-12-25": 6
  },
- "recent_players": [],
+ "recent_players": [
+  [
+   "Peter Crouch",
+   "2026-12-25T11:30:18.579280+03:00"
+  ]
+ ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 19:30",
-   "title": "Moises Caicedo makes Chelsea promise and his admission that will concern Xabi Alonso",
-   "verdict": "rejected",
-   "reason": "Focuses on match result and tactical comments, not personal lifestyle"
-  },
-  {
-   "time": "22 Dec 19:30",
-   "title": "Xabi Alonso responds after scathing Gary Neville criticism of ‘immature’ Chelsea",
-   "verdict": "rejected",
-   "reason": "focus on manager criticism and team performance, not personal life"
-  },
   {
    "time": "22 Dec 21:00",
    "title": "Roberto De Zerbi sends Dominic Solanke message as Tottenham wait on Richarlison sale",
@@ -753,6 +749,18 @@
    "title": "Man United's dream January transfer window with Mateta agreement and Everton raid",
    "verdict": "rejected",
    "reason": "focuses on club transfer news, not personal life"
+  },
+  {
+   "time": "25 Dec 11:30",
+   "title": "Peter Crouch Recalled 2 Presents he Bought Rafa Benitez for Liverpool's Secret Santa",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "25 Dec 11:30",
+   "title": "Man Utd sign off on £46M defender and Mateta transfer in dream January window",
+   "verdict": "rejected",
+   "reason": "transfer news"
   }
  ],
  "extras": {
