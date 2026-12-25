@@ -216,7 +216,9 @@
   "828e6e5146643015": "2026-12-25T09:30:31.381483+03:00",
   "8b40f8932d1529cb": "2026-12-25T10:30:15.179966+03:00",
   "eb0b346689cea8a5": "2026-12-25T11:30:18.579280+03:00",
-  "6076c6cdb89d4b55": "2026-12-25T11:30:18.579280+03:00"
+  "6076c6cdb89d4b55": "2026-12-25T11:30:18.579280+03:00",
+  "9fac64488e9c6807": "2026-12-25T12:00:23.434485+03:00",
+  "3ec17a23a0cadcd4": "2026-12-25T12:00:23.434485+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -282,18 +284,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "22 Dec 21:00",
-   "title": "Roberto De Zerbi sends Dominic Solanke message as Tottenham wait on Richarlison sale",
-   "verdict": "rejected",
-   "reason": "Article focuses on team news and manager comments, not personal life."
-  },
-  {
-   "time": "22 Dec 22:00",
-   "title": "Dixon Adol Okello: Ugandan to man security operations for epic MC Alger, Club Africain duel in Algeria | CAF Champions League 2026/27",
-   "verdict": "rejected",
-   "reason": "Story is about a security officer, not a footballer’s personal life."
-  },
   {
    "time": "22 Dec 22:30",
    "title": "Roberto De Zerbi offers Richarlison update and clarifies Tottenham's January transfer plan",
@@ -761,6 +751,18 @@
    "title": "Man Utd sign off on £46M defender and Mateta transfer in dream January window",
    "verdict": "rejected",
    "reason": "transfer news"
+  },
+  {
+   "time": "25 Dec 12:00",
+   "title": "Vargas takes Masembe’s zero",
+   "verdict": "rejected",
+   "reason": "Story is about a boxer, not a footballer"
+  },
+  {
+   "time": "25 Dec 12:00",
+   "title": "Rayan Cherki Names the 6 ‘Best Dribblers’ in Football History",
+   "verdict": "rejected",
+   "reason": "focuses on Cherki's football opinion, not his personal life or lifestyle"
   }
  ],
  "extras": {
