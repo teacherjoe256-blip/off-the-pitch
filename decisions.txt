@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+25 Dec 10:30  REJECTED         Man United's dream January transfer window with Mateta agreement and Everton raid  (focuses on club transfer news, not personal life)
 25 Dec 09:30  REJECTED         David Beckham's jaw-dropping net worth he could kickstart Man United takeover with  (focuses on takeover/business, not personal lifestyle)
 25 Dec 08:00  POSTED           Birthday post
 25 Dec 06:30  POSTED           Poll: Whose garage of cars would you take? 🏎️
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 22 Dec 21:00  REJECTED         Roberto De Zerbi sends Dominic Solanke message as Tottenham wait on Richarlison sale  (Article focuses on team news and manager comments, not personal life.)
 22 Dec 19:30  REJECTED         Xabi Alonso responds after scathing Gary Neville criticism of ‘immature’ Chelsea  (focus on manager criticism and team performance, not personal life)
 22 Dec 19:30  REJECTED         Moises Caicedo makes Chelsea promise and his admission that will concern Xabi Alonso  (Focuses on match result and tactical comments, not personal lifestyle)
-22 Dec 18:30  REJECTED         Jude Bellingham reduced to tears as England superstar given freedom of Dudley  (Duplicate of already posted story about Bellingham being honoured by his hometown)
