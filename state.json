@@ -227,7 +227,8 @@
   "0709282e0b6c17e7": "2026-12-25T20:00:22.067030+03:00",
   "ff61e8eb52244977": "2026-12-25T21:30:18.314066+03:00",
   "09725c7b9d8212fa": "2026-12-25T22:30:31.968028+03:00",
-  "dad9f6e734cf0e0b": "2026-12-26T01:00:20.086905+03:00"
+  "dad9f6e734cf0e0b": "2026-12-26T01:00:20.086905+03:00",
+  "6ea5a2fd1d37135d": "2026-12-26T02:00:21.650045+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -307,12 +308,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 10:30",
-   "title": "Jamie Carragher and Gary Neville overlooked Liverpool star who is now impossible to ignore",
-   "verdict": "rejected",
-   "reason": "focus on performance not personal life"
-  },
   {
    "time": "23 Dec 12:30",
    "title": "Cole Palmer’s £4.5 million mansion robbed while Chelsea star’s girlfriend inside",
@@ -786,6 +781,12 @@
    "title": "David and Victoria Beckham get into the festive cheer as they sing along to son Cruz's 2016 Christmas song in fun family video",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "26 Dec 02:00",
+   "title": "Many Tottenham fans have given up on him and the club are targeting attacking reinforcements over the next two transfer windows - so what do",
+   "verdict": "rejected",
+   "reason": "focuses on on‑field form and club plans"
   }
  ],
  "extras": {
