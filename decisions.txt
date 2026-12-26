@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+26 Dec 14:30  REJECTED         Dejan Lovren defends Mohamed Salah as Liverpool legend suffers backlash for Christmas photo  (Duplicate of recent Salah Christmas photo story)
 26 Dec 14:00  REJECTED         Rodrygo trains with group in December as return against Getafe on 3 January comes into view  (focus on injury recovery and match return, not personal lifestyle)
 26 Dec 14:00  REJECTED         Dejan Lovren leaps to Mohamed Salah's defence after backlash to Christmas photo  (Duplicate of existing story about Mohamed Salah's Christmas photo)
 26 Dec 14:00  REJECTED         Liverpool legend Mohamed Salah is defended against 'abandoning Islam' claims over his Christmas family photo by best friend in football, Dej  (Same annual Christmas photo event already covered)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 23 Dec 20:00  REJECTED         ‘Manchester United should have been awarded a penalty’ for challenge on Patrick Dorgu in Crystal Palace loss  (Mainly a match incident and referee decision, not about a player's personal life or lifestyle.)
 23 Dec 20:00  REJECTED         Report Bremer targeted by Manchester United as Juventus set €50m asking price  (Transfer news, not personal life)
 23 Dec 19:00  REJECTED         Man United's January striker targets RANKED: Why Ivan Toney fits the profile, reasons for avoiding Jean-Philippe Mateta - and is Paul Schole  (focuses on transfer/strategic talk, not personal life)
-23 Dec 19:00  REJECTED         Cole Palmer update given after Chelsea star's home burgled with girlfriend inside  (focuses on burglary crime rather than lifestyle)
