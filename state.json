@@ -290,17 +290,11 @@
   "2026-12-23": 9,
   "2026-12-24": 10,
   "2026-12-25": 11,
-  "2026-12-26": 4
+  "2026-12-26": 5
  },
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 13:00",
-   "title": "How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed",
-   "verdict": "rejected",
-   "reason": "Story centers on team victory and celebration, not personal lifestyle of a single footballer."
-  },
   {
    "time": "23 Dec 14:00",
    "title": "Paul Scholes tells Man United to sign Robert Lewandowski, 38, on loan to save them from relegation - after his wife raised concerns about ne",
@@ -774,6 +768,12 @@
    "title": "Poll: Which legend had the best style back in the day? 😎",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "26 Dec 08:00",
+   "title": "Birthday post",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
@@ -782,7 +782,7 @@
    "2026-12-26T03:30:27.465414+03:00",
    "2026-12-26T07:00:21.454259+03:00"
   ],
-  "birthday": "2026-12-25",
+  "birthday": "2026-12-26",
   "onthisday": "2026-12-25"
  }
 }
