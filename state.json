@@ -204,7 +204,8 @@
   "76f6530df6ec7b25": "2026-12-26T20:30:17.614585+03:00",
   "09bd24925795d40b": "2026-12-26T22:30:16.617213+03:00",
   "b2fcaa11c7aae1c5": "2026-12-26T23:00:30.252188+03:00",
-  "168a4735c72ea686": "2026-12-26T23:30:18.122285+03:00"
+  "168a4735c72ea686": "2026-12-26T23:30:18.122285+03:00",
+  "7d90da3748ab8510": "2026-12-27T01:00:29.956985+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -277,12 +278,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 23:30",
-   "title": "Christmas comes early for Cristiano! Ronaldo moves EIGHT goals away from 1000 target and leads Al-Nassr to Saudi Super Cup glory in wild sce",
-   "verdict": "rejected",
-   "reason": "mainly a match report and goal tally, not personal lifestyle"
-  },
   {
    "time": "23 Dec 23:30",
    "title": "Coleen Rooney looks chic in a grey co-ord as she runs last minute Christmas errands in Cheshire",
@@ -756,6 +751,12 @@
    "title": "Poll: Whose garage of cars would you take? 🏎️",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "27 Dec 01:00",
+   "title": "Gary Neville on Gianluigi Donnarumma after another costly error: ‘What is he doing?’",
+   "verdict": "rejected",
+   "reason": "Match‑error report, not personal/lifestyle content"
   }
  ],
  "extras": {
