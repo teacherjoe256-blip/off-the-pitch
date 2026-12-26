@@ -228,7 +228,9 @@
   "ff61e8eb52244977": "2026-12-25T21:30:18.314066+03:00",
   "09725c7b9d8212fa": "2026-12-25T22:30:31.968028+03:00",
   "dad9f6e734cf0e0b": "2026-12-26T01:00:20.086905+03:00",
-  "6ea5a2fd1d37135d": "2026-12-26T02:00:21.650045+03:00"
+  "6ea5a2fd1d37135d": "2026-12-26T02:00:21.650045+03:00",
+  "48580d86afaad9c1": "2026-12-26T11:30:18.783200+03:00",
+  "be8bb3aefdd7beec": "2026-12-26T11:30:18.783200+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -295,18 +297,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 14:00",
-   "title": "Paul Scholes tells Man United to sign Robert Lewandowski, 38, on loan to save them from relegation - after his wife raised concerns about ne",
-   "verdict": "rejected",
-   "reason": "Mainly transfer speculation, not a personal lifestyle story"
-  },
-  {
-   "time": "23 Dec 15:00",
-   "title": "Maresca insists releasing Trafford was not a mistake amid Donnarumma struggles",
-   "verdict": "rejected",
-   "reason": "Focuses on on‑pitch errors and manager comments, not personal life; already covered elsewhere"
-  },
   {
    "time": "23 Dec 15:30",
    "title": "Piero Hincapie has three career aims after signing new Arsenal contract",
@@ -774,6 +764,18 @@
    "title": "Birthday post",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "26 Dec 11:30",
+   "title": "Why Donnarumma is struggling - and what Man City should do",
+   "verdict": "rejected",
+   "reason": "focuses on on‑field performance and criticism, not personal life"
+  },
+  {
+   "time": "26 Dec 11:30",
+   "title": "Everton line-ups for Sunderland as Jack Grealish position changed and right-back decision made",
+   "verdict": "rejected",
+   "reason": "Line-up/tactical news, not personal life"
   }
  ],
  "extras": {
