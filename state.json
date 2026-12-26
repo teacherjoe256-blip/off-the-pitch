@@ -1,12 +1,5 @@
 {
  "seen": {
-  "7ee9de853272189b": "2026-12-19T13:10:10.200374+03:00",
-  "55a021f5f963a04f": "2026-12-19T13:10:10.200374+03:00",
-  "6a98f776f8e5bf65": "2026-12-19T13:10:10.200374+03:00",
-  "16796f90873b43a0": "2026-12-19T13:10:10.200374+03:00",
-  "418a0a2c081f8aff": "2026-12-19T13:10:10.200374+03:00",
-  "acb6e1e7d3996c9a": "2026-12-19T13:24:18.881921+03:00",
-  "579a39ddb602af79": "2026-12-19T13:24:18.881921+03:00",
   "e0442511a1591156": "2026-12-19T15:16:54.970946+03:00",
   "0e64f24ebd9e9c2e": "2026-12-19T15:50:43.069298+03:00",
   "6fc3dd0a22954017": "2026-12-19T15:50:43.069298+03:00",
@@ -232,7 +225,8 @@
   "48580d86afaad9c1": "2026-12-26T11:30:18.783200+03:00",
   "be8bb3aefdd7beec": "2026-12-26T11:30:18.783200+03:00",
   "6b2611cbe9a0beeb": "2026-12-26T12:00:20.869203+03:00",
-  "59c6e995d7ec8b93": "2026-12-26T13:00:18.399471+03:00"
+  "59c6e995d7ec8b93": "2026-12-26T13:00:18.399471+03:00",
+  "8e08d38a7eed2a4f": "2026-12-26T13:30:18.825427+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -299,12 +293,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 16:30",
-   "title": "Fabrizio Romano Drops Update on Man Utd Signing Eder Militao",
-   "verdict": "rejected",
-   "reason": "transfer news, not personal life"
-  },
   {
    "time": "23 Dec 17:30",
    "title": "Xabi Alonso gives update on Cole Palmer after Chelsea star’s house burglary",
@@ -776,6 +764,12 @@
   {
    "time": "26 Dec 13:00",
    "title": "David and Victoria Beckham show off singing skills with lively Christmas post",
+   "verdict": "skipped",
+   "reason": "same headline as an earlier story"
+  },
+  {
+   "time": "26 Dec 13:30",
+   "title": "David and Victoria Beckham surprise fans with lively Christmas singalong",
    "verdict": "skipped",
    "reason": "same headline as an earlier story"
   }

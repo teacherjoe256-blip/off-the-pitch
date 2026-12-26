@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+26 Dec 13:30  SKIPPED          David and Victoria Beckham surprise fans with lively Christmas singalong  (same headline as an earlier story)
 26 Dec 13:00  SKIPPED          David and Victoria Beckham show off singing skills with lively Christmas post  (same headline as an earlier story)
 26 Dec 12:00  REJECTED         Dejan Lovren Makes Feelings Clear After Mo Salah’s Christmas Day Post Causes a Stir  (Duplicate event – same Salah Christmas photo controversy already covered)
 26 Dec 11:30  REJECTED         Everton line-ups for Sunderland as Jack Grealish position changed and right-back decision made  (Line-up/tactical news, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 23 Dec 18:30  POSTED           David Beckham and Sir Alex Ferguson 'bitterly disappointed' as true Man United thoughts emerge
 23 Dec 18:00  REJECTED         Xabi Alonso issues Cole Palmer update after Chelsea star’s £4.5m mansion robbed  (focuses on burglary crime rather than lifestyle)
 23 Dec 17:30  REJECTED         Xabi Alonso gives update on Cole Palmer after Chelsea star’s house burglary  (It's a crime story, not lifestyle/fun content)
-23 Dec 16:30  REJECTED         Fabrizio Romano Drops Update on Man Utd Signing Eder Militao  (transfer news, not personal life)
