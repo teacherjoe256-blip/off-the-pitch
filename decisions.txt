@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+26 Dec 23:00  REJECTED         Hull 1 Liverpool 1 REACTION - Reds drop points in controversial fashion after Alexis Mac Allister goal  (Match report, not personal life)
 26 Dec 22:30  REJECTED         Dominic Solanke told what he must improve as Roberto De Zerbi sends struggling Tottenham star message  (focuses on on‑pitch performance, not personal life)
 26 Dec 20:30  REJECTED         Tottenham vs Bournemouth highlights - James Maddison strike secures three points for Spurs  (match report, not personal life)
 26 Dec 20:30  REJECTED         Tottenham talisman James Maddison drags Spurs out of their slump - and now it's more important than ever that he stays fit, writes MATT BARL  (Mainly a match report about his goal, not personal/lifestyle content)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 23 Dec 23:30  REJECTED         Christmas comes early for Cristiano! Ronaldo moves EIGHT goals away from 1000 target and leads Al-Nassr to Saudi Super Cup glory in wild sce  (mainly a match report and goal tally, not personal lifestyle)
 23 Dec 22:30  REJECTED         Leeds Want El Khannouss to Form Dream Partnership With Calvert-Lewin  (Transfer speculation, not about personal life or lifestyle)
 23 Dec 22:30  REJECTED         Sir Alex Ferguson and David Beckham on the same page as they admit to Man Utd frustration  (Focuses on football frustration, not personal lifestyle)
-23 Dec 22:30  POSTED           Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery
