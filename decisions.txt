@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+26 Dec 12:00  REJECTED         Dejan Lovren Makes Feelings Clear After Mo Salah’s Christmas Day Post Causes a Stir  (Duplicate event – same Salah Christmas photo controversy already covered)
 26 Dec 11:30  REJECTED         Everton line-ups for Sunderland as Jack Grealish position changed and right-back decision made  (Line-up/tactical news, not personal life)
 26 Dec 11:30  REJECTED         Why Donnarumma is struggling - and what Man City should do  (focuses on on‑field performance and criticism, not personal life)
 26 Dec 08:00  POSTED           Birthday post
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 23 Dec 17:30  REJECTED         Xabi Alonso gives update on Cole Palmer after Chelsea star’s house burglary  (It's a crime story, not lifestyle/fun content)
 23 Dec 16:30  REJECTED         Fabrizio Romano Drops Update on Man Utd Signing Eder Militao  (transfer news, not personal life)
 23 Dec 16:30  REJECTED         Cole Palmer’s mansion burgled during Chelsea match against Aston Villa  (Story focuses on a burglary crime, not personal lifestyle)
-23 Dec 15:30  REJECTED         Piero Hincapie has three career aims after signing new Arsenal contract  (Mainly about contract and career goals, not personal life or lifestyle)

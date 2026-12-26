@@ -230,7 +230,8 @@
   "dad9f6e734cf0e0b": "2026-12-26T01:00:20.086905+03:00",
   "6ea5a2fd1d37135d": "2026-12-26T02:00:21.650045+03:00",
   "48580d86afaad9c1": "2026-12-26T11:30:18.783200+03:00",
-  "be8bb3aefdd7beec": "2026-12-26T11:30:18.783200+03:00"
+  "be8bb3aefdd7beec": "2026-12-26T11:30:18.783200+03:00",
+  "6b2611cbe9a0beeb": "2026-12-26T12:00:20.869203+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -297,12 +298,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 15:30",
-   "title": "Piero Hincapie has three career aims after signing new Arsenal contract",
-   "verdict": "rejected",
-   "reason": "Mainly about contract and career goals, not personal life or lifestyle"
-  },
   {
    "time": "23 Dec 16:30",
    "title": "Cole Palmer’s mansion burgled during Chelsea match against Aston Villa",
@@ -776,6 +771,12 @@
    "title": "Everton line-ups for Sunderland as Jack Grealish position changed and right-back decision made",
    "verdict": "rejected",
    "reason": "Line-up/tactical news, not personal life"
+  },
+  {
+   "time": "26 Dec 12:00",
+   "title": "Dejan Lovren Makes Feelings Clear After Mo Salah’s Christmas Day Post Causes a Stir",
+   "verdict": "rejected",
+   "reason": "Duplicate event – same Salah Christmas photo controversy already covered"
   }
  ],
  "extras": {
