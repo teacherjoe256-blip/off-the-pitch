@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+26 Dec 15:30  REJECTED         The evolution of Frank Lampard: Coventry boss has made key changes to his style as he closes in on 300 games in management, with his beloved  (Story focuses on Lampard's managerial tactics and career, not personal life)
+26 Dec 15:30  REJECTED         Jean-Philippe Mateta opens the door to join Man Utd in huge transfer boost  (Transfer speculation, not personal lifestyle)
 26 Dec 15:00  SKIPPED          Coleen Rooney stuns in a gold dress as she shares snap of her family heading out for Christmas dinner  (same headline as an earlier story)
 26 Dec 14:30  REJECTED         Dejan Lovren defends Mohamed Salah as Liverpool legend suffers backlash for Christmas photo  (Duplicate of recent Salah Christmas photo story)
 26 Dec 14:00  REJECTED         Rodrygo trains with group in December as return against Getafe on 3 January comes into view  (focus on injury recovery and match return, not personal lifestyle)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 23 Dec 21:30  REJECTED         Roberto Lewandowski ‘to Manchester United on loan’ as Mauricio Pochettino draws up striker shortlist  (mainly transfer speculation)
 23 Dec 21:30  REJECTED         David Beckham's telling Man United comment after he's told takeover would be a 'statement'  (Story focuses on Beckham's comment about a Man United takeover, not his personal life or lifestyle.)
 23 Dec 20:30  REJECTED         Brutal moment young Pittsburgh Penguins fan uses his moment in the spotlight to try and get Steelers coach Mike McCarthy fired  (Story focuses on NFL coach and a hockey fan, not a soccer player’s personal life.)
-23 Dec 20:00  REJECTED         ‘Manchester United should have been awarded a penalty’ for challenge on Patrick Dorgu in Crystal Palace loss  (Mainly a match incident and referee decision, not about a player's personal life or lifestyle.)
-23 Dec 20:00  REJECTED         Report Bremer targeted by Manchester United as Juventus set €50m asking price  (Transfer news, not personal life)
