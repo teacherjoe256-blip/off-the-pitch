@@ -290,7 +290,7 @@
   "2026-12-23": 9,
   "2026-12-24": 10,
   "2026-12-25": 11,
-  "2026-12-26": 2
+  "2026-12-26": 3
  },
  "recent_players": [
   [
@@ -304,12 +304,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "23 Dec 12:30",
-   "title": "Cole Palmer’s £4.5 million mansion robbed while Chelsea star’s girlfriend inside",
-   "verdict": "rejected",
-   "reason": "crime-focused burglary story"
-  },
   {
    "time": "23 Dec 12:30",
    "title": "Cole Palmer’s £4.5m home burgled during Chelsea match while girlfriend was inside",
@@ -783,11 +777,18 @@
    "title": "Many Tottenham fans have given up on him and the club are targeting attacking reinforcements over the next two transfer windows - so what do",
    "verdict": "rejected",
    "reason": "focuses on on‑field form and club plans"
+  },
+  {
+   "time": "26 Dec 03:30",
+   "title": "Poll: Which legend lived the best life off the pitch? 🌴",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-26T00:00:20.197783+03:00"
+   "2026-12-26T00:00:20.197783+03:00",
+   "2026-12-26T03:30:27.465414+03:00"
   ],
   "birthday": "2026-12-25",
   "onthisday": "2026-12-25"
