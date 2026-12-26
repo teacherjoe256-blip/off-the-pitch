@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+26 Dec 19:00  REJECTED         James Maddison: Tottenham star joins Ballon d’Or company with opener vs Bournemouth  (Match‑report focused, not personal lifestyle)
 26 Dec 18:30  REJECTED         Why legendary actor James Garner's daughter is giving new Rockford Files star David Boreanaz her seal of approval…after 'wrong casting' of M  (No footballer involved; about TV actor reboot)
 26 Dec 18:30  REJECTED         Victoria Beckham shares loved-up photo with husband David and tells him 'I love you' during family Christmas in the Cotswolds  (duplicate of previously posted Christmas family video)
 26 Dec 15:30  REJECTED         The evolution of Frank Lampard: Coventry boss has made key changes to his style as he closes in on 300 games in management, with his beloved  (Story focuses on Lampard's managerial tactics and career, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 23 Dec 22:00  SAVED FOR LATER  Lamine Yamal’s father goes wild after winning €60,000 in Spain’s Christmas lottery
 23 Dec 22:00  POSTED           Messi sends Christmas holiday greetings to "his" fans... Eldense's
 23 Dec 21:30  REJECTED         Dominic Calvert-Lewin backed to fire Leeds United into Europe - 'He's their talisman'  (focus on on‑field form, not personal life)
-23 Dec 21:30  REJECTED         Roberto Lewandowski ‘to Manchester United on loan’ as Mauricio Pochettino draws up striker shortlist  (mainly transfer speculation)
