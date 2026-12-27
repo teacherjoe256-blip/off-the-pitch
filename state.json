@@ -204,7 +204,8 @@
   "168a4735c72ea686": "2026-12-26T23:30:18.122285+03:00",
   "7d90da3748ab8510": "2026-12-27T01:00:29.956985+03:00",
   "60ad330013f7701e": "2026-12-27T01:30:16.932888+03:00",
-  "a620bad41324fbd5": "2026-12-27T02:00:27.716796+03:00"
+  "a620bad41324fbd5": "2026-12-27T02:00:27.716796+03:00",
+  "db1e9508deca0569": "2026-12-27T04:00:22.253986+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -277,12 +278,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "24 Dec 02:00",
-   "title": "Kevin De Bruyne begins new life after Napoli nightmare: Ex-Man City star 'set to join PSV' after bitter end to time in Italy as player's fru",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "24 Dec 02:30",
    "title": "Nicole Kidman's niece Lucia Hawley, 28, announces engagement to long-term boyfriend Henry Poole as she celebrates at Hollywood star's luxury",
@@ -756,6 +751,12 @@
    "title": "Poll: Who would you want as your neighbour? 🏡",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "27 Dec 04:00",
+   "title": "Tobey Maguire and ex-wife Jennifer Meyer prove they are friendly exes during Christmas reunion with their kids… and her brand new billionair",
+   "verdict": "rejected",
+   "reason": "Story is about actor Tobey Maguire, not a footballer"
   }
  ],
  "extras": {
