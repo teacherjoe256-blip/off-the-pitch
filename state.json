@@ -201,7 +201,8 @@
   "c6f68d3513b07c3c": "2026-12-28T00:00:16.980057+03:00",
   "3239d7a3bf8259db": "2026-12-28T00:30:37.022154+03:00",
   "f9e79a7d3f511238": "2026-12-28T01:00:18.874878+03:00",
-  "6c23e64ea72a2caa": "2026-12-28T01:00:18.874878+03:00"
+  "6c23e64ea72a2caa": "2026-12-28T01:00:18.874878+03:00",
+  "a2facba94edbf096": "2026-12-28T01:30:19.116365+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -286,12 +287,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "25 Dec 06:30",
-   "title": "Poll: Whose garage of cars would you take? 🏎️",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "25 Dec 08:00",
    "title": "Birthday post",
@@ -765,6 +760,12 @@
    "title": "Poll: Who has the best drip? 👔🔥",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "28 Dec 01:30",
+   "title": "Every word Mikel Arteta said on Arsenal frustration, defensive mistakes and Myles Lewis-Skelly snub",
+   "verdict": "rejected",
+   "reason": "Story is about manager Mikel Arteta’s press‑conference, not a player’s personal life."
   }
  ],
  "extras": {
