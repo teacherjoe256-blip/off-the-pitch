@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+27 Dec 17:00  REJECTED         Man United latest: Pochettino to make Rashford call amid Bayern links before crunch Nottingham Forest test  (focus on transfer speculation and match stakes, not personal life)
+27 Dec 17:00  POSTED           Wayne Rooney pushes mountain of luggage at Manchester Airport as he and wife Coleen jet off on annual family holiday for New Year
 27 Dec 16:30  REJECTED         James Maddison's demand to Tottenham stars and why he thinks Dominic Solanke is 'brilliant'  (Focuses on football comments, not personal lifestyle)
 27 Dec 16:00  REJECTED         Jamie Carragher gives Mikel Arteta face-to-face advice on how to take Arsenal to ‘a different level’  (focuses on manager tactics and advice, not personal lifestyle)
 27 Dec 15:30  REJECTED         Alisson admits Alexander Isak needs 'help' and issues 'common sense' plea over referees  (focus on referee controversy, not personal life)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 24 Dec 15:30  REJECTED         Tottenham confirm Richarlison transfer exit to finally put end to messy saga  (transfer news)
 24 Dec 14:00  REJECTED         Roma to meet Chelsea winger Gittens’ agents after Christmas  (focus on transfer negotiations and fitness, not personal lifestyle)
 24 Dec 13:30  REJECTED         De Bruyne already begins new chapter away from Napoli  (Duplicate of existing Kevin De Bruyne new‑life story)
-24 Dec 12:30  REJECTED         Fiorentina and Real Madrid weigh up early end to Mastantuono loan  (Story is about loan/playing‑time issues, not personal life)
-24 Dec 11:00  REJECTED         Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season  (Story is about his on‑field performance and goal record, not his personal life or lifestyle.)

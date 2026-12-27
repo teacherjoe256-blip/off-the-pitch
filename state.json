@@ -200,7 +200,9 @@
   "d52ff33bee9b9f17": "2026-12-27T14:30:18.554166+03:00",
   "30352ca71c416bb4": "2026-12-27T15:30:19.546339+03:00",
   "aeb2fa2ddddfec1a": "2026-12-27T16:00:16.993774+03:00",
-  "b6fd14009f91e426": "2026-12-27T16:30:14.355487+03:00"
+  "b6fd14009f91e426": "2026-12-27T16:30:14.355487+03:00",
+  "c6513e6278167719": "2026-12-27T17:00:20.330593+03:00",
+  "fef31c236d70a5cf": "2026-12-27T17:00:20.330593+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -254,7 +256,8 @@
   "Man City: Erling Haaland Responds to Pep Guardiola's Christmas Threat",
   "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
   "David and Victoria Beckham get into the festive cheer as they sing along to son Cruz's 2016 Christmas song in fun family video",
-  "Brooklyn Beckham posts loved up Christmas as family feud milestone nears"
+  "Brooklyn Beckham posts loved up Christmas as family feud milestone nears",
+  "Wayne Rooney pushes mountain of luggage at Manchester Airport as he and wife Coleen jet off on annual family holiday for New Year"
  ],
  "daily": {
   "2026-12-21": 11,
@@ -263,23 +266,16 @@
   "2026-12-24": 10,
   "2026-12-25": 11,
   "2026-12-26": 7,
-  "2026-12-27": 3
+  "2026-12-27": 4
  },
- "recent_players": [],
+ "recent_players": [
+  [
+   "Wayne Rooney",
+   "2026-12-27T17:00:20.330593+03:00"
+  ]
+ ],
  "queue": [],
  "decisions": [
-  {
-   "time": "24 Dec 11:00",
-   "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-   "verdict": "rejected",
-   "reason": "Story is about his on‑field performance and goal record, not his personal life or lifestyle."
-  },
-  {
-   "time": "24 Dec 12:30",
-   "title": "Fiorentina and Real Madrid weigh up early end to Mastantuono loan",
-   "verdict": "rejected",
-   "reason": "Story is about loan/playing‑time issues, not personal life"
-  },
   {
    "time": "24 Dec 13:30",
    "title": "De Bruyne already begins new chapter away from Napoli",
@@ -747,6 +743,18 @@
    "title": "James Maddison's demand to Tottenham stars and why he thinks Dominic Solanke is 'brilliant'",
    "verdict": "rejected",
    "reason": "Focuses on football comments, not personal lifestyle"
+  },
+  {
+   "time": "27 Dec 17:00",
+   "title": "Wayne Rooney pushes mountain of luggage at Manchester Airport as he and wife Coleen jet off on annual family holiday for New Year",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "27 Dec 17:00",
+   "title": "Man United latest: Pochettino to make Rashford call amid Bayern links before crunch Nottingham Forest test",
+   "verdict": "rejected",
+   "reason": "focus on transfer speculation and match stakes, not personal life"
   }
  ],
  "extras": {
