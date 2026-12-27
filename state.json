@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2fc04f5f912bfd09": "2026-12-20T13:30:17.631981+03:00",
   "4fbfed51b61ac707": "2026-12-20T15:00:18.941477+03:00",
   "7f200a7439a3b273": "2026-12-20T15:00:18.941477+03:00",
   "03219e694496a66d": "2026-12-20T17:30:17.239598+03:00",
@@ -198,7 +197,8 @@
   "a620bad41324fbd5": "2026-12-27T02:00:27.716796+03:00",
   "db1e9508deca0569": "2026-12-27T04:00:22.253986+03:00",
   "99f96f7b4163e1e5": "2026-12-27T10:30:18.816510+03:00",
-  "e5ac118cff58e874": "2026-12-27T12:00:18.499900+03:00"
+  "e5ac118cff58e874": "2026-12-27T12:00:18.499900+03:00",
+  "3c0b2b40031b8b0c": "2026-12-27T13:30:18.939531+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -266,12 +266,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "24 Dec 07:00",
-   "title": "Poll: Who would you swap lives with for a day? 💸",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "24 Dec 08:00",
    "title": "Birthday post",
@@ -745,6 +739,12 @@
    "title": "Lamine Yamal’s 2026: 30 goals, 22 assists and three trophies before Espanyol return bid",
    "verdict": "rejected",
    "reason": "Story is a performance/season review, not personal life content"
+  },
+  {
+   "time": "27 Dec 13:30",
+   "title": "Brooklyn Beckham and Nicola Peltz pack on the PDA in matching pyjamas as they share a glimpse into their Christmas in Palm Beach after ditch",
+   "verdict": "rejected",
+   "reason": "Duplicate of recent Brooklyn Beckham Christmas post already covered"
   }
  ],
  "extras": {
