@@ -198,7 +198,8 @@
   "60ad330013f7701e": "2026-12-27T01:30:16.932888+03:00",
   "a620bad41324fbd5": "2026-12-27T02:00:27.716796+03:00",
   "db1e9508deca0569": "2026-12-27T04:00:22.253986+03:00",
-  "99f96f7b4163e1e5": "2026-12-27T10:30:18.816510+03:00"
+  "99f96f7b4163e1e5": "2026-12-27T10:30:18.816510+03:00",
+  "e5ac118cff58e874": "2026-12-27T12:00:18.499900+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -266,12 +267,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "24 Dec 03:30",
-   "title": "Poll: Who has the best hairstyle? 💇‍♂️",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "24 Dec 07:00",
    "title": "Poll: Who would you swap lives with for a day? 💸",
@@ -745,6 +740,12 @@
    "title": "Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City",
    "verdict": "rejected",
    "reason": "Match preview, not personal life"
+  },
+  {
+   "time": "27 Dec 12:00",
+   "title": "Lamine Yamal’s 2026: 30 goals, 22 assists and three trophies before Espanyol return bid",
+   "verdict": "rejected",
+   "reason": "Story is a performance/season review, not personal life content"
   }
  ],
  "extras": {
