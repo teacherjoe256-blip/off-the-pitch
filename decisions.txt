@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+27 Dec 16:30  REJECTED         James Maddison's demand to Tottenham stars and why he thinks Dominic Solanke is 'brilliant'  (Focuses on football comments, not personal lifestyle)
 27 Dec 16:00  REJECTED         Jamie Carragher gives Mikel Arteta face-to-face advice on how to take Arsenal to ‘a different level’  (focuses on manager tactics and advice, not personal lifestyle)
 27 Dec 15:30  REJECTED         Alisson admits Alexander Isak needs 'help' and issues 'common sense' plea over referees  (focus on referee controversy, not personal life)
 27 Dec 14:30  REJECTED         Endrick pushes for Milan move, drops fresh transfer hint on social media  (mainly transfer speculation)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 24 Dec 13:30  REJECTED         De Bruyne already begins new chapter away from Napoli  (Duplicate of existing Kevin De Bruyne new‑life story)
 24 Dec 12:30  REJECTED         Fiorentina and Real Madrid weigh up early end to Mastantuono loan  (Story is about loan/playing‑time issues, not personal life)
 24 Dec 11:00  REJECTED         Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season  (Story is about his on‑field performance and goal record, not his personal life or lifestyle.)
-24 Dec 11:00  REJECTED         Brooklyn Beckham and wife Nicola look cosier than ever in steamy snap amid family tension  (Story focuses on Brooklyn Beckham, not a footballer himself; David Beckham isn’t part of the piece.)
