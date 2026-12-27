@@ -206,7 +206,9 @@
   "b7f1901cdd4058b1": "2026-12-27T20:30:37.850105+03:00",
   "7dfe1c2a656a244d": "2026-12-27T21:00:19.950559+03:00",
   "daf36f2e1f97ae9c": "2026-12-27T21:30:19.179076+03:00",
-  "3aac267577f8650a": "2026-12-27T21:30:19.179076+03:00"
+  "3aac267577f8650a": "2026-12-27T21:30:19.179076+03:00",
+  "213df4a35b0632ef": "2026-12-27T22:00:18.694547+03:00",
+  "482152996d9ddb26": "2026-12-27T22:00:18.694547+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -261,7 +263,8 @@
   "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
   "David and Victoria Beckham get into the festive cheer as they sing along to son Cruz's 2016 Christmas song in fun family video",
   "Brooklyn Beckham posts loved up Christmas as family feud milestone nears",
-  "Wayne Rooney pushes mountain of luggage at Manchester Airport as he and wife Coleen jet off on annual family holiday for New Year"
+  "Wayne Rooney pushes mountain of luggage at Manchester Airport as he and wife Coleen jet off on annual family holiday for New Year",
+  "Cruz and Brooklyn Beckham suffer awkward fashion faux pas as the estranged brothers don matching pyjamas while celebrating Christmas apart for second year running"
  ],
  "daily": {
   "2026-12-21": 11,
@@ -270,28 +273,20 @@
   "2026-12-24": 10,
   "2026-12-25": 11,
   "2026-12-26": 7,
-  "2026-12-27": 4
+  "2026-12-27": 5
  },
  "recent_players": [
   [
    "Wayne Rooney",
    "2026-12-27T17:00:20.330593+03:00"
+  ],
+  [
+   "David Beckham",
+   "2026-12-27T22:00:18.694547+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "24 Dec 20:30",
-   "title": "Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "24 Dec 20:30",
-   "title": "Lenny Henry petrified after spine-chilling encounter in the dead of night",
-   "verdict": "rejected",
-   "reason": "Story is about comedian Sir Lenny Henry, not a footballer"
-  },
   {
    "time": "24 Dec 21:00",
    "title": "Lionel Messi Sent Savage Christmas Present to 160 Opponents",
@@ -759,6 +754,18 @@
    "title": "Wayne and Coleen Rooney jet off to for final holiday of 2026 to see in new year with some sunshine",
    "verdict": "rejected",
    "reason": "Duplicate of already posted holiday jet‑off story"
+  },
+  {
+   "time": "27 Dec 22:00",
+   "title": "Cruz and Brooklyn Beckham suffer awkward fashion faux pas as the estranged brothers don matching pyjamas while celebrating Christmas apart f",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "27 Dec 22:00",
+   "title": "Marcus Rashford on target as Manchester United ease relegation fears with win over Nottingham Forest",
+   "verdict": "rejected",
+   "reason": "Mostly a match report about Rashford's goal, not personal life"
   }
  ],
  "extras": {
