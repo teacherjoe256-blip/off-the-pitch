@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+27 Dec 17:30  REJECTED         Wayne Rooney makes David Moyes position clear and highlights three players Everton need to sign  (Story is about Rooney's match commentary and sign‑in suggestions, not his personal life or lifestyle.)
+27 Dec 17:30  REJECTED         Mikel Arteta names ‘best’ season as Arsenal manager - and it’s not Premier League title-winning campaign  (Story focuses on manager Arteta, not personal life of a player)
 27 Dec 17:00  REJECTED         Man United latest: Pochettino to make Rashford call amid Bayern links before crunch Nottingham Forest test  (focus on transfer speculation and match stakes, not personal life)
 27 Dec 17:00  POSTED           Wayne Rooney pushes mountain of luggage at Manchester Airport as he and wife Coleen jet off on annual family holiday for New Year
 27 Dec 16:30  REJECTED         James Maddison's demand to Tottenham stars and why he thinks Dominic Solanke is 'brilliant'  (Focuses on football comments, not personal lifestyle)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 24 Dec 16:00  POSTED           Stunning model puts grin back on Man Utd star Matthijs de Ligt's face after tough year
 24 Dec 15:30  REJECTED         Tottenham confirm £10m Richarlison exit ahead of January transfer window  (Mainly a transfer news piece, not personal lifestyle)
 24 Dec 15:30  REJECTED         Tottenham confirm Richarlison transfer exit to finally put end to messy saga  (transfer news)
-24 Dec 14:00  REJECTED         Roma to meet Chelsea winger Gittens’ agents after Christmas  (focus on transfer negotiations and fitness, not personal lifestyle)
-24 Dec 13:30  REJECTED         De Bruyne already begins new chapter away from Napoli  (Duplicate of existing Kevin De Bruyne new‑life story)
