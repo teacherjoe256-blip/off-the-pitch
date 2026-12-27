@@ -1,7 +1,5 @@
 {
  "seen": {
-  "d4778e9b1a685a6a": "2026-12-20T20:00:23.120168+03:00",
-  "c590e6ce9f43857f": "2026-12-20T20:00:23.120168+03:00",
   "f3a9b1f5e8875991": "2026-12-20T20:30:17.162520+03:00",
   "e594864db9360d44": "2026-12-20T21:00:18.676873+03:00",
   "0330a3b2a0a47ec7": "2026-12-20T22:30:15.586358+03:00",
@@ -203,7 +201,10 @@
   "f2a93b03e01bbf1f": "2026-12-27T17:30:17.524646+03:00",
   "7cbeda5a3da3c604": "2026-12-27T19:00:21.382679+03:00",
   "b769664daddb4df9": "2026-12-27T19:00:21.382679+03:00",
-  "d40e1454b728e38c": "2026-12-27T19:30:38.397627+03:00"
+  "d40e1454b728e38c": "2026-12-27T19:30:38.397627+03:00",
+  "43b4e0b1c1c5033f": "2026-12-27T20:00:19.546848+03:00",
+  "c04c290ec9fca022": "2026-12-27T20:00:19.546848+03:00",
+  "bb66a5ca2a046a58": "2026-12-27T20:00:19.546848+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -277,24 +278,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "24 Dec 16:30",
-   "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
-   "verdict": "rejected",
-   "reason": "Mainly a transfer news piece, not about his personal life or off‑pitch activities."
-  },
-  {
-   "time": "24 Dec 17:00",
-   "title": "David Moyes makes Everton transfer budget admission and addresses Luis Suarez and Michael Keane claims",
-   "verdict": "rejected",
-   "reason": "about manager and transfers, not player lifestyle"
-  },
-  {
-   "time": "24 Dec 17:00",
-   "title": "David Moyes press conference RECAP - Luis Suarez bid, Michael Keane interest and Everton transfer latest",
-   "verdict": "rejected",
-   "reason": "focuses on manager press conference and transfer speculation, not a player's personal life"
-  },
   {
    "time": "24 Dec 17:30",
    "title": "Arsenal on alert as Real Madrid ‘ready to agree Vinicius Jr loan exit’",
@@ -756,6 +739,24 @@
    "title": "Brooklyn Beckham packs on PDA with Nicola as he remains absent from family festivities for the second year",
    "verdict": "rejected",
    "reason": "Duplicate of recent Brooklyn Beckham Christmas PDA story already posted"
+  },
+  {
+   "time": "27 Dec 20:00",
+   "title": "Every word Xabi Alonso said on Joao Pedro injury, Chelsea win and Fofana needing to apologise",
+   "verdict": "rejected",
+   "reason": "focuses on manager press conference, not personal life"
+  },
+  {
+   "time": "27 Dec 20:00",
+   "title": "Xabi Alonso issues Joao Pedro injury update as Chelsea star forced off after Coventry hat-trick",
+   "verdict": "rejected",
+   "reason": "Mainly match report and injury update, not personal lifestyle"
+  },
+  {
+   "time": "27 Dec 20:00",
+   "title": "Gary Neville delivers brutal Manchester United verdict after Mauricio Pochettino decision",
+   "verdict": "rejected",
+   "reason": "focuses on punditry and team tactics, not personal lifestyle"
   }
  ],
  "extras": {

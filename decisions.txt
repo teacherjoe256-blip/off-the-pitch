@@ -1,5 +1,8 @@
 What the bot decided recently (newest first)
 
+27 Dec 20:00  REJECTED         Gary Neville delivers brutal Manchester United verdict after Mauricio Pochettino decision  (focuses on punditry and team tactics, not personal lifestyle)
+27 Dec 20:00  REJECTED         Xabi Alonso issues Joao Pedro injury update as Chelsea star forced off after Coventry hat-trick  (Mainly match report and injury update, not personal lifestyle)
+27 Dec 20:00  REJECTED         Every word Xabi Alonso said on Joao Pedro injury, Chelsea win and Fofana needing to apologise  (focuses on manager press conference, not personal life)
 27 Dec 19:30  REJECTED         Brooklyn Beckham packs on PDA with Nicola as he remains absent from family festivities for the second year  (Duplicate of recent Brooklyn Beckham Christmas PDA story already posted)
 27 Dec 19:00  REJECTED         Chelsea get huge injury scare as Joao Pedro forced off after sealing hat-trick  (Primarily injury/match report, not personal lifestyle content)
 27 Dec 19:00  REJECTED         Why Matheus Cunha is missing from Manchester United squad against Nottingham Forest today  (injury/selection news, not personal life)
@@ -77,6 +80,3 @@ What the bot decided recently (newest first)
 24 Dec 19:00  REJECTED         Alexis Mac Allister may finally get what he wants at Liverpool - but just not yet  (contract negotiation not personal life)
 24 Dec 18:00  POSTED           David Beckham dons his festive jumper while Wayne and Coleen Rooney's boys pose in matching pyjamas as they lead the stars in celebrating Ch
 24 Dec 17:30  REJECTED         Arsenal on alert as Real Madrid ‘ready to agree Vinicius Jr loan exit’  (Mainly about a transfer/loan saga, not personal life or off‑pitch content)
-24 Dec 17:00  REJECTED         David Moyes press conference RECAP - Luis Suarez bid, Michael Keane interest and Everton transfer latest  (focuses on manager press conference and transfer speculation, not a player's personal life)
-24 Dec 17:00  REJECTED         David Moyes makes Everton transfer budget admission and addresses Luis Suarez and Michael Keane claims  (about manager and transfers, not player lifestyle)
-24 Dec 16:30  REJECTED         Richarlison departs Spurs to join Trabzonspor in £10m deal  (Mainly a transfer news piece, not about his personal life or off‑pitch activities.)
