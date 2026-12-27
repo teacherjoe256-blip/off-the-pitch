@@ -268,7 +268,7 @@
   "2026-12-24": 10,
   "2026-12-25": 11,
   "2026-12-26": 7,
-  "2026-12-27": 1
+  "2026-12-27": 2
  },
  "recent_players": [
   [
@@ -278,12 +278,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "24 Dec 00:30",
-   "title": "Cristiano Ronaldo is a champion, scores, and crushes Messi in the race for 1,000 goals",
-   "verdict": "rejected",
-   "reason": "Story is about a match win and goal tally, not personal lifestyle"
-  },
   {
    "time": "24 Dec 02:00",
    "title": "Kevin De Bruyne begins new life after Napoli nightmare: Ex-Man City star 'set to join PSV' after bitter end to time in Italy as player's fru",
@@ -757,11 +751,18 @@
    "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
    "verdict": "rejected",
    "reason": "Match report, not personal life"
+  },
+  {
+   "time": "27 Dec 03:00",
+   "title": "Poll: Who would you want as your neighbour? 🏡",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-27T00:00:19.118443+03:00"
+   "2026-12-27T00:00:19.118443+03:00",
+   "2026-12-27T03:00:19.288703+03:00"
   ],
   "birthday": "2026-12-26",
   "onthisday": "2026-12-26"
