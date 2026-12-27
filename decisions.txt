@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+27 Dec 19:00  REJECTED         Chelsea get huge injury scare as Joao Pedro forced off after sealing hat-trick  (Primarily injury/match report, not personal lifestyle content)
+27 Dec 19:00  REJECTED         Why Matheus Cunha is missing from Manchester United squad against Nottingham Forest today  (injury/selection news, not personal life)
 27 Dec 17:30  REJECTED         Wayne Rooney makes David Moyes position clear and highlights three players Everton need to sign  (Story is about Rooney's match commentary and sign‑in suggestions, not his personal life or lifestyle.)
 27 Dec 17:30  REJECTED         Mikel Arteta names ‘best’ season as Arsenal manager - and it’s not Premier League title-winning campaign  (Story focuses on manager Arteta, not personal life of a player)
 27 Dec 17:00  REJECTED         Man United latest: Pochettino to make Rashford call amid Bayern links before crunch Nottingham Forest test  (focus on transfer speculation and match stakes, not personal life)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 24 Dec 17:00  REJECTED         David Moyes makes Everton transfer budget admission and addresses Luis Suarez and Michael Keane claims  (about manager and transfers, not player lifestyle)
 24 Dec 16:30  REJECTED         Richarlison departs Spurs to join Trabzonspor in £10m deal  (Mainly a transfer news piece, not about his personal life or off‑pitch activities.)
 24 Dec 16:00  POSTED           Stunning model puts grin back on Man Utd star Matthijs de Ligt's face after tough year
-24 Dec 15:30  REJECTED         Tottenham confirm £10m Richarlison exit ahead of January transfer window  (Mainly a transfer news piece, not personal lifestyle)
-24 Dec 15:30  REJECTED         Tottenham confirm Richarlison transfer exit to finally put end to messy saga  (transfer news)
