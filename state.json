@@ -204,7 +204,9 @@
   "c04c290ec9fca022": "2026-12-27T20:00:19.546848+03:00",
   "bb66a5ca2a046a58": "2026-12-27T20:00:19.546848+03:00",
   "b7f1901cdd4058b1": "2026-12-27T20:30:37.850105+03:00",
-  "7dfe1c2a656a244d": "2026-12-27T21:00:19.950559+03:00"
+  "7dfe1c2a656a244d": "2026-12-27T21:00:19.950559+03:00",
+  "daf36f2e1f97ae9c": "2026-12-27T21:30:19.179076+03:00",
+  "3aac267577f8650a": "2026-12-27T21:30:19.179076+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -278,18 +280,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "24 Dec 19:00",
-   "title": "Alexis Mac Allister may finally get what he wants at Liverpool - but just not yet",
-   "verdict": "rejected",
-   "reason": "contract negotiation not personal life"
-  },
-  {
-   "time": "24 Dec 19:30",
-   "title": "Richarlison aims Tottenham dig in farewell message to those 'who let him down' after transfer",
-   "verdict": "rejected",
-   "reason": "mainly about transfer and farewell message"
-  },
   {
    "time": "24 Dec 20:30",
    "title": "Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer",
@@ -757,6 +747,18 @@
    "title": "Rangers defender Dujon Sterling says Ibrox side are only in 'second gear' as title bid gathers momentum",
    "verdict": "rejected",
    "reason": "focus on team performance, not personal life"
+  },
+  {
+   "time": "27 Dec 21:30",
+   "title": "Man Utd 2-0 Forest: Fans Heap Praise on ‘Impressive’ Patrick Dorgu",
+   "verdict": "rejected",
+   "reason": "Match report/fan opinion on playing role"
+  },
+  {
+   "time": "27 Dec 21:30",
+   "title": "Wayne and Coleen Rooney jet off to for final holiday of 2026 to see in new year with some sunshine",
+   "verdict": "rejected",
+   "reason": "Duplicate of already posted holiday jet‑off story"
   }
  ],
  "extras": {

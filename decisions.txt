@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+27 Dec 21:30  REJECTED         Wayne and Coleen Rooney jet off to for final holiday of 2026 to see in new year with some sunshine  (Duplicate of already posted holiday jet‑off story)
+27 Dec 21:30  REJECTED         Man Utd 2-0 Forest: Fans Heap Praise on ‘Impressive’ Patrick Dorgu  (Match report/fan opinion on playing role)
 27 Dec 21:00  REJECTED         Rangers defender Dujon Sterling says Ibrox side are only in 'second gear' as title bid gathers momentum  (focus on team performance, not personal life)
 27 Dec 20:30  REJECTED         Manchester United vs Nottingham Forest: Mason Mount has the ball in the net but it is ruled OUT for offside as Mauricio Pochettino's side lo  (Match report about offside goal, not personal life)
 27 Dec 20:00  REJECTED         Gary Neville delivers brutal Manchester United verdict after Mauricio Pochettino decision  (focuses on punditry and team tactics, not personal lifestyle)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 24 Dec 21:00  POSTED           Lionel Messi Sent Savage Christmas Present to 160 Opponents
 24 Dec 20:30  REJECTED         Lenny Henry petrified after spine-chilling encounter in the dead of night  (Story is about comedian Sir Lenny Henry, not a footballer)
 24 Dec 20:30  POSTED           Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer
-24 Dec 19:30  REJECTED         Richarlison aims Tottenham dig in farewell message to those 'who let him down' after transfer  (mainly about transfer and farewell message)
-24 Dec 19:00  REJECTED         Alexis Mac Allister may finally get what he wants at Liverpool - but just not yet  (contract negotiation not personal life)
