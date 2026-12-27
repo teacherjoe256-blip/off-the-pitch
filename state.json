@@ -266,22 +266,11 @@
   "2026-12-24": 10,
   "2026-12-25": 11,
   "2026-12-26": 7,
-  "2026-12-27": 2
+  "2026-12-27": 3
  },
- "recent_players": [
-  [
-   "David Beckham",
-   "2026-12-26T23:30:18.122285+03:00"
-  ]
- ],
+ "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "24 Dec 02:30",
-   "title": "Nicole Kidman's niece Lucia Hawley, 28, announces engagement to long-term boyfriend Henry Poole as she celebrates at Hollywood star's luxury",
-   "verdict": "rejected",
-   "reason": "story is about Nicole Kidman's niece, not a footballer"
-  },
   {
    "time": "24 Dec 03:00",
    "title": "Tini brings a Disney fairy tale to life with her Rapunzel-inspired wedding dress for Rodrigo De Paul",
@@ -755,12 +744,19 @@
    "title": "Tobey Maguire and ex-wife Jennifer Meyer prove they are friendly exes during Christmas reunion with their kids… and her brand new billionair",
    "verdict": "rejected",
    "reason": "Story is about actor Tobey Maguire, not a footballer"
+  },
+  {
+   "time": "27 Dec 06:00",
+   "title": "Poll: Who has the best hairstyle? 💇‍♂️",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
    "2026-12-27T00:00:19.118443+03:00",
-   "2026-12-27T03:00:19.288703+03:00"
+   "2026-12-27T03:00:19.288703+03:00",
+   "2026-12-27T06:00:20.350811+03:00"
   ],
   "birthday": "2026-12-26",
   "onthisday": "2026-12-26"
