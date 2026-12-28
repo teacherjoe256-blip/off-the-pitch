@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c5319634f2a876f6": "2026-12-21T18:00:18.826846+03:00",
   "ac98240de743fa45": "2026-12-21T18:30:18.971895+03:00",
   "794fec50ff73139c": "2026-12-21T19:00:24.618791+03:00",
   "4a5f1a0c6af53bb1": "2026-12-21T20:00:19.422250+03:00",
@@ -185,7 +184,9 @@
   "74f2d6d2adc4949b": "2026-12-28T15:30:18.548423+03:00",
   "28d5962a22305736": "2026-12-28T15:30:18.548423+03:00",
   "8425da4b6b45eed3": "2026-12-28T16:00:23.338783+03:00",
-  "53442610ae5c689d": "2026-12-28T17:30:16.773897+03:00"
+  "53442610ae5c689d": "2026-12-28T17:30:16.773897+03:00",
+  "ed82a1af9ad92160": "2026-12-28T18:00:19.693824+03:00",
+  "0b41f534602160e2": "2026-12-28T18:00:19.693824+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -264,18 +265,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "25 Dec 21:30",
-   "title": "Watkins Transfer U-Turn, Simons Return - De Zerbi's Dream Tottenham Christmas",
-   "verdict": "rejected",
-   "reason": "Transfer news about players, not personal life"
-  },
-  {
-   "time": "25 Dec 22:30",
-   "title": "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "26 Dec 00:00",
    "title": "Poll: Who's the funniest footballer on social media? 😂",
@@ -743,6 +732,18 @@
    "title": "Roberto De Zerbi drops early Tottenham vs Brighton line-up hint with James Maddison update",
    "verdict": "rejected",
    "reason": "focus on line‑up hint and match preview, not personal lifestyle"
+  },
+  {
+   "time": "28 Dec 18:00",
+   "title": "De Zerbi identifies one Tottenham player nobody asks him about and delivers James Maddison doubt",
+   "verdict": "rejected",
+   "reason": "Focuses on manager comments, not a player's personal life"
+  },
+  {
+   "time": "28 Dec 18:00",
+   "title": "Report Donnarumma agent met Inter, plan to leave Manchester City for free",
+   "verdict": "rejected",
+   "reason": "Transfer and contract news, not personal/lifestyle content"
   }
  ],
  "extras": {
