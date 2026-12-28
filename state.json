@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ac98240de743fa45": "2026-12-21T18:30:18.971895+03:00",
   "794fec50ff73139c": "2026-12-21T19:00:24.618791+03:00",
   "4a5f1a0c6af53bb1": "2026-12-21T20:00:19.422250+03:00",
   "53965e4cc30eecc3": "2026-12-21T20:30:18.419792+03:00",
@@ -186,7 +185,9 @@
   "8425da4b6b45eed3": "2026-12-28T16:00:23.338783+03:00",
   "53442610ae5c689d": "2026-12-28T17:30:16.773897+03:00",
   "ed82a1af9ad92160": "2026-12-28T18:00:19.693824+03:00",
-  "0b41f534602160e2": "2026-12-28T18:00:19.693824+03:00"
+  "0b41f534602160e2": "2026-12-28T18:00:19.693824+03:00",
+  "22d5e889182b5a69": "2026-12-28T18:30:19.662563+03:00",
+  "7623c17652de44ac": "2026-12-28T18:30:19.662563+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -265,18 +266,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "26 Dec 00:00",
-   "title": "Poll: Who's the funniest footballer on social media? 😂",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "26 Dec 01:00",
-   "title": "David and Victoria Beckham get into the festive cheer as they sing along to son Cruz's 2016 Christmas song in fun family video",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "26 Dec 02:00",
    "title": "Many Tottenham fans have given up on him and the club are targeting attacking reinforcements over the next two transfer windows - so what do",
@@ -744,6 +733,18 @@
    "title": "Report Donnarumma agent met Inter, plan to leave Manchester City for free",
    "verdict": "rejected",
    "reason": "Transfer and contract news, not personal/lifestyle content"
+  },
+  {
+   "time": "28 Dec 18:30",
+   "title": "Tottenham: De Zerbi reveals Marmoush and Maddison latest in new three-man Spurs update",
+   "verdict": "rejected",
+   "reason": "focuses on on‑field performance and manager criticism, not personal life"
+  },
+  {
+   "time": "28 Dec 18:30",
+   "title": "What Bruno Fernandes has done without anybody noticing sums up his Manchester United career",
+   "verdict": "rejected",
+   "reason": "focuses on on‑field performance"
   }
  ],
  "extras": {

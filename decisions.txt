@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+28 Dec 18:30  REJECTED         What Bruno Fernandes has done without anybody noticing sums up his Manchester United career  (focuses on on‑field performance)
+28 Dec 18:30  REJECTED         Tottenham: De Zerbi reveals Marmoush and Maddison latest in new three-man Spurs update  (focuses on on‑field performance and manager criticism, not personal life)
 28 Dec 18:00  REJECTED         Report Donnarumma agent met Inter, plan to leave Manchester City for free  (Transfer and contract news, not personal/lifestyle content)
 28 Dec 18:00  REJECTED         De Zerbi identifies one Tottenham player nobody asks him about and delivers James Maddison doubt  (Focuses on manager comments, not a player's personal life)
 28 Dec 17:30  REJECTED         Roberto De Zerbi drops early Tottenham vs Brighton line-up hint with James Maddison update  (focus on line‑up hint and match preview, not personal lifestyle)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 26 Dec 07:00  POSTED           Poll: Which legend had the best style back in the day? 😎
 26 Dec 03:30  POSTED           Poll: Which legend lived the best life off the pitch? 🌴
 26 Dec 02:00  REJECTED         Many Tottenham fans have given up on him and the club are targeting attacking reinforcements over the next two transfer windows - so what do  (focuses on on‑field form and club plans)
-26 Dec 01:00  POSTED           David and Victoria Beckham get into the festive cheer as they sing along to son Cruz's 2016 Christmas song in fun family video
-26 Dec 00:00  POSTED           Poll: Who's the funniest footballer on social media? 😂
