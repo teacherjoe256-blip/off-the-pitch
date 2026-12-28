@@ -200,7 +200,8 @@
   "3239d7a3bf8259db": "2026-12-28T00:30:37.022154+03:00",
   "f9e79a7d3f511238": "2026-12-28T01:00:18.874878+03:00",
   "6c23e64ea72a2caa": "2026-12-28T01:00:18.874878+03:00",
-  "a2facba94edbf096": "2026-12-28T01:30:19.116365+03:00"
+  "a2facba94edbf096": "2026-12-28T01:30:19.116365+03:00",
+  "d699d2a39a4baf9f": "2026-12-28T08:30:18.970622+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -258,7 +259,8 @@
   "Wayne Rooney pushes mountain of luggage at Manchester Airport as he and wife Coleen jet off on annual family holiday for New Year",
   "Cruz and Brooklyn Beckham suffer awkward fashion faux pas as the estranged brothers don matching pyjamas while celebrating Christmas apart for second year running",
   "Zlatan Ibrahimovic Named the ‘Softest Fans’ After Playing in Spain, England and the USA",
-  "Frank Lampard's WhatsApp message about Chelsea leaked immediately after Coventry clash"
+  "Frank Lampard's WhatsApp message about Chelsea leaked immediately after Coventry clash",
+  "'I was surprised by Victoria Beckham's behaviour when I had dinner with her and David'"
  ],
  "daily": {
   "2026-12-22": 12,
@@ -267,17 +269,16 @@
   "2026-12-25": 11,
   "2026-12-26": 7,
   "2026-12-27": 5,
-  "2026-12-28": 6
+  "2026-12-28": 7
  },
- "recent_players": [],
+ "recent_players": [
+  [
+   "David Beckham",
+   "2026-12-28T08:30:18.970622+03:00"
+  ]
+ ],
  "queue": [],
  "decisions": [
-  {
-   "time": "25 Dec 11:30",
-   "title": "Peter Crouch Recalled 2 Presents he Bought Rafa Benitez for Liverpool's Secret Santa",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "25 Dec 11:30",
    "title": "Man Utd sign off on £46M defender and Mateta transfer in dream January window",
@@ -749,6 +750,12 @@
   {
    "time": "28 Dec 08:00",
    "title": "Birthday post",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "28 Dec 08:30",
+   "title": "'I was surprised by Victoria Beckham's behaviour when I had dinner with her and David'",
    "verdict": "POSTED",
    "reason": ""
   }
