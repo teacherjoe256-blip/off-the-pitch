@@ -267,17 +267,11 @@
   "2026-12-25": 11,
   "2026-12-26": 7,
   "2026-12-27": 5,
-  "2026-12-28": 4
+  "2026-12-28": 5
  },
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "25 Dec 09:30",
-   "title": "David Beckham's jaw-dropping net worth he could kickstart Man United takeover with",
-   "verdict": "rejected",
-   "reason": "focuses on takeover/business, not personal lifestyle"
-  },
   {
    "time": "25 Dec 10:30",
    "title": "Man United's dream January transfer window with Mateta agreement and Everton raid",
@@ -751,12 +745,19 @@
    "title": "Poll: Who has the best drip? 👔🔥",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "28 Dec 07:30",
+   "title": "Poll: Who has the best hairstyle? 💇‍♂️",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
    "2026-12-28T01:00:18.874878+03:00",
-   "2026-12-28T04:00:20.841254+03:00"
+   "2026-12-28T04:00:20.841254+03:00",
+   "2026-12-28T07:30:15.912685+03:00"
   ],
   "birthday": "2026-12-27",
   "onthisday": "2026-12-27"
