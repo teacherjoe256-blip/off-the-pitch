@@ -185,7 +185,8 @@
   "7623c17652de44ac": "2026-12-28T18:30:19.662563+03:00",
   "17d67d2b0b997f45": "2026-12-28T19:30:20.776405+03:00",
   "48a6f393eb3285c8": "2026-12-28T20:00:20.816359+03:00",
-  "d89aa8e3450763fa": "2026-12-28T21:00:32.522710+03:00"
+  "d89aa8e3450763fa": "2026-12-28T21:00:32.522710+03:00",
+  "8af3145dfd7c7b68": "2026-12-28T21:30:17.486969+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -269,12 +270,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "26 Dec 08:00",
-   "title": "Birthday post",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "26 Dec 11:30",
    "title": "Why Donnarumma is struggling - and what Man City should do",
@@ -748,6 +743,12 @@
    "title": "Cristiano Ronaldo and Mbappé's meeting: \"With Kylian's current speed, he would reach 2,000 goals\"",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "28 Dec 21:30",
+   "title": "Tottenham line-ups vs Brighton decided as Omar Marmoush recalled and James Maddison rested",
+   "verdict": "rejected",
+   "reason": "Match preview, no personal life focus"
   }
  ],
  "extras": {
