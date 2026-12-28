@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+28 Dec 20:00  REJECTED         Maldini picks Ideal XI, praise for Baresi ‘leadership’ and ‘surprised’ by two giants  (focuses on football opinions and leadership, not personal lifestyle)
 28 Dec 19:30  REJECTED         Omar Marmoush offered route back to Tottenham team  (focuses on performance and squad selection, not personal life)
 28 Dec 18:30  REJECTED         What Bruno Fernandes has done without anybody noticing sums up his Manchester United career  (focuses on on‑field performance)
 28 Dec 18:30  REJECTED         Tottenham: De Zerbi reveals Marmoush and Maddison latest in new three-man Spurs update  (focuses on on‑field performance and manager criticism, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 26 Dec 11:30  REJECTED         Why Donnarumma is struggling - and what Man City should do  (focuses on on‑field performance and criticism, not personal life)
 26 Dec 08:00  POSTED           Birthday post
 26 Dec 07:00  POSTED           Poll: Which legend had the best style back in the day? 😎
-26 Dec 03:30  POSTED           Poll: Which legend lived the best life off the pitch? 🌴
