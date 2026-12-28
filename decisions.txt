@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+28 Dec 19:30  REJECTED         Omar Marmoush offered route back to Tottenham team  (focuses on performance and squad selection, not personal life)
 28 Dec 18:30  REJECTED         What Bruno Fernandes has done without anybody noticing sums up his Manchester United career  (focuses on on‑field performance)
 28 Dec 18:30  REJECTED         Tottenham: De Zerbi reveals Marmoush and Maddison latest in new three-man Spurs update  (focuses on on‑field performance and manager criticism, not personal life)
 28 Dec 18:00  REJECTED         Report Donnarumma agent met Inter, plan to leave Manchester City for free  (Transfer and contract news, not personal/lifestyle content)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 26 Dec 08:00  POSTED           Birthday post
 26 Dec 07:00  POSTED           Poll: Which legend had the best style back in the day? 😎
 26 Dec 03:30  POSTED           Poll: Which legend lived the best life off the pitch? 🌴
-26 Dec 02:00  REJECTED         Many Tottenham fans have given up on him and the club are targeting attacking reinforcements over the next two transfer windows - so what do  (focuses on on‑field form and club plans)
