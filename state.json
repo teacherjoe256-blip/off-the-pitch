@@ -1,8 +1,5 @@
 {
  "seen": {
-  "46ef1c7bd0d11751": "2026-12-21T14:00:20.566804+03:00",
-  "bfa7dbc8f0549e26": "2026-12-21T14:00:20.566804+03:00",
-  "130978d39e8edee9": "2026-12-21T14:00:20.566804+03:00",
   "80d104bf087b33eb": "2026-12-21T14:30:18.936944+03:00",
   "2f01e5f1b567a78c": "2026-12-21T14:30:18.936944+03:00",
   "a758adc5ccaa6084": "2026-12-21T15:30:18.250293+03:00",
@@ -195,7 +192,9 @@
   "a2facba94edbf096": "2026-12-28T01:30:19.116365+03:00",
   "d699d2a39a4baf9f": "2026-12-28T08:30:18.970622+03:00",
   "9ebcd2ddec9765be": "2026-12-28T10:00:20.149843+03:00",
-  "65ad3d1b9820db98": "2026-12-28T13:30:19.852363+03:00"
+  "65ad3d1b9820db98": "2026-12-28T13:30:19.852363+03:00",
+  "739d6b3a07ac6270": "2026-12-28T14:00:22.290013+03:00",
+  "eb54ef9f1153592f": "2026-12-28T14:00:22.290013+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -273,18 +272,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "25 Dec 12:00",
-   "title": "Rayan Cherki Names the 6 ‘Best Dribblers’ in Football History",
-   "verdict": "rejected",
-   "reason": "focuses on Cherki's football opinion, not his personal life or lifestyle"
-  },
-  {
-   "time": "25 Dec 12:30",
-   "title": "5 Arsenal Gifts Mikel Arteta Would Like This Christmas",
-   "verdict": "rejected",
-   "reason": "Story focuses on manager Mikel Arteta, not personal lifestyle of a player"
-  },
   {
    "time": "25 Dec 14:00",
    "title": "Celebrities who hate Christmas from 'Grinch' Wayne Rooney to miserable Noel Gallagher",
@@ -752,6 +739,18 @@
    "title": "Gary Neville hammers 'embarrassing' Man Utd star for action in Nottingham Forest win",
    "verdict": "rejected",
    "reason": "Focuses on on‑pitch criticism, not personal life"
+  },
+  {
+   "time": "28 Dec 14:00",
+   "title": "Man City fans agree with Enzo Maresca's assessment of Gianluigi Donnarumma after latest error",
+   "verdict": "rejected",
+   "reason": "Story is about on‑field performance and criticism, not personal life or lifestyle."
+  },
+  {
+   "time": "28 Dec 14:00",
+   "title": "Frank Lampard’s Text Message to Chelsea Fan After Coventry Loss",
+   "verdict": "skipped",
+   "reason": "same headline as an earlier story"
   }
  ],
  "extras": {
@@ -761,6 +760,6 @@
    "2026-12-28T07:30:15.912685+03:00"
   ],
   "birthday": "2026-12-28",
-  "onthisday": "2026-12-27"
+  "onthisday": "2026-12-28"
  }
 }
