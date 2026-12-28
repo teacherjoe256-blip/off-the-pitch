@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+28 Dec 13:30  REJECTED         Gary Neville hammers 'embarrassing' Man Utd star for action in Nottingham Forest win  (Focuses on on‑pitch criticism, not personal life)
 28 Dec 10:00  SKIPPED          Mauricio Pochettino rules on Marcus Rashford's Man Utd exit as transfer pathway opens up  (same headline as an earlier story)
 28 Dec 08:30  POSTED           'I was surprised by Victoria Beckham's behaviour when I had dinner with her and David'
 28 Dec 08:00  POSTED           Birthday post
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 25 Dec 14:00  POSTED           Celebrities who hate Christmas from 'Grinch' Wayne Rooney to miserable Noel Gallagher
 25 Dec 12:30  REJECTED         5 Arsenal Gifts Mikel Arteta Would Like This Christmas  (Story focuses on manager Mikel Arteta, not personal lifestyle of a player)
 25 Dec 12:00  REJECTED         Rayan Cherki Names the 6 ‘Best Dribblers’ in Football History  (focuses on Cherki's football opinion, not his personal life or lifestyle)
-25 Dec 12:00  REJECTED         Vargas takes Masembe’s zero  (Story is about a boxer, not a footballer)
