@@ -1,5 +1,8 @@
 What the bot decided recently (newest first)
 
+28 Dec 15:30  REJECTED         Ref Watch explains why Kai Havertz handball wasn't given before Arsenal goal  (Match controversy, not personal life)
+28 Dec 15:30  POSTED           ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got
+28 Dec 15:30  REJECTED         Alisson Becker lifts lid on Liverpool discussions and makes 'afraid' claim  (Focus on match performance/tactics, not personal life)
 28 Dec 14:00  SKIPPED          Frank Lampard’s Text Message to Chelsea Fan After Coventry Loss  (same headline as an earlier story)
 28 Dec 14:00  REJECTED         Man City fans agree with Enzo Maresca's assessment of Gianluigi Donnarumma after latest error  (Story is about on‑field performance and criticism, not personal life or lifestyle.)
 28 Dec 13:30  REJECTED         Gary Neville hammers 'embarrassing' Man Utd star for action in Nottingham Forest win  (Focuses on on‑pitch criticism, not personal life)
@@ -77,6 +80,3 @@ What the bot decided recently (newest first)
 25 Dec 21:30  REJECTED         Watkins Transfer U-Turn, Simons Return - De Zerbi's Dream Tottenham Christmas  (Transfer news about players, not personal life)
 25 Dec 20:00  POSTED           Man City: Erling Haaland Responds to Pep Guardiola's Christmas Threat
 25 Dec 18:00  POSTED           Why Mohamed Salah Posts Annual Photo Celebrating Christmas
-25 Dec 16:00  REJECTED         He Played With Robin van Persie & Rejected Newcastle - Now He's Doing 7 Years in Prison  (story focuses on crime and prison, not personal lifestyle)
-25 Dec 14:30  POSTED           Tottenham: Richarlison reacts with message to supporters as Spurs confirm £10m January transfer
-25 Dec 14:00  POSTED           Celebrities who hate Christmas from 'Grinch' Wayne Rooney to miserable Noel Gallagher
