@@ -1,8 +1,5 @@
 {
  "seen": {
-  "9eae614842991c3b": "2026-12-22T00:00:19.074393+03:00",
-  "3e7d6050d7427018": "2026-12-22T00:00:19.074393+03:00",
-  "ed7b2e32259b7365": "2026-12-22T00:00:19.074393+03:00",
   "891b9a6a0b0386f8": "2026-12-22T01:30:41.147181+03:00",
   "9fda306b1af549f1": "2026-12-22T02:00:20.462425+03:00",
   "b5af39a0f6522c19": "2026-12-22T02:00:20.462425+03:00",
@@ -181,7 +178,8 @@
   "17d67d2b0b997f45": "2026-12-28T19:30:20.776405+03:00",
   "48a6f393eb3285c8": "2026-12-28T20:00:20.816359+03:00",
   "d89aa8e3450763fa": "2026-12-28T21:00:32.522710+03:00",
-  "8af3145dfd7c7b68": "2026-12-28T21:30:17.486969+03:00"
+  "8af3145dfd7c7b68": "2026-12-28T21:30:17.486969+03:00",
+  "680c03c00db9398a": "2026-12-29T00:00:18.969454+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -242,31 +240,30 @@
   "Frank Lampard's WhatsApp message about Chelsea leaked immediately after Coventry clash",
   "'I was surprised by Victoria Beckham's behaviour when I had dinner with her and David'",
   "ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner",
-  "Cristiano Ronaldo and Mbappé's meeting: \"With Kylian's current speed, he would reach 2,000 goals\""
+  "Cristiano Ronaldo and Mbappé's meeting: \"With Kylian's current speed, he would reach 2,000 goals\"",
+  "'Come on Cristiano, eight more and retire!': Ronaldo reveals plea wife Georgina Rodriguez made to him in taxi and anxiety over 1000 goals chase - as he joins superstars at glitzy awards event in Dubai"
  ],
  "daily": {
-  "2026-12-22": 12,
   "2026-12-23": 9,
   "2026-12-24": 10,
   "2026-12-25": 11,
   "2026-12-26": 7,
   "2026-12-27": 5,
-  "2026-12-28": 9
+  "2026-12-28": 9,
+  "2026-12-29": 1
  },
  "recent_players": [
   [
    "Kylian Mbappe",
    "2026-12-28T21:00:32.522710+03:00"
+  ],
+  [
+   "Cristiano Ronaldo",
+   "2026-12-29T00:00:18.969454+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "26 Dec 11:30",
-   "title": "Why Donnarumma is struggling - and what Man City should do",
-   "verdict": "rejected",
-   "reason": "focuses on on‑field performance and criticism, not personal life"
-  },
   {
    "time": "26 Dec 11:30",
    "title": "Everton line-ups for Sunderland as Jack Grealish position changed and right-back decision made",
@@ -740,6 +737,12 @@
    "title": "Tottenham line-ups vs Brighton decided as Omar Marmoush recalled and James Maddison rested",
    "verdict": "rejected",
    "reason": "Match preview, no personal life focus"
+  },
+  {
+   "time": "29 Dec 00:00",
+   "title": "'Come on Cristiano, eight more and retire!': Ronaldo reveals plea wife Georgina Rodriguez made to him in taxi and anxiety over 1000 goals ch",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
