@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+29 Dec 00:30  POSTED           Poll: Whose garage of cars would you take? 🏎️
+29 Dec 00:30  REJECTED         ’Eight more and retire!’: Cristiano Ronaldo reveals wife Georgina Rodriguez’s plea as he chases 1,000-goal milestone  (duplicate of recent post)
 29 Dec 00:00  POSTED           'Come on Cristiano, eight more and retire!': Ronaldo reveals plea wife Georgina Rodriguez made to him in taxi and anxiety over 1000 goals ch
 28 Dec 21:30  REJECTED         Tottenham line-ups vs Brighton decided as Omar Marmoush recalled and James Maddison rested  (Match preview, no personal life focus)
 28 Dec 21:00  POSTED           Cristiano Ronaldo and Mbappé's meeting: "With Kylian's current speed, he would reach 2,000 goals"
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 26 Dec 14:00  POSTED           On this day post
 26 Dec 13:30  SKIPPED          David and Victoria Beckham surprise fans with lively Christmas singalong  (same headline as an earlier story)
 26 Dec 13:00  SKIPPED          David and Victoria Beckham show off singing skills with lively Christmas post  (same headline as an earlier story)
-26 Dec 12:00  REJECTED         Dejan Lovren Makes Feelings Clear After Mo Salah’s Christmas Day Post Causes a Stir  (Duplicate event – same Salah Christmas photo controversy already covered)
-26 Dec 11:30  REJECTED         Everton line-ups for Sunderland as Jack Grealish position changed and right-back decision made  (Line-up/tactical news, not personal life)

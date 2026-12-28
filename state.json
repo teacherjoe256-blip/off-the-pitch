@@ -179,7 +179,8 @@
   "48a6f393eb3285c8": "2026-12-28T20:00:20.816359+03:00",
   "d89aa8e3450763fa": "2026-12-28T21:00:32.522710+03:00",
   "8af3145dfd7c7b68": "2026-12-28T21:30:17.486969+03:00",
-  "680c03c00db9398a": "2026-12-29T00:00:18.969454+03:00"
+  "680c03c00db9398a": "2026-12-29T00:00:18.969454+03:00",
+  "02263e3c5c62207e": "2026-12-29T00:30:22.691413+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -250,7 +251,7 @@
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
-  "2026-12-29": 1
+  "2026-12-29": 2
  },
  "recent_players": [
   [
@@ -264,18 +265,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "26 Dec 11:30",
-   "title": "Everton line-ups for Sunderland as Jack Grealish position changed and right-back decision made",
-   "verdict": "rejected",
-   "reason": "Line-up/tactical news, not personal life"
-  },
-  {
-   "time": "26 Dec 12:00",
-   "title": "Dejan Lovren Makes Feelings Clear After Mo Salah’s Christmas Day Post Causes a Stir",
-   "verdict": "rejected",
-   "reason": "Duplicate event – same Salah Christmas photo controversy already covered"
-  },
   {
    "time": "26 Dec 13:00",
    "title": "David and Victoria Beckham show off singing skills with lively Christmas post",
@@ -743,13 +732,23 @@
    "title": "'Come on Cristiano, eight more and retire!': Ronaldo reveals plea wife Georgina Rodriguez made to him in taxi and anxiety over 1000 goals ch",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "29 Dec 00:30",
+   "title": "’Eight more and retire!’: Cristiano Ronaldo reveals wife Georgina Rodriguez’s plea as he chases 1,000-goal milestone",
+   "verdict": "rejected",
+   "reason": "duplicate of recent post"
+  },
+  {
+   "time": "29 Dec 00:30",
+   "title": "Poll: Whose garage of cars would you take? 🏎️",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-28T01:00:18.874878+03:00",
-   "2026-12-28T04:00:20.841254+03:00",
-   "2026-12-28T07:30:15.912685+03:00"
+   "2026-12-29T00:30:22.691413+03:00"
   ],
   "birthday": "2026-12-28",
   "onthisday": "2026-12-28"
