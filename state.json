@@ -1,7 +1,5 @@
 {
  "seen": {
-  "5f120acc086da733": "2026-12-21T17:30:22.821374+03:00",
-  "a96f74af1fb7f556": "2026-12-21T17:30:22.821374+03:00",
   "c5319634f2a876f6": "2026-12-21T18:00:18.826846+03:00",
   "ac98240de743fa45": "2026-12-21T18:30:18.971895+03:00",
   "794fec50ff73139c": "2026-12-21T19:00:24.618791+03:00",
@@ -186,7 +184,8 @@
   "b58d404bc0d20d84": "2026-12-28T15:30:18.548423+03:00",
   "74f2d6d2adc4949b": "2026-12-28T15:30:18.548423+03:00",
   "28d5962a22305736": "2026-12-28T15:30:18.548423+03:00",
-  "8425da4b6b45eed3": "2026-12-28T16:00:23.338783+03:00"
+  "8425da4b6b45eed3": "2026-12-28T16:00:23.338783+03:00",
+  "53442610ae5c689d": "2026-12-28T17:30:16.773897+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -265,12 +264,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "25 Dec 20:00",
-   "title": "Man City: Erling Haaland Responds to Pep Guardiola's Christmas Threat",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "25 Dec 21:30",
    "title": "Watkins Transfer U-Turn, Simons Return - De Zerbi's Dream Tottenham Christmas",
@@ -744,6 +737,12 @@
    "title": "Gary Neville Predicted Premier League Top 6 For 2026/27",
    "verdict": "rejected",
    "reason": "focus on league predictions, not personal life"
+  },
+  {
+   "time": "28 Dec 17:30",
+   "title": "Roberto De Zerbi drops early Tottenham vs Brighton line-up hint with James Maddison update",
+   "verdict": "rejected",
+   "reason": "focus on line‑up hint and match preview, not personal lifestyle"
   }
  ],
  "extras": {
