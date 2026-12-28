@@ -1,6 +1,5 @@
 {
  "seen": {
-  "f37deb1a46cefcb9": "2026-12-21T10:00:19.590575+03:00",
   "828bd63dfd9a450f": "2026-12-21T10:30:16.824288+03:00",
   "83093f833e848279": "2026-12-21T11:00:37.431709+03:00",
   "b04bd177d93f6e09": "2026-12-21T12:00:37.285844+03:00",
@@ -200,7 +199,8 @@
   "f9e79a7d3f511238": "2026-12-28T01:00:18.874878+03:00",
   "6c23e64ea72a2caa": "2026-12-28T01:00:18.874878+03:00",
   "a2facba94edbf096": "2026-12-28T01:30:19.116365+03:00",
-  "d699d2a39a4baf9f": "2026-12-28T08:30:18.970622+03:00"
+  "d699d2a39a4baf9f": "2026-12-28T08:30:18.970622+03:00",
+  "9ebcd2ddec9765be": "2026-12-28T10:00:20.149843+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -278,12 +278,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "25 Dec 11:30",
-   "title": "Man Utd sign off on £46M defender and Mateta transfer in dream January window",
-   "verdict": "rejected",
-   "reason": "transfer news"
-  },
   {
    "time": "25 Dec 12:00",
    "title": "Vargas takes Masembe’s zero",
@@ -757,6 +751,12 @@
    "title": "'I was surprised by Victoria Beckham's behaviour when I had dinner with her and David'",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "28 Dec 10:00",
+   "title": "Mauricio Pochettino rules on Marcus Rashford's Man Utd exit as transfer pathway opens up",
+   "verdict": "skipped",
+   "reason": "same headline as an earlier story"
   }
  ],
  "extras": {
