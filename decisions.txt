@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+29 Dec 15:30  SKIPPED          Coleen Rooney stuns in a £535 plunging swimsuit set as she and Wayne are mobbed by fans on the beach on annual family holiday to Barbados  (same headline as an earlier story)
 29 Dec 15:00  REJECTED         Pogba urges legends to stop 'killing' Man Utd in media  (focuses on punditry and club criticism, not personal life or lifestyle)
 29 Dec 15:00  REJECTED         Ibrahima Konate issues cryptic response to Liverpool transfer exit - 'Not what fans think'  (transfer news, not personal life)
 29 Dec 14:30  REJECTED         Gianluigi Donnarumma has Man City exit route with early transfer moves already made  (Mainly about transfer speculation and future at clubs, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 26 Dec 23:30  POSTED           Brooklyn Beckham posts loved up Christmas as family feud milestone nears
 26 Dec 23:00  REJECTED         Hull 1 Liverpool 1 REACTION - Reds drop points in controversial fashion after Alexis Mac Allister goal  (Match report, not personal life)
 26 Dec 22:30  REJECTED         Dominic Solanke told what he must improve as Roberto De Zerbi sends struggling Tottenham star message  (focuses on on‑pitch performance, not personal life)
-26 Dec 20:30  REJECTED         Tottenham vs Bournemouth highlights - James Maddison strike secures three points for Spurs  (match report, not personal life)
