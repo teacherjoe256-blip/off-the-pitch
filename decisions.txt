@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+29 Dec 21:30  REJECTED         Tottenham team confirmed vs Brighton - Tonali and Kudus absent with Maddison on bench  (team selection news, not about a player's personal life)
 29 Dec 21:00  POSTED           ‘I Faced Roy Keane and Duncan Ferguson - But a British Icon Was Harder’
 29 Dec 20:30  REJECTED         Alexander Isak's goals have dried up, he looks jaded and he's missing chances from two yards: This is where it's gone wrong for Liverpool's   (Story centers on on‑pitch performance and goal drought, not personal life or off‑field aspects.)
 29 Dec 20:30  REJECTED         Alisson Becker is right about Alexander Isak - Liverpool problem can't be pinned on £125m man  (focuses on tactics and goal drought, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 27 Dec 17:30  REJECTED         Wayne Rooney makes David Moyes position clear and highlights three players Everton need to sign  (Story is about Rooney's match commentary and sign‑in suggestions, not his personal life or lifestyle.)
 27 Dec 17:30  REJECTED         Mikel Arteta names ‘best’ season as Arsenal manager - and it’s not Premier League title-winning campaign  (Story focuses on manager Arteta, not personal life of a player)
 27 Dec 17:00  REJECTED         Man United latest: Pochettino to make Rashford call amid Bayern links before crunch Nottingham Forest test  (focus on transfer speculation and match stakes, not personal life)
-27 Dec 17:00  POSTED           Wayne Rooney pushes mountain of luggage at Manchester Airport as he and wife Coleen jet off on annual family holiday for New Year
