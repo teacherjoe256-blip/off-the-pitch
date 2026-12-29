@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+30 Dec 01:30  REJECTED         Man City held to frustrating stalemate by Everton and miss chance to close gap on Arsenal - as Enzo Maresca is rewarded for dropping Gianlui  (mainly a match report about Geronimo Rulli's performance, not personal lifestyle)
+30 Dec 01:30  REJECTED         Man City Fans Drop Verdict on Geronimo Rulli vs Everton  (Focus on match reaction, not personal life)
 30 Dec 01:00  REJECTED         Marcus Rashford suspicion raised about what Mauricio Pochettino really told Man United star  (Mainly match report and speculation, not personal life)
 30 Dec 01:00  REJECTED         Wayne Rooney says 'council estate' kids would save Man Utd as they can 'dig in and fight'  (focuses on Rooney's football opinion, not his personal life or lifestyle)
 30 Dec 00:00  POSTED           Poll: Which legend had the best style back in the day? 😎
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 27 Dec 20:30  REJECTED         Manchester United vs Nottingham Forest: Mason Mount has the ball in the net but it is ruled OUT for offside as Mauricio Pochettino's side lo  (Match report about offside goal, not personal life)
 27 Dec 20:00  REJECTED         Gary Neville delivers brutal Manchester United verdict after Mauricio Pochettino decision  (focuses on punditry and team tactics, not personal lifestyle)
 27 Dec 20:00  REJECTED         Xabi Alonso issues Joao Pedro injury update as Chelsea star forced off after Coventry hat-trick  (Mainly match report and injury update, not personal lifestyle)
-27 Dec 20:00  REJECTED         Every word Xabi Alonso said on Joao Pedro injury, Chelsea win and Fofana needing to apologise  (focuses on manager press conference, not personal life)
-27 Dec 19:30  REJECTED         Brooklyn Beckham packs on PDA with Nicola as he remains absent from family festivities for the second year  (Duplicate of recent Brooklyn Beckham Christmas PDA story already posted)
