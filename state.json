@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e20d2b6a3ff8b4d1": "2026-12-22T17:00:20.883564+03:00",
   "65f8acedc1c0c2fe": "2026-12-22T18:30:37.400763+03:00",
   "679eb933f580fab2": "2026-12-22T18:30:37.400763+03:00",
   "e01f16516ce1f1a6": "2026-12-22T19:30:19.619663+03:00",
@@ -167,7 +166,10 @@
   "4378d2c430c440e6": "2026-12-29T15:00:27.834275+03:00",
   "a412d3fb3e3edc80": "2026-12-29T15:00:27.834275+03:00",
   "ffe03016d36a0e36": "2026-12-29T15:30:26.803923+03:00",
-  "d6641db94af947fd": "2026-12-29T16:30:19.227901+03:00"
+  "d6641db94af947fd": "2026-12-29T16:30:19.227901+03:00",
+  "771a46e02cc6cf2a": "2026-12-29T17:00:24.520572+03:00",
+  "fdb3fea78421ef3f": "2026-12-29T17:00:24.520572+03:00",
+  "3d66f0b3a399e9b6": "2026-12-29T17:00:24.520572+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -230,7 +232,8 @@
   "ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner",
   "Cristiano Ronaldo and Mbappé's meeting: \"With Kylian's current speed, he would reach 2,000 goals\"",
   "'Come on Cristiano, eight more and retire!': Ronaldo reveals plea wife Georgina Rodriguez made to him in taxi and anxiety over 1000 goals chase - as he joins superstars at glitzy awards event in Dubai",
-  "Vinicius Jr. gets his groove back playing soccer on the beach with strangers"
+  "Vinicius Jr. gets his groove back playing soccer on the beach with strangers",
+  "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** off' following his 'disrespectful' interview"
  ],
  "daily": {
   "2026-12-23": 9,
@@ -239,29 +242,26 @@
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
-  "2026-12-29": 7
+  "2026-12-29": 8
  },
- "recent_players": [],
- "queue": [],
+ "recent_players": [
+  [
+   "Wesley Fofana",
+   "2026-12-29T17:00:24.520572+03:00"
+  ]
+ ],
+ "queue": [
+  {
+   "title": "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
+   "who": "Wesley Fofana",
+   "source": "Football.London",
+   "image": "https://i2-prod.football.london/article35114476.ece/ALTERNATES/s1200d/0_GettyImages-2306602184-1.jpg",
+   "hook": "Fofana hits the ‘undo’ button on his interview – sorry, Chelsea! 🙈⚽",
+   "summary": "Arsenal defender Wesley Fofana posted a heartfelt apology to Chelsea fans after a controversial chat with a French YouTuber sparked boos and insults. New boss Xabi Alonso urged him to make amends, and the young star complied, promising to keep his mouth shut and his focus on the pitch.",
+   "found": "2026-12-29T17:00:24.520572+03:00"
+  }
+ ],
  "decisions": [
-  {
-   "time": "26 Dec 23:00",
-   "title": "Hull 1 Liverpool 1 REACTION - Reds drop points in controversial fashion after Alexis Mac Allister goal",
-   "verdict": "rejected",
-   "reason": "Match report, not personal life"
-  },
-  {
-   "time": "26 Dec 23:30",
-   "title": "Brooklyn Beckham posts loved up Christmas as family feud milestone nears",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "27 Dec 00:00",
-   "title": "Poll: Whose garage of cars would you take? 🏎️",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "27 Dec 01:00",
    "title": "Gary Neville on Gianluigi Donnarumma after another costly error: ‘What is he doing?’",
@@ -723,6 +723,24 @@
    "title": "Paul Pogba urges Man Utd legends to stop slamming struggling players",
    "verdict": "rejected",
    "reason": "story is about pundit criticism, not personal lifestyle"
+  },
+  {
+   "time": "29 Dec 17:00",
+   "title": "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** of",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "29 Dec 17:00",
+   "title": "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
+   "verdict": "saved for later",
+   "reason": ""
+  },
+  {
+   "time": "29 Dec 17:00",
+   "title": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
+   "verdict": "skipped",
+   "reason": "same headline as an earlier story"
   }
  ],
  "extras": {
