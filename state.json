@@ -244,7 +244,8 @@
   "Lamine Yamal gets hit on the head with a phone as security struggles to control fans",
   "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
   "‘I Faced Roy Keane and Duncan Ferguson - But a British Icon Was Harder’",
-  "Reece James sends message to booing Chelsea fans after Wesley Fofana apology"
+  "Reece James sends message to booing Chelsea fans after Wesley Fofana apology",
+  "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request"
  ],
  "daily": {
   "2026-12-23": 9,
@@ -253,13 +254,9 @@
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
-  "2026-12-29": 12
+  "2026-12-29": 13
  },
  "recent_players": [
-  [
-   "Wesley Fofana",
-   "2026-12-29T17:00:24.520572+03:00"
-  ],
   [
    "Lamine Yamal",
    "2026-12-29T19:30:19.603031+03:00"
@@ -275,26 +272,14 @@
   [
    "Reece James",
    "2026-12-29T22:00:33.905322+03:00"
+  ],
+  [
+   "Wesley Fofana",
+   "2026-12-29T23:00:28.213804+03:00"
   ]
  ],
- "queue": [
-  {
-   "title": "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
-   "who": "Wesley Fofana",
-   "source": "Football.London",
-   "image": "https://i2-prod.football.london/article35114476.ece/ALTERNATES/s1200d/0_GettyImages-2306602184-1.jpg",
-   "hook": "Fofana hits the ‘undo’ button on his interview – sorry, Chelsea! 🙈⚽",
-   "summary": "Arsenal defender Wesley Fofana posted a heartfelt apology to Chelsea fans after a controversial chat with a French YouTuber sparked boos and insults. New boss Xabi Alonso urged him to make amends, and the young star complied, promising to keep his mouth shut and his focus on the pitch.",
-   "found": "2026-12-29T17:00:24.520572+03:00"
-  }
- ],
+ "queue": [],
  "decisions": [
-  {
-   "time": "27 Dec 17:30",
-   "title": "Mikel Arteta names ‘best’ season as Arsenal manager - and it’s not Premier League title-winning campaign",
-   "verdict": "rejected",
-   "reason": "Story focuses on manager Arteta, not personal life of a player"
-  },
   {
    "time": "27 Dec 17:30",
    "title": "Wayne Rooney makes David Moyes position clear and highlights three players Everton need to sign",
@@ -766,6 +751,12 @@
   {
    "time": "29 Dec 22:00",
    "title": "Reece James sends message to booing Chelsea fans after Wesley Fofana apology",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "29 Dec 23:00",
+   "title": "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
    "verdict": "POSTED",
    "reason": ""
   }
