@@ -172,7 +172,9 @@
   "ab1edbf2abbb78ba": "2026-12-29T18:30:18.338725+03:00",
   "5d56c8c177c241df": "2026-12-29T19:30:19.603031+03:00",
   "20e4e13f0aff8152": "2026-12-29T19:30:19.603031+03:00",
-  "fe665b006f821790": "2026-12-29T19:30:19.603031+03:00"
+  "fe665b006f821790": "2026-12-29T19:30:19.603031+03:00",
+  "c85b3a077d11e9c5": "2026-12-29T20:00:23.840295+03:00",
+  "920f9c0b1e92f1cc": "2026-12-29T20:00:23.840295+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -237,7 +239,8 @@
   "'Come on Cristiano, eight more and retire!': Ronaldo reveals plea wife Georgina Rodriguez made to him in taxi and anxiety over 1000 goals chase - as he joins superstars at glitzy awards event in Dubai",
   "Vinicius Jr. gets his groove back playing soccer on the beach with strangers",
   "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** off' following his 'disrespectful' interview",
-  "Lamine Yamal gets hit on the head with a phone as security struggles to control fans"
+  "Lamine Yamal gets hit on the head with a phone as security struggles to control fans",
+  "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart"
  ],
  "daily": {
   "2026-12-23": 9,
@@ -246,7 +249,7 @@
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
-  "2026-12-29": 9
+  "2026-12-29": 10
  },
  "recent_players": [
   [
@@ -256,6 +259,10 @@
   [
    "Lamine Yamal",
    "2026-12-29T19:30:19.603031+03:00"
+  ],
+  [
+   "Ronald Araujo",
+   "2026-12-29T20:00:23.840295+03:00"
   ]
  ],
  "queue": [
@@ -267,36 +274,9 @@
    "hook": "Fofana hits the ‘undo’ button on his interview – sorry, Chelsea! 🙈⚽",
    "summary": "Arsenal defender Wesley Fofana posted a heartfelt apology to Chelsea fans after a controversial chat with a French YouTuber sparked boos and insults. New boss Xabi Alonso urged him to make amends, and the young star complied, promising to keep his mouth shut and his focus on the pitch.",
    "found": "2026-12-29T17:00:24.520572+03:00"
-  },
-  {
-   "title": "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
-   "who": "Ronald Araujo",
-   "source": "Liverpool Echo",
-   "image": "https://i2-prod.liverpoolecho.co.uk/article35115819.ece/ALTERNATES/s1200d/0_premium-canvas-1798559781709.png",
-   "hook": "Araujo’s Uruguayan fire is turning Anfield into a fiesta! ⚽️🔥",
-   "summary": "Ronald Araujo, the Uruguayan centre‑back, has quickly become Liverpool’s cult hero, winning fans with his gritty spirit and charismatic vibe. The article traces his journey from Montevideo to Merseyside and highlights his off‑field habits that endear him to the Kop. Supporters celebrate his authentic passion and dedication.",
-   "found": "2026-12-29T19:30:19.603031+03:00"
   }
  ],
  "decisions": [
-  {
-   "time": "27 Dec 12:00",
-   "title": "Lamine Yamal’s 2026: 30 goals, 22 assists and three trophies before Espanyol return bid",
-   "verdict": "rejected",
-   "reason": "Story is a performance/season review, not personal life content"
-  },
-  {
-   "time": "27 Dec 13:30",
-   "title": "Brooklyn Beckham and Nicola Peltz pack on the PDA in matching pyjamas as they share a glimpse into their Christmas in Palm Beach after ditch",
-   "verdict": "rejected",
-   "reason": "Duplicate of recent Brooklyn Beckham Christmas post already covered"
-  },
-  {
-   "time": "27 Dec 14:30",
-   "title": "Endrick pushes for Milan move, drops fresh transfer hint on social media",
-   "verdict": "rejected",
-   "reason": "mainly transfer speculation"
-  },
   {
    "time": "27 Dec 15:30",
    "title": "Alisson admits Alexander Isak needs 'help' and issues 'common sense' plea over referees",
@@ -758,6 +738,24 @@
    "title": "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
    "verdict": "saved for later",
    "reason": ""
+  },
+  {
+   "time": "29 Dec 20:00",
+   "title": "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "29 Dec 20:00",
+   "title": "Inside Wayne and Coleen Rooney's luxury Barbados break over New Year",
+   "verdict": "rejected",
+   "reason": "Duplicate of already posted annual New Year holiday story"
+  },
+  {
+   "time": "29 Dec 20:00",
+   "title": "Xabi Alonso responds as Chelsea fans criticise Morgan Rogers: ‘No doubt about it’",
+   "verdict": "rejected",
+   "reason": "focuses on on‑pitch performance and criticism, not personal life"
   }
  ],
  "extras": {
