@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+29 Dec 14:00  POSTED           On this day post
 29 Dec 13:30  REJECTED         Barcelona take three of five LaLiga 2025/26 awards as Yamal eyes Espanyol derby return  (focuses on awards and achievements, not personal lifestyle)
 29 Dec 13:30  REJECTED         4 killed in plane crash before landing to pick up Premier League icon Jay-Jay Okocha  (Story centers on a fatal plane crash and deaths, not a lifestyle or light‑hearted footballer topic.)
 29 Dec 13:30  REJECTED         Konate on Liverpool exit and wanting to become best in the world  (Focuses on transfer and career ambition, not personal lifestyle)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 26 Dec 19:00  REJECTED         James Maddison: Tottenham star joins Ballon d’Or company with opener vs Bournemouth  (Match‑report focused, not personal lifestyle)
 26 Dec 18:30  REJECTED         Why legendary actor James Garner's daughter is giving new Rockford Files star David Boreanaz her seal of approval…after 'wrong casting' of M  (No footballer involved; about TV actor reboot)
 26 Dec 18:30  REJECTED         Victoria Beckham shares loved-up photo with husband David and tells him 'I love you' during family Christmas in the Cotswolds  (duplicate of previously posted Christmas family video)
-26 Dec 15:30  REJECTED         The evolution of Frank Lampard: Coventry boss has made key changes to his style as he closes in on 300 games in management, with his beloved  (Story focuses on Lampard's managerial tactics and career, not personal life)

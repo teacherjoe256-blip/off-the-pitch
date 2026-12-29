@@ -1,7 +1,5 @@
 {
  "seen": {
-  "29b09d8d09c632b5": "2026-12-22T14:00:18.918068+03:00",
-  "439e621b32cfd778": "2026-12-22T14:00:18.918068+03:00",
   "ffacd09162d61cfc": "2026-12-22T14:30:36.419006+03:00",
   "01a42172befdd6bc": "2026-12-22T15:00:20.435323+03:00",
   "2f403c6024554720": "2026-12-22T15:00:20.435323+03:00",
@@ -244,17 +242,11 @@
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
-  "2026-12-29": 6
+  "2026-12-29": 7
  },
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "26 Dec 15:30",
-   "title": "The evolution of Frank Lampard: Coventry boss has made key changes to his style as he closes in on 300 games in management, with his beloved",
-   "verdict": "rejected",
-   "reason": "Story focuses on Lampard's managerial tactics and career, not personal life"
-  },
   {
    "time": "26 Dec 18:30",
    "title": "Victoria Beckham shares loved-up photo with husband David and tells him 'I love you' during family Christmas in the Cotswolds",
@@ -728,6 +720,12 @@
    "title": "Barcelona take three of five LaLiga 2025/26 awards as Yamal eyes Espanyol derby return",
    "verdict": "rejected",
    "reason": "focuses on awards and achievements, not personal lifestyle"
+  },
+  {
+   "time": "29 Dec 14:00",
+   "title": "On this day post",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
@@ -737,6 +735,6 @@
    "2026-12-29T07:30:17.062747+03:00"
   ],
   "birthday": "2026-12-29",
-  "onthisday": "2026-12-28"
+  "onthisday": "2026-12-29"
  }
 }
