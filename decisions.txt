@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+29 Dec 14:30  REJECTED         Gianluigi Donnarumma has Man City exit route with early transfer moves already made  (Mainly about transfer speculation and future at clubs, not personal life)
+29 Dec 14:30  REJECTED         Ibrahima Konate makes Liverpool exit claim as he sends message to supporters - 'What I can say'  (Mainly a transfer/contract exit story)
 29 Dec 14:00  POSTED           On this day post
 29 Dec 13:30  REJECTED         Barcelona take three of five LaLiga 2025/26 awards as Yamal eyes Espanyol derby return  (focuses on awards and achievements, not personal lifestyle)
 29 Dec 13:30  REJECTED         4 killed in plane crash before landing to pick up Premier League icon Jay-Jay Okocha  (Story centers on a fatal plane crash and deaths, not a lifestyle or light‑hearted footballer topic.)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 26 Dec 20:30  REJECTED         Tottenham vs Bournemouth highlights - James Maddison strike secures three points for Spurs  (match report, not personal life)
 26 Dec 20:30  REJECTED         Tottenham talisman James Maddison drags Spurs out of their slump - and now it's more important than ever that he stays fit, writes MATT BARL  (Mainly a match report about his goal, not personal/lifestyle content)
 26 Dec 19:00  REJECTED         James Maddison: Tottenham star joins Ballon d’Or company with opener vs Bournemouth  (Match‑report focused, not personal lifestyle)
-26 Dec 18:30  REJECTED         Why legendary actor James Garner's daughter is giving new Rockford Files star David Boreanaz her seal of approval…after 'wrong casting' of M  (No footballer involved; about TV actor reboot)
-26 Dec 18:30  REJECTED         Victoria Beckham shares loved-up photo with husband David and tells him 'I love you' during family Christmas in the Cotswolds  (duplicate of previously posted Christmas family video)

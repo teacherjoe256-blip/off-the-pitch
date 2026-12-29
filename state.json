@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ffacd09162d61cfc": "2026-12-22T14:30:36.419006+03:00",
   "01a42172befdd6bc": "2026-12-22T15:00:20.435323+03:00",
   "2f403c6024554720": "2026-12-22T15:00:20.435323+03:00",
   "29a7991f9111df2c": "2026-12-22T15:00:20.435323+03:00",
@@ -170,7 +169,9 @@
   "bf94ca29da60b668": "2026-12-29T10:30:19.621060+03:00",
   "e4df85020c0d3009": "2026-12-29T13:30:19.238624+03:00",
   "1c3b9c38bd69fb6b": "2026-12-29T13:30:19.238624+03:00",
-  "f30eacd15453aca8": "2026-12-29T13:30:19.238624+03:00"
+  "f30eacd15453aca8": "2026-12-29T13:30:19.238624+03:00",
+  "56a5c60a1f576749": "2026-12-29T14:30:19.881035+03:00",
+  "e6c7e17b1beb9187": "2026-12-29T14:30:19.881035+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -247,18 +248,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "26 Dec 18:30",
-   "title": "Victoria Beckham shares loved-up photo with husband David and tells him 'I love you' during family Christmas in the Cotswolds",
-   "verdict": "rejected",
-   "reason": "duplicate of previously posted Christmas family video"
-  },
-  {
-   "time": "26 Dec 18:30",
-   "title": "Why legendary actor James Garner's daughter is giving new Rockford Files star David Boreanaz her seal of approval…after 'wrong casting' of M",
-   "verdict": "rejected",
-   "reason": "No footballer involved; about TV actor reboot"
-  },
   {
    "time": "26 Dec 19:00",
    "title": "James Maddison: Tottenham star joins Ballon d’Or company with opener vs Bournemouth",
@@ -726,6 +715,18 @@
    "title": "On this day post",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "29 Dec 14:30",
+   "title": "Ibrahima Konate makes Liverpool exit claim as he sends message to supporters - 'What I can say'",
+   "verdict": "rejected",
+   "reason": "Mainly a transfer/contract exit story"
+  },
+  {
+   "time": "29 Dec 14:30",
+   "title": "Gianluigi Donnarumma has Man City exit route with early transfer moves already made",
+   "verdict": "rejected",
+   "reason": "Mainly about transfer speculation and future at clubs, not personal life"
   }
  ],
  "extras": {
