@@ -1,7 +1,5 @@
 {
  "seen": {
-  "e01f16516ce1f1a6": "2026-12-22T19:30:19.619663+03:00",
-  "b411093cdb604002": "2026-12-22T19:30:19.619663+03:00",
   "508fa52d4edf4b8d": "2026-12-22T21:00:23.562893+03:00",
   "0a26f8e85ed95d58": "2026-12-22T22:00:36.575507+03:00",
   "e117a37c3d79cae4": "2026-12-22T22:30:20.717245+03:00",
@@ -171,7 +169,10 @@
   "a8128e6c31533d72": "2026-12-29T17:30:19.988608+03:00",
   "a8de59171795ae63": "2026-12-29T17:30:19.988608+03:00",
   "278a1491c7353a1c": "2026-12-29T18:00:23.648219+03:00",
-  "ab1edbf2abbb78ba": "2026-12-29T18:30:18.338725+03:00"
+  "ab1edbf2abbb78ba": "2026-12-29T18:30:18.338725+03:00",
+  "5d56c8c177c241df": "2026-12-29T19:30:19.603031+03:00",
+  "20e4e13f0aff8152": "2026-12-29T19:30:19.603031+03:00",
+  "fe665b006f821790": "2026-12-29T19:30:19.603031+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -235,7 +236,8 @@
   "Cristiano Ronaldo and Mbappé's meeting: \"With Kylian's current speed, he would reach 2,000 goals\"",
   "'Come on Cristiano, eight more and retire!': Ronaldo reveals plea wife Georgina Rodriguez made to him in taxi and anxiety over 1000 goals chase - as he joins superstars at glitzy awards event in Dubai",
   "Vinicius Jr. gets his groove back playing soccer on the beach with strangers",
-  "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** off' following his 'disrespectful' interview"
+  "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** off' following his 'disrespectful' interview",
+  "Lamine Yamal gets hit on the head with a phone as security struggles to control fans"
  ],
  "daily": {
   "2026-12-23": 9,
@@ -244,12 +246,16 @@
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
-  "2026-12-29": 8
+  "2026-12-29": 9
  },
  "recent_players": [
   [
    "Wesley Fofana",
    "2026-12-29T17:00:24.520572+03:00"
+  ],
+  [
+   "Lamine Yamal",
+   "2026-12-29T19:30:19.603031+03:00"
   ]
  ],
  "queue": [
@@ -261,27 +267,18 @@
    "hook": "Fofana hits the ‘undo’ button on his interview – sorry, Chelsea! 🙈⚽",
    "summary": "Arsenal defender Wesley Fofana posted a heartfelt apology to Chelsea fans after a controversial chat with a French YouTuber sparked boos and insults. New boss Xabi Alonso urged him to make amends, and the young star complied, promising to keep his mouth shut and his focus on the pitch.",
    "found": "2026-12-29T17:00:24.520572+03:00"
+  },
+  {
+   "title": "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
+   "who": "Ronald Araujo",
+   "source": "Liverpool Echo",
+   "image": "https://i2-prod.liverpoolecho.co.uk/article35115819.ece/ALTERNATES/s1200d/0_premium-canvas-1798559781709.png",
+   "hook": "Araujo’s Uruguayan fire is turning Anfield into a fiesta! ⚽️🔥",
+   "summary": "Ronald Araujo, the Uruguayan centre‑back, has quickly become Liverpool’s cult hero, winning fans with his gritty spirit and charismatic vibe. The article traces his journey from Montevideo to Merseyside and highlights his off‑field habits that endear him to the Kop. Supporters celebrate his authentic passion and dedication.",
+   "found": "2026-12-29T19:30:19.603031+03:00"
   }
  ],
  "decisions": [
-  {
-   "time": "27 Dec 04:00",
-   "title": "Tobey Maguire and ex-wife Jennifer Meyer prove they are friendly exes during Christmas reunion with their kids… and her brand new billionair",
-   "verdict": "rejected",
-   "reason": "Story is about actor Tobey Maguire, not a footballer"
-  },
-  {
-   "time": "27 Dec 06:00",
-   "title": "Poll: Who has the best hairstyle? 💇‍♂️",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "27 Dec 10:30",
-   "title": "Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City",
-   "verdict": "rejected",
-   "reason": "Match preview, not personal life"
-  },
   {
    "time": "27 Dec 12:00",
    "title": "Lamine Yamal’s 2026: 30 goals, 22 assists and three trophies before Espanyol return bid",
@@ -743,6 +740,24 @@
    "title": "Inside Wesley Fofana saga: Truth about Chelsea 'bust-up', transfer stance and lengthy apology",
    "verdict": "rejected",
    "reason": "duplicate of recent Fofana apology story, not personal lifestyle"
+  },
+  {
+   "time": "29 Dec 19:30",
+   "title": "Alongside Kroupi: Tottenham Want to Sign Evanilson, January Deal Possible",
+   "verdict": "rejected",
+   "reason": "Transfer news, not personal life"
+  },
+  {
+   "time": "29 Dec 19:30",
+   "title": "Lamine Yamal gets hit on the head with a phone as security struggles to control fans",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "29 Dec 19:30",
+   "title": "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
+   "verdict": "saved for later",
+   "reason": ""
   }
  ],
  "extras": {

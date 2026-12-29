@@ -1,5 +1,8 @@
 What the bot decided recently (newest first)
 
+29 Dec 19:30  SAVED FOR LATER  The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart
+29 Dec 19:30  POSTED           Lamine Yamal gets hit on the head with a phone as security struggles to control fans
+29 Dec 19:30  REJECTED         Alongside Kroupi: Tottenham Want to Sign Evanilson, January Deal Possible  (Transfer news, not personal life)
 29 Dec 18:30  REJECTED         Inside Wesley Fofana saga: Truth about Chelsea 'bust-up', transfer stance and lengthy apology  (duplicate of recent Fofana apology story, not personal lifestyle)
 29 Dec 18:00  SKIPPED          Wesley Fofana apologises to Chelsea fans after hostile reception following ‘disrespectful’ interview  (same headline as an earlier story)
 29 Dec 17:30  REJECTED         Mauricio Pochettino blames backlash to Folarin Balogun controversy for US World Cup exit  (focuses on manager and match fallout, not personal lifestyle)
@@ -77,6 +80,3 @@ What the bot decided recently (newest first)
 27 Dec 14:30  REJECTED         Endrick pushes for Milan move, drops fresh transfer hint on social media  (mainly transfer speculation)
 27 Dec 13:30  REJECTED         Brooklyn Beckham and Nicola Peltz pack on the PDA in matching pyjamas as they share a glimpse into their Christmas in Palm Beach after ditch  (Duplicate of recent Brooklyn Beckham Christmas post already covered)
 27 Dec 12:00  REJECTED         Lamine Yamal’s 2026: 30 goals, 22 assists and three trophies before Espanyol return bid  (Story is a performance/season review, not personal life content)
-27 Dec 10:30  REJECTED         Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City  (Match preview, not personal life)
-27 Dec 06:00  POSTED           Poll: Who has the best hairstyle? 💇‍♂️
-27 Dec 04:00  REJECTED         Tobey Maguire and ex-wife Jennifer Meyer prove they are friendly exes during Christmas reunion with their kids… and her brand new billionair  (Story is about actor Tobey Maguire, not a footballer)
