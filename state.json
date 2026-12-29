@@ -1,7 +1,5 @@
 {
  "seen": {
-  "65f8acedc1c0c2fe": "2026-12-22T18:30:37.400763+03:00",
-  "679eb933f580fab2": "2026-12-22T18:30:37.400763+03:00",
   "e01f16516ce1f1a6": "2026-12-22T19:30:19.619663+03:00",
   "b411093cdb604002": "2026-12-22T19:30:19.619663+03:00",
   "508fa52d4edf4b8d": "2026-12-22T21:00:23.562893+03:00",
@@ -172,7 +170,8 @@
   "3d66f0b3a399e9b6": "2026-12-29T17:00:24.520572+03:00",
   "a8128e6c31533d72": "2026-12-29T17:30:19.988608+03:00",
   "a8de59171795ae63": "2026-12-29T17:30:19.988608+03:00",
-  "278a1491c7353a1c": "2026-12-29T18:00:23.648219+03:00"
+  "278a1491c7353a1c": "2026-12-29T18:00:23.648219+03:00",
+  "ab1edbf2abbb78ba": "2026-12-29T18:30:18.338725+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -265,12 +264,6 @@
   }
  ],
  "decisions": [
-  {
-   "time": "27 Dec 03:00",
-   "title": "Poll: Who would you want as your neighbour? 🏡",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "27 Dec 04:00",
    "title": "Tobey Maguire and ex-wife Jennifer Meyer prove they are friendly exes during Christmas reunion with their kids… and her brand new billionair",
@@ -744,6 +737,12 @@
    "title": "Wesley Fofana apologises to Chelsea fans after hostile reception following ‘disrespectful’ interview",
    "verdict": "skipped",
    "reason": "same headline as an earlier story"
+  },
+  {
+   "time": "29 Dec 18:30",
+   "title": "Inside Wesley Fofana saga: Truth about Chelsea 'bust-up', transfer stance and lengthy apology",
+   "verdict": "rejected",
+   "reason": "duplicate of recent Fofana apology story, not personal lifestyle"
   }
  ],
  "extras": {
