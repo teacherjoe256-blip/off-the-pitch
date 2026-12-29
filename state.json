@@ -248,13 +248,13 @@
   "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request"
  ],
  "daily": {
-  "2026-12-23": 9,
   "2026-12-24": 10,
   "2026-12-25": 11,
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
-  "2026-12-29": 13
+  "2026-12-29": 13,
+  "2026-12-30": 1
  },
  "recent_players": [
   [
@@ -280,12 +280,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "27 Dec 17:30",
-   "title": "Wayne Rooney makes David Moyes position clear and highlights three players Everton need to sign",
-   "verdict": "rejected",
-   "reason": "Story is about Rooney's match commentary and sign‑in suggestions, not his personal life or lifestyle."
-  },
   {
    "time": "27 Dec 19:00",
    "title": "Why Matheus Cunha is missing from Manchester United squad against Nottingham Forest today",
@@ -759,13 +753,17 @@
    "title": "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "30 Dec 00:00",
+   "title": "Poll: Which legend had the best style back in the day? 😎",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-29T00:30:22.691413+03:00",
-   "2026-12-29T04:00:21.222662+03:00",
-   "2026-12-29T07:30:17.062747+03:00"
+   "2026-12-30T00:00:20.440443+03:00"
   ],
   "birthday": "2026-12-29",
   "onthisday": "2026-12-29"

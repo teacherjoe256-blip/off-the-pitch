@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+30 Dec 00:00  POSTED           Poll: Which legend had the best style back in the day? 😎
 29 Dec 23:00  POSTED           Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request
 29 Dec 22:00  POSTED           Reece James sends message to booing Chelsea fans after Wesley Fofana apology
 29 Dec 21:30  REJECTED         Tottenham team confirmed vs Brighton - Tonali and Kudus absent with Maddison on bench  (team selection news, not about a player's personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 27 Dec 19:30  REJECTED         Brooklyn Beckham packs on PDA with Nicola as he remains absent from family festivities for the second year  (Duplicate of recent Brooklyn Beckham Christmas PDA story already posted)
 27 Dec 19:00  REJECTED         Chelsea get huge injury scare as Joao Pedro forced off after sealing hat-trick  (Primarily injury/match report, not personal lifestyle content)
 27 Dec 19:00  REJECTED         Why Matheus Cunha is missing from Manchester United squad against Nottingham Forest today  (injury/selection news, not personal life)
-27 Dec 17:30  REJECTED         Wayne Rooney makes David Moyes position clear and highlights three players Everton need to sign  (Story is about Rooney's match commentary and sign‑in suggestions, not his personal life or lifestyle.)
