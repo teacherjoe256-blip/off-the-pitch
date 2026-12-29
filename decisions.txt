@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+29 Dec 10:30  REJECTED         Tottenham predicted team vs Brighton - James Maddison problem as De Zerbi makes 6 changes  (It's a team preview/tactical news, not about personal life or off‑field story)
 29 Dec 09:30  REJECTED         Jan Paul van Hecke makes honest Tottenham transfer claim and sets Micky van de Ven huge target  (Focuses on transfer claim and football performance, not personal life.)
 29 Dec 08:00  POSTED           Birthday post
 29 Dec 07:30  POSTED           Poll: Who would you swap lives with for a day? 💸
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 26 Dec 15:30  REJECTED         Jean-Philippe Mateta opens the door to join Man Utd in huge transfer boost  (Transfer speculation, not personal lifestyle)
 26 Dec 15:00  SKIPPED          Coleen Rooney stuns in a gold dress as she shares snap of her family heading out for Christmas dinner  (same headline as an earlier story)
 26 Dec 14:30  REJECTED         Dejan Lovren defends Mohamed Salah as Liverpool legend suffers backlash for Christmas photo  (Duplicate of recent Salah Christmas photo story)
-26 Dec 14:00  REJECTED         Rodrygo trains with group in December as return against Getafe on 3 January comes into view  (focus on injury recovery and match return, not personal lifestyle)
