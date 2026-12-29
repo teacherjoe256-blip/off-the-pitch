@@ -246,22 +246,11 @@
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
-  "2026-12-29": 4
+  "2026-12-29": 5
  },
- "recent_players": [
-  [
-   "Vinicius Junior",
-   "2026-12-29T01:30:16.107945+03:00"
-  ]
- ],
+ "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "26 Dec 14:00",
-   "title": "On this day post",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "26 Dec 14:00",
    "title": "Liverpool legend Mohamed Salah is defended against 'abandoning Islam' claims over his Christmas family photo by best friend in football, Dej",
@@ -735,12 +724,19 @@
    "title": "Poll: Who has the best hairstyle? 💇‍♂️",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "29 Dec 07:30",
+   "title": "Poll: Who would you swap lives with for a day? 💸",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
    "2026-12-29T00:30:22.691413+03:00",
-   "2026-12-29T04:00:21.222662+03:00"
+   "2026-12-29T04:00:21.222662+03:00",
+   "2026-12-29T07:30:17.062747+03:00"
   ],
   "birthday": "2026-12-28",
   "onthisday": "2026-12-28"
