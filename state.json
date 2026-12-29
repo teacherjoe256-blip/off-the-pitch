@@ -169,7 +169,9 @@
   "d6641db94af947fd": "2026-12-29T16:30:19.227901+03:00",
   "771a46e02cc6cf2a": "2026-12-29T17:00:24.520572+03:00",
   "fdb3fea78421ef3f": "2026-12-29T17:00:24.520572+03:00",
-  "3d66f0b3a399e9b6": "2026-12-29T17:00:24.520572+03:00"
+  "3d66f0b3a399e9b6": "2026-12-29T17:00:24.520572+03:00",
+  "a8128e6c31533d72": "2026-12-29T17:30:19.988608+03:00",
+  "a8de59171795ae63": "2026-12-29T17:30:19.988608+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -262,18 +264,6 @@
   }
  ],
  "decisions": [
-  {
-   "time": "27 Dec 01:00",
-   "title": "Gary Neville on Gianluigi Donnarumma after another costly error: ‘What is he doing?’",
-   "verdict": "rejected",
-   "reason": "Match‑error report, not personal/lifestyle content"
-  },
-  {
-   "time": "27 Dec 01:30",
-   "title": "Gianluigi Donnarumma's howlers are as inevitable as Erling Haaland's rescue acts... but goalkeeper is starting to make Enzo Maresca sound fo",
-   "verdict": "rejected",
-   "reason": "Mainly a match report about Donnarumma's errors, not personal or lifestyle content"
-  },
   {
    "time": "27 Dec 02:00",
    "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
@@ -741,6 +731,18 @@
    "title": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
    "verdict": "skipped",
    "reason": "same headline as an earlier story"
+  },
+  {
+   "time": "29 Dec 17:30",
+   "title": "Chelsea: Wesley Fofana issues apology over interview controversy: ‘I never tried to disrespect the club’",
+   "verdict": "rejected",
+   "reason": "Duplicate of recent Wesley Fofana apology stories"
+  },
+  {
+   "time": "29 Dec 17:30",
+   "title": "Mauricio Pochettino blames backlash to Folarin Balogun controversy for US World Cup exit",
+   "verdict": "rejected",
+   "reason": "focuses on manager and match fallout, not personal lifestyle"
   }
  ],
  "extras": {

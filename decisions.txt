@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+29 Dec 17:30  REJECTED         Mauricio Pochettino blames backlash to Folarin Balogun controversy for US World Cup exit  (focuses on manager and match fallout, not personal lifestyle)
+29 Dec 17:30  REJECTED         Chelsea: Wesley Fofana issues apology over interview controversy: ‘I never tried to disrespect the club’  (Duplicate of recent Wesley Fofana apology stories)
 29 Dec 17:00  SKIPPED          Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand  (same headline as an earlier story)
 29 Dec 17:00  SAVED FOR LATER  Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request
 29 Dec 17:00  POSTED           Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** of
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 27 Dec 04:00  REJECTED         Tobey Maguire and ex-wife Jennifer Meyer prove they are friendly exes during Christmas reunion with their kids… and her brand new billionair  (Story is about actor Tobey Maguire, not a footballer)
 27 Dec 03:00  POSTED           Poll: Who would you want as your neighbour? 🏡
 27 Dec 02:00  REJECTED         Early Maddison strike gives Spurs narrow win over Bournemouth  (Match report, not personal life)
-27 Dec 01:30  REJECTED         Gianluigi Donnarumma's howlers are as inevitable as Erling Haaland's rescue acts... but goalkeeper is starting to make Enzo Maresca sound fo  (Mainly a match report about Donnarumma's errors, not personal or lifestyle content)
-27 Dec 01:00  REJECTED         Gary Neville on Gianluigi Donnarumma after another costly error: ‘What is he doing?’  (Match‑error report, not personal/lifestyle content)
