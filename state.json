@@ -174,7 +174,9 @@
   "20e4e13f0aff8152": "2026-12-29T19:30:19.603031+03:00",
   "fe665b006f821790": "2026-12-29T19:30:19.603031+03:00",
   "c85b3a077d11e9c5": "2026-12-29T20:00:23.840295+03:00",
-  "920f9c0b1e92f1cc": "2026-12-29T20:00:23.840295+03:00"
+  "920f9c0b1e92f1cc": "2026-12-29T20:00:23.840295+03:00",
+  "ac8ffeffe8f35289": "2026-12-29T20:30:19.182622+03:00",
+  "67f08390c171855b": "2026-12-29T20:30:19.182622+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -277,18 +279,6 @@
   }
  ],
  "decisions": [
-  {
-   "time": "27 Dec 15:30",
-   "title": "Alisson admits Alexander Isak needs 'help' and issues 'common sense' plea over referees",
-   "verdict": "rejected",
-   "reason": "focus on referee controversy, not personal life"
-  },
-  {
-   "time": "27 Dec 16:00",
-   "title": "Jamie Carragher gives Mikel Arteta face-to-face advice on how to take Arsenal to ‘a different level’",
-   "verdict": "rejected",
-   "reason": "focuses on manager tactics and advice, not personal lifestyle"
-  },
   {
    "time": "27 Dec 16:30",
    "title": "James Maddison's demand to Tottenham stars and why he thinks Dominic Solanke is 'brilliant'",
@@ -756,6 +746,18 @@
    "title": "Xabi Alonso responds as Chelsea fans criticise Morgan Rogers: ‘No doubt about it’",
    "verdict": "rejected",
    "reason": "focuses on on‑pitch performance and criticism, not personal life"
+  },
+  {
+   "time": "29 Dec 20:30",
+   "title": "Alisson Becker is right about Alexander Isak - Liverpool problem can't be pinned on £125m man",
+   "verdict": "rejected",
+   "reason": "focuses on tactics and goal drought, not personal life"
+  },
+  {
+   "time": "29 Dec 20:30",
+   "title": "Alexander Isak's goals have dried up, he looks jaded and he's missing chances from two yards: This is where it's gone wrong for Liverpool's ",
+   "verdict": "rejected",
+   "reason": "Story centers on on‑pitch performance and goal drought, not personal life or off‑field aspects."
   }
  ],
  "extras": {
