@@ -1,9 +1,5 @@
 {
  "seen": {
-  "01a42172befdd6bc": "2026-12-22T15:00:20.435323+03:00",
-  "2f403c6024554720": "2026-12-22T15:00:20.435323+03:00",
-  "29a7991f9111df2c": "2026-12-22T15:00:20.435323+03:00",
-  "151aa8343f2b84f8": "2026-12-22T15:00:20.435323+03:00",
   "53e22804197826f8": "2026-12-22T15:30:21.915889+03:00",
   "e1b845628e3ebd89": "2026-12-22T16:00:23.118908+03:00",
   "a6fd238bc9f89fda": "2026-12-22T16:00:23.118908+03:00",
@@ -171,7 +167,9 @@
   "1c3b9c38bd69fb6b": "2026-12-29T13:30:19.238624+03:00",
   "f30eacd15453aca8": "2026-12-29T13:30:19.238624+03:00",
   "56a5c60a1f576749": "2026-12-29T14:30:19.881035+03:00",
-  "e6c7e17b1beb9187": "2026-12-29T14:30:19.881035+03:00"
+  "e6c7e17b1beb9187": "2026-12-29T14:30:19.881035+03:00",
+  "4378d2c430c440e6": "2026-12-29T15:00:27.834275+03:00",
+  "a412d3fb3e3edc80": "2026-12-29T15:00:27.834275+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -248,18 +246,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "26 Dec 19:00",
-   "title": "James Maddison: Tottenham star joins Ballon d’Or company with opener vs Bournemouth",
-   "verdict": "rejected",
-   "reason": "Match‑report focused, not personal lifestyle"
-  },
-  {
-   "time": "26 Dec 20:30",
-   "title": "Tottenham talisman James Maddison drags Spurs out of their slump - and now it's more important than ever that he stays fit, writes MATT BARL",
-   "verdict": "rejected",
-   "reason": "Mainly a match report about his goal, not personal/lifestyle content"
-  },
   {
    "time": "26 Dec 20:30",
    "title": "Tottenham vs Bournemouth highlights - James Maddison strike secures three points for Spurs",
@@ -727,6 +713,18 @@
    "title": "Gianluigi Donnarumma has Man City exit route with early transfer moves already made",
    "verdict": "rejected",
    "reason": "Mainly about transfer speculation and future at clubs, not personal life"
+  },
+  {
+   "time": "29 Dec 15:00",
+   "title": "Ibrahima Konate issues cryptic response to Liverpool transfer exit - 'Not what fans think'",
+   "verdict": "rejected",
+   "reason": "transfer news, not personal life"
+  },
+  {
+   "time": "29 Dec 15:00",
+   "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+   "verdict": "rejected",
+   "reason": "focuses on punditry and club criticism, not personal life or lifestyle"
   }
  ],
  "extras": {
