@@ -1,6 +1,5 @@
 {
  "seen": {
-  "508fa52d4edf4b8d": "2026-12-22T21:00:23.562893+03:00",
   "0a26f8e85ed95d58": "2026-12-22T22:00:36.575507+03:00",
   "e117a37c3d79cae4": "2026-12-22T22:30:20.717245+03:00",
   "ff7f6508ba5f759a": "2026-12-23T02:00:29.284889+03:00",
@@ -176,7 +175,8 @@
   "c85b3a077d11e9c5": "2026-12-29T20:00:23.840295+03:00",
   "920f9c0b1e92f1cc": "2026-12-29T20:00:23.840295+03:00",
   "ac8ffeffe8f35289": "2026-12-29T20:30:19.182622+03:00",
-  "67f08390c171855b": "2026-12-29T20:30:19.182622+03:00"
+  "67f08390c171855b": "2026-12-29T20:30:19.182622+03:00",
+  "c1fecce9e581891c": "2026-12-29T21:00:20.567318+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -242,7 +242,8 @@
   "Vinicius Jr. gets his groove back playing soccer on the beach with strangers",
   "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** off' following his 'disrespectful' interview",
   "Lamine Yamal gets hit on the head with a phone as security struggles to control fans",
-  "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart"
+  "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
+  "‘I Faced Roy Keane and Duncan Ferguson - But a British Icon Was Harder’"
  ],
  "daily": {
   "2026-12-23": 9,
@@ -251,7 +252,7 @@
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
-  "2026-12-29": 10
+  "2026-12-29": 11
  },
  "recent_players": [
   [
@@ -265,6 +266,10 @@
   [
    "Ronald Araujo",
    "2026-12-29T20:00:23.840295+03:00"
+  ],
+  [
+   "Roy Keane",
+   "2026-12-29T21:00:20.567318+03:00"
   ]
  ],
  "queue": [
@@ -279,12 +284,6 @@
   }
  ],
  "decisions": [
-  {
-   "time": "27 Dec 16:30",
-   "title": "James Maddison's demand to Tottenham stars and why he thinks Dominic Solanke is 'brilliant'",
-   "verdict": "rejected",
-   "reason": "Focuses on football comments, not personal lifestyle"
-  },
   {
    "time": "27 Dec 17:00",
    "title": "Wayne Rooney pushes mountain of luggage at Manchester Airport as he and wife Coleen jet off on annual family holiday for New Year",
@@ -758,6 +757,12 @@
    "title": "Alexander Isak's goals have dried up, he looks jaded and he's missing chances from two yards: This is where it's gone wrong for Liverpool's ",
    "verdict": "rejected",
    "reason": "Story centers on on‑pitch performance and goal drought, not personal life or off‑field aspects."
+  },
+  {
+   "time": "29 Dec 21:00",
+   "title": "‘I Faced Roy Keane and Duncan Ferguson - But a British Icon Was Harder’",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
