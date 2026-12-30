@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+30 Dec 17:00  REJECTED         Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson  (Transfer news, not personal life)
+30 Dec 17:00  REJECTED         Alexis Mac Allister risks wrath of Liverpool fans with controversial Man Utd opinion  (Story focuses on his football opinion about Man Utd, not personal life or lifestyle.)
 30 Dec 15:00  REJECTED         Sugababes star Keisha Buchanan shows off her incredible figure in a racy cut-out swimsuit on the beach  (Not about a footballer)
 30 Dec 14:00  REJECTED         Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’  (focus on tactics, performance and loan deal, not personal lifestyle)
 30 Dec 14:00  POSTED           On this day post
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 28 Dec 15:30  REJECTED         Ref Watch explains why Kai Havertz handball wasn't given before Arsenal goal  (Match controversy, not personal life)
 28 Dec 15:30  POSTED           ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got
 28 Dec 15:30  REJECTED         Alisson Becker lifts lid on Liverpool discussions and makes 'afraid' claim  (Focus on match performance/tactics, not personal life)
-28 Dec 14:00  SKIPPED          Frank Lampard’s Text Message to Chelsea Fan After Coventry Loss  (same headline as an earlier story)
-28 Dec 14:00  REJECTED         Man City fans agree with Enzo Maresca's assessment of Gianluigi Donnarumma after latest error  (Story is about on‑field performance and criticism, not personal life or lifestyle.)
