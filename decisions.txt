@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+30 Dec 08:00  POSTED           Birthday post
 30 Dec 06:00  POSTED           Poll: Who's the funniest footballer on social media? 😂
 30 Dec 05:30  REJECTED         What's frustrating Enzo Maresca at Man City: 'Frank' exchanges with two of his players in the dressing room, doubts over Rayan Cherki's futu  (Story centers on manager Enzo Maresca, not a player's personal life)
 30 Dec 04:30  POSTED           Neymar Jr. and Bruna Biancardi welcome their third daughter together and share emotional birth moments
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 28 Dec 01:00  REJECTED         U2 star Bono to tear down building for massive extension at his luxury Dublin estate  (Story is about Bono, a musician, not a footballer)
 28 Dec 00:30  REJECTED         Crystal Palace 1-1 Arsenal: Arteta Told to Sell ‘Waste of Time’ Mikel Merino  (Focuses on lineup criticism, not personal life)
 28 Dec 00:30  POSTED           Frank Lampard's WhatsApp message about Chelsea leaked immediately after Coventry clash
-28 Dec 00:00  SAVED FOR LATER  Frank Lampard's WhatsApp message about Chelsea leaked immediately after Coventry clash

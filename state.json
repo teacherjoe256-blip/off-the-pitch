@@ -263,7 +263,7 @@
   "2026-12-27": 5,
   "2026-12-28": 9,
   "2026-12-29": 13,
-  "2026-12-30": 4
+  "2026-12-30": 5
  },
  "recent_players": [
   [
@@ -273,12 +273,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "28 Dec 00:00",
-   "title": "Frank Lampard's WhatsApp message about Chelsea leaked immediately after Coventry clash",
-   "verdict": "saved for later",
-   "reason": ""
-  },
   {
    "time": "28 Dec 00:30",
    "title": "Frank Lampard's WhatsApp message about Chelsea leaked immediately after Coventry clash",
@@ -752,6 +746,12 @@
    "title": "Poll: Who's the funniest footballer on social media? 😂",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "30 Dec 08:00",
+   "title": "Birthday post",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
@@ -760,7 +760,7 @@
    "2026-12-30T03:00:21.203953+03:00",
    "2026-12-30T06:00:23.886899+03:00"
   ],
-  "birthday": "2026-12-29",
+  "birthday": "2026-12-30",
   "onthisday": "2026-12-29"
  }
 }
