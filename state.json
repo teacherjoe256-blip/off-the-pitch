@@ -182,7 +182,8 @@
   "f437a6cdf45a10eb": "2026-12-30T02:00:18.598887+03:00",
   "f5457d0d28d4fb6d": "2026-12-30T02:00:18.598887+03:00",
   "47570114e4a47268": "2026-12-30T03:00:21.203953+03:00",
-  "a5b20fc6db8aceeb": "2026-12-30T03:30:19.021072+03:00"
+  "a5b20fc6db8aceeb": "2026-12-30T03:30:19.021072+03:00",
+  "cb4c1188a0a505a1": "2026-12-30T04:30:16.873990+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -251,7 +252,8 @@
   "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
   "‘I Faced Roy Keane and Duncan Ferguson - But a British Icon Was Harder’",
   "Reece James sends message to booing Chelsea fans after Wesley Fofana apology",
-  "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request"
+  "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
+  "Neymar Jr. and Bruna Biancardi welcome their third daughter together and share emotional birth moments"
  ],
  "daily": {
   "2026-12-24": 10,
@@ -260,22 +262,20 @@
   "2026-12-27": 5,
   "2026-12-28": 9,
   "2026-12-29": 13,
-  "2026-12-30": 2
+  "2026-12-30": 3
  },
  "recent_players": [
   [
    "Wesley Fofana",
    "2026-12-29T23:00:28.213804+03:00"
+  ],
+  [
+   "Neymar",
+   "2026-12-30T04:30:16.873990+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "27 Dec 22:00",
-   "title": "Cruz and Brooklyn Beckham suffer awkward fashion faux pas as the estranged brothers don matching pyjamas while celebrating Christmas apart f",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "27 Dec 22:00",
    "title": "Marcus Rashford on target as Manchester United ease relegation fears with win over Nottingham Forest",
@@ -749,6 +749,12 @@
    "title": "'I'd have been sent off for that!': James Tarkowski fumes after being caught by Erling Haaland's elbow before Man City star rips off Everton",
    "verdict": "rejected",
    "reason": "focuses on on‑field incident, not personal life"
+  },
+  {
+   "time": "30 Dec 04:30",
+   "title": "Neymar Jr. and Bruna Biancardi welcome their third daughter together and share emotional birth moments",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
