@@ -263,7 +263,7 @@
   "2026-12-27": 5,
   "2026-12-28": 9,
   "2026-12-29": 13,
-  "2026-12-30": 3
+  "2026-12-30": 4
  },
  "recent_players": [
   [
@@ -273,12 +273,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "28 Dec 00:00",
-   "title": "Zlatan Ibrahimovic Named the ‘Softest Fans’ After Playing in Spain, England and the USA",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "28 Dec 00:00",
    "title": "Frank Lampard's WhatsApp message about Chelsea leaked immediately after Coventry clash",
@@ -752,12 +746,19 @@
    "title": "What's frustrating Enzo Maresca at Man City: 'Frank' exchanges with two of his players in the dressing room, doubts over Rayan Cherki's futu",
    "verdict": "rejected",
    "reason": "Story centers on manager Enzo Maresca, not a player's personal life"
+  },
+  {
+   "time": "30 Dec 06:00",
+   "title": "Poll: Who's the funniest footballer on social media? 😂",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
    "2026-12-30T00:00:20.440443+03:00",
-   "2026-12-30T03:00:21.203953+03:00"
+   "2026-12-30T03:00:21.203953+03:00",
+   "2026-12-30T06:00:23.886899+03:00"
   ],
   "birthday": "2026-12-29",
   "onthisday": "2026-12-29"
