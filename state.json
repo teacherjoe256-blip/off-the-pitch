@@ -175,7 +175,8 @@
   "39f82a85dae5a3d8": "2026-12-30T21:00:23.484055+03:00",
   "da8d505c32b905ec": "2026-12-30T22:30:17.449082+03:00",
   "cf478e064fe62670": "2026-12-30T22:30:17.449082+03:00",
-  "cf32512454010721": "2026-12-30T22:30:17.449082+03:00"
+  "cf32512454010721": "2026-12-30T22:30:17.449082+03:00",
+  "666821ea43dfddf0": "2026-12-30T23:00:17.166839+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -267,12 +268,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "28 Dec 18:00",
-   "title": "Report Donnarumma agent met Inter, plan to leave Manchester City for free",
-   "verdict": "rejected",
-   "reason": "Transfer and contract news, not personal/lifestyle content"
-  },
   {
    "time": "28 Dec 18:30",
    "title": "Tottenham: De Zerbi reveals Marmoush and Maddison latest in new three-man Spurs update",
@@ -746,6 +741,12 @@
    "title": "Joao Pedro decision made as Xabi Alonso names surprise Chelsea replacement",
    "verdict": "rejected",
    "reason": "Focus on team selection and match lineup, not personal lifestyle"
+  },
+  {
+   "time": "30 Dec 23:00",
+   "title": "Neighbours' Henry Ramsay star Craig McLachlan 37 years since soap exit – after 'life ruined'",
+   "verdict": "rejected",
+   "reason": "Story is about actor Craig McLachlan, not a footballer."
   }
  ],
  "extras": {

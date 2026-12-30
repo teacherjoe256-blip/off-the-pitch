@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+30 Dec 23:00  REJECTED         Neighbours' Henry Ramsay star Craig McLachlan 37 years since soap exit – after 'life ruined'  (Story is about actor Craig McLachlan, not a footballer.)
 30 Dec 22:30  REJECTED         Joao Pedro decision made as Xabi Alonso names surprise Chelsea replacement  (Focus on team selection and match lineup, not personal lifestyle)
 30 Dec 22:30  REJECTED         Mason Mount out for a ‘few weeks’ as Mauricio Pochettino confirms latest Man United injury blow  (Mainly injury news about Mason Mount)
 30 Dec 22:30  REJECTED         Why Mason Mount is not playing for Manchester United today  (Story is about injury and squad omission, not personal life or lifestyle)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 28 Dec 19:30  REJECTED         Omar Marmoush offered route back to Tottenham team  (focuses on performance and squad selection, not personal life)
 28 Dec 18:30  REJECTED         What Bruno Fernandes has done without anybody noticing sums up his Manchester United career  (focuses on on‑field performance)
 28 Dec 18:30  REJECTED         Tottenham: De Zerbi reveals Marmoush and Maddison latest in new three-man Spurs update  (focuses on on‑field performance and manager criticism, not personal life)
-28 Dec 18:00  REJECTED         Report Donnarumma agent met Inter, plan to leave Manchester City for free  (Transfer and contract news, not personal/lifestyle content)
