@@ -1,6 +1,5 @@
 {
  "seen": {
-  "69a4ca0b3eca152c": "2026-12-24T00:30:16.848944+03:00",
   "842719fffcc66c8c": "2026-12-24T02:00:18.222490+03:00",
   "c846861e57f0aade": "2026-12-24T02:30:18.887889+03:00",
   "09670f5f7f1f583c": "2026-12-24T03:00:25.194155+03:00",
@@ -175,7 +174,10 @@
   "cf478e064fe62670": "2026-12-30T22:30:17.449082+03:00",
   "cf32512454010721": "2026-12-30T22:30:17.449082+03:00",
   "666821ea43dfddf0": "2026-12-30T23:00:17.166839+03:00",
-  "124b524b53673947": "2026-12-30T23:30:18.886385+03:00"
+  "124b524b53673947": "2026-12-30T23:30:18.886385+03:00",
+  "c9afe21058e266de": "2026-12-31T00:30:30.368877+03:00",
+  "dab34a2912535d6f": "2026-12-31T00:30:30.368877+03:00",
+  "27dc3ca54530e8fd": "2026-12-31T00:30:30.368877+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -267,24 +269,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "28 Dec 19:30",
-   "title": "Omar Marmoush offered route back to Tottenham team",
-   "verdict": "rejected",
-   "reason": "focuses on performance and squad selection, not personal life"
-  },
-  {
-   "time": "28 Dec 20:00",
-   "title": "Maldini picks Ideal XI, praise for Baresi ‘leadership’ and ‘surprised’ by two giants",
-   "verdict": "rejected",
-   "reason": "focuses on football opinions and leadership, not personal lifestyle"
-  },
-  {
-   "time": "28 Dec 21:00",
-   "title": "Cristiano Ronaldo and Mbappé's meeting: \"With Kylian's current speed, he would reach 2,000 goals\"",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "28 Dec 21:30",
    "title": "Tottenham line-ups vs Brighton decided as Omar Marmoush recalled and James Maddison rested",
@@ -746,6 +730,24 @@
    "title": "Poll: Who would you swap lives with for a day? 💸",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "31 Dec 00:30",
+   "title": "Neymar makes shocking decision on his football future ahead of 35th birthday",
+   "verdict": "rejected",
+   "reason": "Focuses on his career decision, not personal lifestyle"
+  },
+  {
+   "time": "31 Dec 00:30",
+   "title": "Declan Rice's face tells story in Fulham win as Arsenal fans make Myles Lewis-Skelly feelings clear",
+   "verdict": "rejected",
+   "reason": "Mainly a match report, not about personal life"
+  },
+  {
+   "time": "31 Dec 00:30",
+   "title": "Man Utd ease relegation fears with Sunderland win as Marcus Rashford conundrum grows",
+   "verdict": "rejected",
+   "reason": "Mainly a match report, not about personal life"
   }
  ],
  "extras": {
