@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+30 Dec 13:30  REJECTED         Real Madrid loan Thiago Pitarch to Racing after Mourinho drops his refusal  (Pure loan/transfer news, no personal life focus)
+30 Dec 13:30  POSTED           Wayne Rooney's boys prove the apple doesn't fall far from the tree as they show off their football skills on the beach in Barbados
 30 Dec 13:00  REJECTED         Neymar becomes a father for a fifth time: Footballer's girlfriend Bruna Biancardi gives birth to a baby girl and reveals her showbiz-inspire  (duplicate of recent Neymar birth story)
 30 Dec 11:00  POSTED           Neymar Tweets as Santos Teammate Diogenes Declared Missing
 30 Dec 10:30  SAVED FOR LATER  Neymar Tweets as Santos Teammate Diogenes Declared Missing
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 28 Dec 13:30  REJECTED         Gary Neville hammers 'embarrassing' Man Utd star for action in Nottingham Forest win  (Focuses on on‑pitch criticism, not personal life)
 28 Dec 10:00  SKIPPED          Mauricio Pochettino rules on Marcus Rashford's Man Utd exit as transfer pathway opens up  (same headline as an earlier story)
 28 Dec 08:30  POSTED           'I was surprised by Victoria Beckham's behaviour when I had dinner with her and David'
-28 Dec 08:00  POSTED           Birthday post
-28 Dec 07:30  POSTED           Poll: Who has the best hairstyle? 💇‍♂️
