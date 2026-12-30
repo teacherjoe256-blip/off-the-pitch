@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+30 Dec 20:30  REJECTED         Tottenham transfer briefing: The THREE strikers on club's radar and their headstart on No 1 target, the Dejan Kulusevski conundrum and who m  (focuses on club transfer plans, not a player's personal life)
+30 Dec 20:30  REJECTED         Romano: Man Utd Hold 'Surprise' Talks With Real Madrid About Militao and Rudiger  (Transfer news, not personal life)
 30 Dec 17:00  REJECTED         Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson  (Transfer news, not personal life)
 30 Dec 17:00  REJECTED         Alexis Mac Allister risks wrath of Liverpool fans with controversial Man Utd opinion  (Story focuses on his football opinion about Man Utd, not personal life or lifestyle.)
 30 Dec 15:00  REJECTED         Sugababes star Keisha Buchanan shows off her incredible figure in a racy cut-out swimsuit on the beach  (Not about a footballer)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 28 Dec 17:30  REJECTED         Roberto De Zerbi drops early Tottenham vs Brighton line-up hint with James Maddison update  (focus on line‑up hint and match preview, not personal lifestyle)
 28 Dec 16:00  REJECTED         Gary Neville Predicted Premier League Top 6 For 2026/27  (focus on league predictions, not personal life)
 28 Dec 15:30  REJECTED         Ref Watch explains why Kai Havertz handball wasn't given before Arsenal goal  (Match controversy, not personal life)
-28 Dec 15:30  POSTED           ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got
-28 Dec 15:30  REJECTED         Alisson Becker lifts lid on Liverpool discussions and makes 'afraid' claim  (Focus on match performance/tactics, not personal life)

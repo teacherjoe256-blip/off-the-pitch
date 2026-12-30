@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8ce65e54f42a75f8": "2026-12-23T20:30:17.841177+03:00",
   "8f4f1e202d8b191e": "2026-12-23T21:30:30.750478+03:00",
   "6bbb0bc2e47175a4": "2026-12-23T21:30:30.750478+03:00",
   "e0a401a6c70c25c6": "2026-12-23T21:30:30.750478+03:00",
@@ -177,7 +176,9 @@
   "58edb3db4a161079": "2026-12-30T14:00:21.450989+03:00",
   "447324f772cd896f": "2026-12-30T15:00:22.826448+03:00",
   "a96de0457fb159de": "2026-12-30T17:00:18.820074+03:00",
-  "741ddf0169689aff": "2026-12-30T17:00:18.820074+03:00"
+  "741ddf0169689aff": "2026-12-30T17:00:18.820074+03:00",
+  "7ba6b03eae16ab5f": "2026-12-30T20:30:21.404229+03:00",
+  "5f6e8d03c8cee717": "2026-12-30T20:30:21.404229+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -263,18 +264,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "28 Dec 15:30",
-   "title": "Alisson Becker lifts lid on Liverpool discussions and makes 'afraid' claim",
-   "verdict": "rejected",
-   "reason": "Focus on match performance/tactics, not personal life"
-  },
-  {
-   "time": "28 Dec 15:30",
-   "title": "ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "28 Dec 15:30",
    "title": "Ref Watch explains why Kai Havertz handball wasn't given before Arsenal goal",
@@ -742,6 +731,18 @@
    "title": "Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson",
    "verdict": "rejected",
    "reason": "Transfer news, not personal life"
+  },
+  {
+   "time": "30 Dec 20:30",
+   "title": "Romano: Man Utd Hold 'Surprise' Talks With Real Madrid About Militao and Rudiger",
+   "verdict": "rejected",
+   "reason": "Transfer news, not personal life"
+  },
+  {
+   "time": "30 Dec 20:30",
+   "title": "Tottenham transfer briefing: The THREE strikers on club's radar and their headstart on No 1 target, the Dejan Kulusevski conundrum and who m",
+   "verdict": "rejected",
+   "reason": "focuses on club transfer plans, not a player's personal life"
   }
  ],
  "extras": {
