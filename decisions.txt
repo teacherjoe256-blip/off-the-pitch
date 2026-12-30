@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+30 Dec 03:00  POSTED           Poll: Which legend lived the best life off the pitch? 🌴
+30 Dec 03:00  REJECTED         Everton 0 Man City 0 RECAP - David Moyes, James Tarkowski and James Garner react to excellent draw  (Match recap, no personal life focus)
 30 Dec 02:00  REJECTED         Mikel Arteta singles out Martin Odegaard as Arsenal boss makes Max Dowman admission  (focus on manager comments and on‑pitch performance, not personal lifestyle)
 30 Dec 02:00  REJECTED         Sarcastic Andy Robertson hits out after Brighton's controversial equaliser as Spurs star Omar Marmoush answers Roberto De Zerbi's scathing c  (focuses on on‑pitch performance and manager criticism, not personal life)
 30 Dec 02:00  REJECTED         Marmoush scores but Tottenham held at home by Brighton  (mainly a match report about his goal, not personal/lifestyle content)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 27 Dec 22:00  REJECTED         Marcus Rashford on target as Manchester United ease relegation fears with win over Nottingham Forest  (Mostly a match report about Rashford's goal, not personal life)
 27 Dec 22:00  POSTED           Cruz and Brooklyn Beckham suffer awkward fashion faux pas as the estranged brothers don matching pyjamas while celebrating Christmas apart f
 27 Dec 21:30  REJECTED         Wayne and Coleen Rooney jet off to for final holiday of 2026 to see in new year with some sunshine  (Duplicate of already posted holiday jet‑off story)
-27 Dec 21:30  REJECTED         Man Utd 2-0 Forest: Fans Heap Praise on ‘Impressive’ Patrick Dorgu  (Match report/fan opinion on playing role)
-27 Dec 21:00  REJECTED         Rangers defender Dujon Sterling says Ibrox side are only in 'second gear' as title bid gathers momentum  (focus on team performance, not personal life)
