@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c846861e57f0aade": "2026-12-24T02:30:18.887889+03:00",
   "09670f5f7f1f583c": "2026-12-24T03:00:25.194155+03:00",
   "a21ff8496d0a47e6": "2026-12-24T08:30:18.718563+03:00",
   "a6172be2f06fad62": "2026-12-24T09:30:19.774785+03:00",
@@ -183,7 +182,8 @@
   "a755c26b6ace5cdc": "2026-12-31T01:30:19.070958+03:00",
   "65f46003d42267ae": "2026-12-31T01:30:19.070958+03:00",
   "e7d2ca87d78fc692": "2026-12-31T02:00:19.970459+03:00",
-  "fcf933aa8d02e4f5": "2026-12-31T02:00:19.970459+03:00"
+  "fcf933aa8d02e4f5": "2026-12-31T02:00:19.970459+03:00",
+  "a57c73c671d9cedc": "2026-12-31T02:30:19.171499+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -275,12 +275,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 08:00",
-   "title": "Birthday post",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "29 Dec 09:30",
    "title": "Jan Paul van Hecke makes honest Tottenham transfer claim and sets Micky van de Ven huge target",
@@ -754,6 +748,12 @@
    "title": "Every word Mikel Arteta said on four Arsenal calls, Myles Lewis-Skelly chants and vital win",
    "verdict": "rejected",
    "reason": "Mainly a post‑match press conference and match details, not about a player's personal life."
+  },
+  {
+   "time": "31 Dec 02:30",
+   "title": "VAR is being ruined by the 'human' element - Lampard",
+   "verdict": "rejected",
+   "reason": "focuses on managerial VAR criticism, not personal lifestyle"
   }
  ],
  "extras": {

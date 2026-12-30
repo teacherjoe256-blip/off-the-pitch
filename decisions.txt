@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+31 Dec 02:30  REJECTED         VAR is being ruined by the 'human' element - Lampard  (focuses on managerial VAR criticism, not personal lifestyle)
 31 Dec 02:00  REJECTED         Every word Mikel Arteta said on four Arsenal calls, Myles Lewis-Skelly chants and vital win  (Mainly a post‑match press conference and match details, not about a player's personal life.)
 31 Dec 02:00  REJECTED         Liverpool Fans’ Chant For Federico Chiesa Has Caused Big Stir - Here’s Why  (Story is about a fan chant, not the player's personal life or off‑field activities.)
 31 Dec 01:30  REJECTED         Arsenal fans make feelings clear to Mikel Arteta with Myles Lewis-Skelly chant  (focus on squad selection and fan chant, not personal lifestyle)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 29 Dec 13:30  REJECTED         Konate on Liverpool exit and wanting to become best in the world  (Focuses on transfer and career ambition, not personal lifestyle)
 29 Dec 10:30  REJECTED         Tottenham predicted team vs Brighton - James Maddison problem as De Zerbi makes 6 changes  (It's a team preview/tactical news, not about personal life or off‑field story)
 29 Dec 09:30  REJECTED         Jan Paul van Hecke makes honest Tottenham transfer claim and sets Micky van de Ven huge target  (Focuses on transfer claim and football performance, not personal life.)
-29 Dec 08:00  POSTED           Birthday post
