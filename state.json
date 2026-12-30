@@ -1,7 +1,5 @@
 {
  "seen": {
-  "89c296675ab7bd18": "2026-12-23T23:30:31.157772+03:00",
-  "5aacfad3d884003e": "2026-12-23T23:30:31.157772+03:00",
   "69a4ca0b3eca152c": "2026-12-24T00:30:16.848944+03:00",
   "842719fffcc66c8c": "2026-12-24T02:00:18.222490+03:00",
   "c846861e57f0aade": "2026-12-24T02:30:18.887889+03:00",
@@ -176,7 +174,8 @@
   "da8d505c32b905ec": "2026-12-30T22:30:17.449082+03:00",
   "cf478e064fe62670": "2026-12-30T22:30:17.449082+03:00",
   "cf32512454010721": "2026-12-30T22:30:17.449082+03:00",
-  "666821ea43dfddf0": "2026-12-30T23:00:17.166839+03:00"
+  "666821ea43dfddf0": "2026-12-30T23:00:17.166839+03:00",
+  "124b524b53673947": "2026-12-30T23:30:18.886385+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -268,12 +267,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "28 Dec 18:30",
-   "title": "Tottenham: De Zerbi reveals Marmoush and Maddison latest in new three-man Spurs update",
-   "verdict": "rejected",
-   "reason": "focuses on on‑field performance and manager criticism, not personal life"
-  },
   {
    "time": "28 Dec 18:30",
    "title": "What Bruno Fernandes has done without anybody noticing sums up his Manchester United career",
@@ -747,6 +740,12 @@
    "title": "Neighbours' Henry Ramsay star Craig McLachlan 37 years since soap exit – after 'life ruined'",
    "verdict": "rejected",
    "reason": "Story is about actor Craig McLachlan, not a footballer."
+  },
+  {
+   "time": "30 Dec 23:30",
+   "title": "Neymar’s intimate birth video sparks mixed reactions as fans question how much should be shared online",
+   "verdict": "rejected",
+   "reason": "Duplicate of recent birth story about Neymar and Bruna's third daughter"
   }
  ],
  "extras": {
