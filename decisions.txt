@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+30 Dec 11:00  POSTED           Neymar Tweets as Santos Teammate Diogenes Declared Missing
 30 Dec 10:30  SAVED FOR LATER  Neymar Tweets as Santos Teammate Diogenes Declared Missing
 30 Dec 10:30  REJECTED         'I think we can' - Florian Wirtz defends Alexander Isak as Liverpool partnership point made  (Focuses on on‑pitch partnership, not personal life)
 30 Dec 09:30  REJECTED         Pochettino Knows He Can't Rely on Mason Mount for Man Utd Relegation Battle  (focus on manager comments and team performance, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 28 Dec 08:00  POSTED           Birthday post
 28 Dec 07:30  POSTED           Poll: Who has the best hairstyle? 💇‍♂️
 28 Dec 04:00  POSTED           Poll: Who has the best drip? 👔🔥
-28 Dec 01:30  REJECTED         Every word Mikel Arteta said on Arsenal frustration, defensive mistakes and Myles Lewis-Skelly snub  (Story is about manager Mikel Arteta’s press‑conference, not a player’s personal life.)

@@ -256,7 +256,8 @@
   "‘I Faced Roy Keane and Duncan Ferguson - But a British Icon Was Harder’",
   "Reece James sends message to booing Chelsea fans after Wesley Fofana apology",
   "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
-  "Neymar Jr. and Bruna Biancardi welcome their third daughter together and share emotional birth moments"
+  "Neymar Jr. and Bruna Biancardi welcome their third daughter together and share emotional birth moments",
+  "Neymar Tweets as Santos Teammate Diogenes Declared Missing"
  ],
  "daily": {
   "2026-12-24": 10,
@@ -265,32 +266,16 @@
   "2026-12-27": 5,
   "2026-12-28": 9,
   "2026-12-29": 13,
-  "2026-12-30": 5
+  "2026-12-30": 6
  },
  "recent_players": [
   [
    "Neymar",
-   "2026-12-30T04:30:16.873990+03:00"
+   "2026-12-30T11:00:19.085446+03:00"
   ]
  ],
- "queue": [
-  {
-   "title": "Neymar Tweets as Santos Teammate Diogenes Declared Missing",
-   "who": "Neymar",
-   "source": "GiveMeSport",
-   "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-30-dec-2026-06-59-am-1648-932fc66054473171092e1480dc7ffa63.jpg?w=1600&h=900&fit=crop",
-   "hook": "Even Neymar’s timeline went dark when a Santos teammate vanished 😢⚽",
-   "summary": "Brazilian star Neymar Jr. posted a heartfelt tweet after his Santos teammate Diogenes was declared missing, expressing shock and praying for his safe return. Fans flooded the comments with support and shared their own memories of Diogenes, turning the post into a wave of solidarity.",
-   "found": "2026-12-30T10:30:16.012987+03:00"
-  }
- ],
+ "queue": [],
  "decisions": [
-  {
-   "time": "28 Dec 01:30",
-   "title": "Every word Mikel Arteta said on Arsenal frustration, defensive mistakes and Myles Lewis-Skelly snub",
-   "verdict": "rejected",
-   "reason": "Story is about manager Mikel Arteta’s press‑conference, not a player’s personal life."
-  },
   {
    "time": "28 Dec 04:00",
    "title": "Poll: Who has the best drip? 👔🔥",
@@ -763,6 +748,12 @@
    "time": "30 Dec 10:30",
    "title": "Neymar Tweets as Santos Teammate Diogenes Declared Missing",
    "verdict": "saved for later",
+   "reason": ""
+  },
+  {
+   "time": "30 Dec 11:00",
+   "title": "Neymar Tweets as Santos Teammate Diogenes Declared Missing",
+   "verdict": "POSTED",
    "reason": ""
   }
  ],
