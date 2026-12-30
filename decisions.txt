@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+30 Dec 14:00  REJECTED         Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’  (focus on tactics, performance and loan deal, not personal lifestyle)
+30 Dec 14:00  POSTED           On this day post
 30 Dec 13:30  REJECTED         Real Madrid loan Thiago Pitarch to Racing after Mourinho drops his refusal  (Pure loan/transfer news, no personal life focus)
 30 Dec 13:30  POSTED           Wayne Rooney's boys prove the apple doesn't fall far from the tree as they show off their football skills on the beach in Barbados
 30 Dec 13:00  REJECTED         Neymar becomes a father for a fifth time: Footballer's girlfriend Bruna Biancardi gives birth to a baby girl and reveals her showbiz-inspire  (duplicate of recent Neymar birth story)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 28 Dec 14:00  SKIPPED          Frank Lampard’s Text Message to Chelsea Fan After Coventry Loss  (same headline as an earlier story)
 28 Dec 14:00  REJECTED         Man City fans agree with Enzo Maresca's assessment of Gianluigi Donnarumma after latest error  (Story is about on‑field performance and criticism, not personal life or lifestyle.)
 28 Dec 13:30  REJECTED         Gary Neville hammers 'embarrassing' Man Utd star for action in Nottingham Forest win  (Focuses on on‑pitch criticism, not personal life)
-28 Dec 10:00  SKIPPED          Mauricio Pochettino rules on Marcus Rashford's Man Utd exit as transfer pathway opens up  (same headline as an earlier story)
-28 Dec 08:30  POSTED           'I was surprised by Victoria Beckham's behaviour when I had dinner with her and David'
