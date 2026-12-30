@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+30 Dec 21:00  POSTED           Rory McIlroy and Wayne Rooney disagree on receiving knighthood from King Charles
 30 Dec 20:30  REJECTED         Tottenham transfer briefing: The THREE strikers on club's radar and their headstart on No 1 target, the Dejan Kulusevski conundrum and who m  (focuses on club transfer plans, not a player's personal life)
 30 Dec 20:30  REJECTED         Romano: Man Utd Hold 'Surprise' Talks With Real Madrid About Militao and Rudiger  (Transfer news, not personal life)
 30 Dec 17:00  REJECTED         Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson  (Transfer news, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 28 Dec 18:00  REJECTED         De Zerbi identifies one Tottenham player nobody asks him about and delivers James Maddison doubt  (Focuses on manager comments, not a player's personal life)
 28 Dec 17:30  REJECTED         Roberto De Zerbi drops early Tottenham vs Brighton line-up hint with James Maddison update  (focus on line‑up hint and match preview, not personal lifestyle)
 28 Dec 16:00  REJECTED         Gary Neville Predicted Premier League Top 6 For 2026/27  (focus on league predictions, not personal life)
-28 Dec 15:30  REJECTED         Ref Watch explains why Kai Havertz handball wasn't given before Arsenal goal  (Match controversy, not personal life)
