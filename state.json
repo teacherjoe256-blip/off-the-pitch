@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a74602262985cdd2": "2026-12-23T13:00:24.011325+03:00",
   "5e86771d6621beaf": "2026-12-23T14:00:21.265670+03:00",
   "5a4be575f93e36bd": "2026-12-23T15:00:23.397055+03:00",
   "7b4596d10bb030cd": "2026-12-23T15:30:18.036773+03:00",
@@ -184,7 +183,8 @@
   "64b0d04b4e106505": "2026-12-30T08:30:16.788166+03:00",
   "2553c277fd16f8b5": "2026-12-30T09:30:18.195337+03:00",
   "d550f78162fbc192": "2026-12-30T10:30:16.012987+03:00",
-  "e6cc5489e7c277e5": "2026-12-30T10:30:16.012987+03:00"
+  "e6cc5489e7c277e5": "2026-12-30T10:30:16.012987+03:00",
+  "2ba7ec7a061f11c3": "2026-12-30T13:00:20.930409+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -274,12 +274,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "28 Dec 04:00",
-   "title": "Poll: Who has the best drip? 👔🔥",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "28 Dec 07:30",
    "title": "Poll: Who has the best hairstyle? 💇‍♂️",
@@ -753,6 +747,12 @@
    "title": "Neymar Tweets as Santos Teammate Diogenes Declared Missing",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "30 Dec 13:00",
+   "title": "Neymar becomes a father for a fifth time: Footballer's girlfriend Bruna Biancardi gives birth to a baby girl and reveals her showbiz-inspire",
+   "verdict": "rejected",
+   "reason": "duplicate of recent Neymar birth story"
   }
  ],
  "extras": {
