@@ -251,13 +251,13 @@
   "Rory McIlroy and Wayne Rooney disagree on receiving knighthood from King Charles"
  ],
  "daily": {
-  "2026-12-24": 10,
   "2026-12-25": 11,
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
   "2026-12-29": 13,
-  "2026-12-30": 9
+  "2026-12-30": 9,
+  "2026-12-31": 1
  },
  "recent_players": [
   [
@@ -267,12 +267,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "28 Dec 18:30",
-   "title": "What Bruno Fernandes has done without anybody noticing sums up his Manchester United career",
-   "verdict": "rejected",
-   "reason": "focuses on on‑field performance"
-  },
   {
    "time": "28 Dec 19:30",
    "title": "Omar Marmoush offered route back to Tottenham team",
@@ -746,13 +740,17 @@
    "title": "Neymar’s intimate birth video sparks mixed reactions as fans question how much should be shared online",
    "verdict": "rejected",
    "reason": "Duplicate of recent birth story about Neymar and Bruna's third daughter"
+  },
+  {
+   "time": "31 Dec 00:00",
+   "title": "Poll: Who would you swap lives with for a day? 💸",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-30T00:00:20.440443+03:00",
-   "2026-12-30T03:00:21.203953+03:00",
-   "2026-12-30T06:00:23.886899+03:00"
+   "2026-12-31T00:00:20.112039+03:00"
   ],
   "birthday": "2026-12-30",
   "onthisday": "2026-12-30"
