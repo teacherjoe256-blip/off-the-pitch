@@ -177,7 +177,10 @@
   "124b524b53673947": "2026-12-30T23:30:18.886385+03:00",
   "c9afe21058e266de": "2026-12-31T00:30:30.368877+03:00",
   "dab34a2912535d6f": "2026-12-31T00:30:30.368877+03:00",
-  "27dc3ca54530e8fd": "2026-12-31T00:30:30.368877+03:00"
+  "27dc3ca54530e8fd": "2026-12-31T00:30:30.368877+03:00",
+  "aedcc1ad93041217": "2026-12-31T01:00:21.002726+03:00",
+  "bc84141dfcc72a9a": "2026-12-31T01:00:21.002726+03:00",
+  "246eb5d21da2431d": "2026-12-31T01:00:21.002726+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -269,24 +272,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "28 Dec 21:30",
-   "title": "Tottenham line-ups vs Brighton decided as Omar Marmoush recalled and James Maddison rested",
-   "verdict": "rejected",
-   "reason": "Match preview, no personal life focus"
-  },
-  {
-   "time": "29 Dec 00:00",
-   "title": "'Come on Cristiano, eight more and retire!': Ronaldo reveals plea wife Georgina Rodriguez made to him in taxi and anxiety over 1000 goals ch",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "29 Dec 00:30",
-   "title": "’Eight more and retire!’: Cristiano Ronaldo reveals wife Georgina Rodriguez’s plea as he chases 1,000-goal milestone",
-   "verdict": "rejected",
-   "reason": "duplicate of recent post"
-  },
   {
    "time": "29 Dec 00:30",
    "title": "Poll: Whose garage of cars would you take? 🏎️",
@@ -748,6 +733,24 @@
    "title": "Man Utd ease relegation fears with Sunderland win as Marcus Rashford conundrum grows",
    "verdict": "rejected",
    "reason": "Mainly a match report, not about personal life"
+  },
+  {
+   "time": "31 Dec 01:00",
+   "title": "Forget the new super stadium - first Newcastle must rebuild Fortress St James' as dismal home record continues thanks to Liam Delap's second",
+   "verdict": "rejected",
+   "reason": "Match report, not personal life"
+  },
+  {
+   "time": "31 Dec 01:00",
+   "title": "Frank Lampard's gutsy Coventry must stop shooting themselves in the foot - self-sabotage gifted high-flying Brentford a perfect end to their",
+   "verdict": "rejected",
+   "reason": "Mainly a match report about Lampard's managerial decisions, not his personal life or off‑field activities."
+  },
+  {
+   "time": "31 Dec 01:00",
+   "title": "It would be an act of reckless self-sabotage for Man United to let Marcus Rashford leave in January, writes CHRIS WHEELER, after starring ro",
+   "verdict": "rejected",
+   "reason": "Mainly about transfer speculation and on‑field performance, not personal life."
   }
  ],
  "extras": {

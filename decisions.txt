@@ -1,5 +1,8 @@
 What the bot decided recently (newest first)
 
+31 Dec 01:00  REJECTED         It would be an act of reckless self-sabotage for Man United to let Marcus Rashford leave in January, writes CHRIS WHEELER, after starring ro  (Mainly about transfer speculation and on‑field performance, not personal life.)
+31 Dec 01:00  REJECTED         Frank Lampard's gutsy Coventry must stop shooting themselves in the foot - self-sabotage gifted high-flying Brentford a perfect end to their  (Mainly a match report about Lampard's managerial decisions, not his personal life or off‑field activities.)
+31 Dec 01:00  REJECTED         Forget the new super stadium - first Newcastle must rebuild Fortress St James' as dismal home record continues thanks to Liam Delap's second  (Match report, not personal life)
 31 Dec 00:30  REJECTED         Man Utd ease relegation fears with Sunderland win as Marcus Rashford conundrum grows  (Mainly a match report, not about personal life)
 31 Dec 00:30  REJECTED         Declan Rice's face tells story in Fulham win as Arsenal fans make Myles Lewis-Skelly feelings clear  (Mainly a match report, not about personal life)
 31 Dec 00:30  REJECTED         Neymar makes shocking decision on his football future ahead of 35th birthday  (Focuses on his career decision, not personal lifestyle)
@@ -77,6 +80,3 @@ What the bot decided recently (newest first)
 29 Dec 04:00  POSTED           Poll: Who has the best hairstyle? 💇‍♂️
 29 Dec 01:30  POSTED           Vinicius Jr. gets his groove back playing soccer on the beach with strangers
 29 Dec 00:30  POSTED           Poll: Whose garage of cars would you take? 🏎️
-29 Dec 00:30  REJECTED         ’Eight more and retire!’: Cristiano Ronaldo reveals wife Georgina Rodriguez’s plea as he chases 1,000-goal milestone  (duplicate of recent post)
-29 Dec 00:00  POSTED           'Come on Cristiano, eight more and retire!': Ronaldo reveals plea wife Georgina Rodriguez made to him in taxi and anxiety over 1000 goals ch
-28 Dec 21:30  REJECTED         Tottenham line-ups vs Brighton decided as Omar Marmoush recalled and James Maddison rested  (Match preview, no personal life focus)
