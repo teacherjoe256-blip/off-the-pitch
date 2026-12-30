@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+30 Dec 10:30  SAVED FOR LATER  Neymar Tweets as Santos Teammate Diogenes Declared Missing
+30 Dec 10:30  REJECTED         'I think we can' - Florian Wirtz defends Alexander Isak as Liverpool partnership point made  (Focuses on on‑pitch partnership, not personal life)
 30 Dec 09:30  REJECTED         Pochettino Knows He Can't Rely on Mason Mount for Man Utd Relegation Battle  (focus on manager comments and team performance, not personal life)
 30 Dec 08:30  REJECTED         Cunha, Sesko, Dorgu, Mount - Man United injury news and return dates vs Sunderland  (Injury update, not personal lifestyle)
 30 Dec 08:30  REJECTED         Everton may have to think twice over transfer as Tyrique George settles Jack Grealish debate  (Mainly about a transfer debate, not personal lifestyle)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 28 Dec 07:30  POSTED           Poll: Who has the best hairstyle? 💇‍♂️
 28 Dec 04:00  POSTED           Poll: Who has the best drip? 👔🔥
 28 Dec 01:30  REJECTED         Every word Mikel Arteta said on Arsenal frustration, defensive mistakes and Myles Lewis-Skelly snub  (Story is about manager Mikel Arteta’s press‑conference, not a player’s personal life.)
-28 Dec 01:00  POSTED           Poll: Who has the best drip? 👔🔥
-28 Dec 01:00  REJECTED         Rashford scores stunner as Man Utd beat Forest  (match report, not personal life)

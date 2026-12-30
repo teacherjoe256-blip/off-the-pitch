@@ -1,7 +1,5 @@
 {
  "seen": {
-  "37fa557c593f1554": "2026-12-23T10:30:16.338729+03:00",
-  "1e793dbd1f08017c": "2026-12-23T10:30:16.338729+03:00",
   "5207bda15fd032b4": "2026-12-23T12:30:18.466077+03:00",
   "e4e312474e37e713": "2026-12-23T12:30:18.466077+03:00",
   "a74602262985cdd2": "2026-12-23T13:00:24.011325+03:00",
@@ -186,7 +184,9 @@
   "82bf2c4760383b9a": "2026-12-30T05:30:20.759774+03:00",
   "5c4ab8f97c0aefbe": "2026-12-30T08:30:16.788166+03:00",
   "64b0d04b4e106505": "2026-12-30T08:30:16.788166+03:00",
-  "2553c277fd16f8b5": "2026-12-30T09:30:18.195337+03:00"
+  "2553c277fd16f8b5": "2026-12-30T09:30:18.195337+03:00",
+  "d550f78162fbc192": "2026-12-30T10:30:16.012987+03:00",
+  "e6cc5489e7c277e5": "2026-12-30T10:30:16.012987+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -273,20 +273,18 @@
    "2026-12-30T04:30:16.873990+03:00"
   ]
  ],
- "queue": [],
+ "queue": [
+  {
+   "title": "Neymar Tweets as Santos Teammate Diogenes Declared Missing",
+   "who": "Neymar",
+   "source": "GiveMeSport",
+   "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-30-dec-2026-06-59-am-1648-932fc66054473171092e1480dc7ffa63.jpg?w=1600&h=900&fit=crop",
+   "hook": "Even Neymar’s timeline went dark when a Santos teammate vanished 😢⚽",
+   "summary": "Brazilian star Neymar Jr. posted a heartfelt tweet after his Santos teammate Diogenes was declared missing, expressing shock and praying for his safe return. Fans flooded the comments with support and shared their own memories of Diogenes, turning the post into a wave of solidarity.",
+   "found": "2026-12-30T10:30:16.012987+03:00"
+  }
+ ],
  "decisions": [
-  {
-   "time": "28 Dec 01:00",
-   "title": "Rashford scores stunner as Man Utd beat Forest",
-   "verdict": "rejected",
-   "reason": "match report, not personal life"
-  },
-  {
-   "time": "28 Dec 01:00",
-   "title": "Poll: Who has the best drip? 👔🔥",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "28 Dec 01:30",
    "title": "Every word Mikel Arteta said on Arsenal frustration, defensive mistakes and Myles Lewis-Skelly snub",
@@ -754,6 +752,18 @@
    "title": "Pochettino Knows He Can't Rely on Mason Mount for Man Utd Relegation Battle",
    "verdict": "rejected",
    "reason": "focus on manager comments and team performance, not personal life"
+  },
+  {
+   "time": "30 Dec 10:30",
+   "title": "'I think we can' - Florian Wirtz defends Alexander Isak as Liverpool partnership point made",
+   "verdict": "rejected",
+   "reason": "Focuses on on‑pitch partnership, not personal life"
+  },
+  {
+   "time": "30 Dec 10:30",
+   "title": "Neymar Tweets as Santos Teammate Diogenes Declared Missing",
+   "verdict": "saved for later",
+   "reason": ""
   }
  ],
  "extras": {
