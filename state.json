@@ -180,7 +180,9 @@
   "27dc3ca54530e8fd": "2026-12-31T00:30:30.368877+03:00",
   "aedcc1ad93041217": "2026-12-31T01:00:21.002726+03:00",
   "bc84141dfcc72a9a": "2026-12-31T01:00:21.002726+03:00",
-  "246eb5d21da2431d": "2026-12-31T01:00:21.002726+03:00"
+  "246eb5d21da2431d": "2026-12-31T01:00:21.002726+03:00",
+  "a755c26b6ace5cdc": "2026-12-31T01:30:19.070958+03:00",
+  "65f46003d42267ae": "2026-12-31T01:30:19.070958+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -272,18 +274,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 00:30",
-   "title": "Poll: Whose garage of cars would you take? 🏎️",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "29 Dec 01:30",
-   "title": "Vinicius Jr. gets his groove back playing soccer on the beach with strangers",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "29 Dec 04:00",
    "title": "Poll: Who has the best hairstyle? 💇‍♂️",
@@ -751,6 +741,18 @@
    "title": "It would be an act of reckless self-sabotage for Man United to let Marcus Rashford leave in January, writes CHRIS WHEELER, after starring ro",
    "verdict": "rejected",
    "reason": "Mainly about transfer speculation and on‑field performance, not personal life."
+  },
+  {
+   "time": "31 Dec 01:30",
+   "title": "Chelsea's boy wonder Chizaram Ezenwata, 18, repays Xabi Alonso's remarkable show of faith in style - as Danny Welbeck handed damning blow af",
+   "verdict": "rejected",
+   "reason": "Story focuses on team selection and debut, not personal life or lifestyle of a footballer."
+  },
+  {
+   "time": "31 Dec 01:30",
+   "title": "Arsenal fans make feelings clear to Mikel Arteta with Myles Lewis-Skelly chant",
+   "verdict": "rejected",
+   "reason": "focus on squad selection and fan chant, not personal lifestyle"
   }
  ],
  "extras": {
