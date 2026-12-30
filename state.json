@@ -181,7 +181,8 @@
   "1dd94d8582719e49": "2026-12-30T02:00:18.598887+03:00",
   "f437a6cdf45a10eb": "2026-12-30T02:00:18.598887+03:00",
   "f5457d0d28d4fb6d": "2026-12-30T02:00:18.598887+03:00",
-  "47570114e4a47268": "2026-12-30T03:00:21.203953+03:00"
+  "47570114e4a47268": "2026-12-30T03:00:21.203953+03:00",
+  "a5b20fc6db8aceeb": "2026-12-30T03:30:19.021072+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -273,12 +274,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "27 Dec 21:30",
-   "title": "Wayne and Coleen Rooney jet off to for final holiday of 2026 to see in new year with some sunshine",
-   "verdict": "rejected",
-   "reason": "Duplicate of already posted holiday jet‑off story"
-  },
   {
    "time": "27 Dec 22:00",
    "title": "Cruz and Brooklyn Beckham suffer awkward fashion faux pas as the estranged brothers don matching pyjamas while celebrating Christmas apart f",
@@ -752,6 +747,12 @@
    "title": "Poll: Which legend lived the best life off the pitch? 🌴",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "30 Dec 03:30",
+   "title": "'I'd have been sent off for that!': James Tarkowski fumes after being caught by Erling Haaland's elbow before Man City star rips off Everton",
+   "verdict": "rejected",
+   "reason": "focuses on on‑field incident, not personal life"
   }
  ],
  "extras": {
