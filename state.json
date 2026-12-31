@@ -184,7 +184,8 @@
   "fcf933aa8d02e4f5": "2026-12-31T02:00:19.970459+03:00",
   "a57c73c671d9cedc": "2026-12-31T02:30:19.171499+03:00",
   "4aacfe0e73308f73": "2026-12-31T03:00:20.538111+03:00",
-  "e86e619ce9785969": "2026-12-31T03:00:20.538111+03:00"
+  "e86e619ce9785969": "2026-12-31T03:00:20.538111+03:00",
+  "df6a366c606b940c": "2026-12-31T04:00:20.316405+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -258,7 +259,8 @@
   "Neymar Tweets as Santos Teammate Diogenes Declared Missing",
   "Wayne Rooney's boys prove the apple doesn't fall far from the tree as they show off their football skills on the beach in Barbados",
   "Rory McIlroy and Wayne Rooney disagree on receiving knighthood from King Charles",
-  "The most explosive celebrity feuds of 2026: From Alix Earle and Alex Cooper's bitter war of words to Brooklyn Beckham's family bust up"
+  "The most explosive celebrity feuds of 2026: From Alix Earle and Alex Cooper's bitter war of words to Brooklyn Beckham's family bust up",
+  "Lamine Yamal faces backlash over Dubai shopping trip as fans call out his latest behavior"
  ],
  "daily": {
   "2026-12-25": 11,
@@ -267,22 +269,20 @@
   "2026-12-28": 9,
   "2026-12-29": 13,
   "2026-12-30": 9,
-  "2026-12-31": 3
+  "2026-12-31": 4
  },
  "recent_players": [
   [
    "David Beckham",
    "2026-12-31T03:00:20.538111+03:00"
+  ],
+  [
+   "Lamine Yamal",
+   "2026-12-31T04:00:20.316405+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 13:30",
-   "title": "4 killed in plane crash before landing to pick up Premier League icon Jay-Jay Okocha",
-   "verdict": "rejected",
-   "reason": "Story centers on a fatal plane crash and deaths, not a lifestyle or light‑hearted footballer topic."
-  },
   {
    "time": "29 Dec 13:30",
    "title": "Barcelona take three of five LaLiga 2025/26 awards as Yamal eyes Espanyol derby return",
@@ -754,6 +754,12 @@
   {
    "time": "31 Dec 03:30",
    "title": "Poll: Which legend had the best style back in the day? 😎",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "31 Dec 04:00",
+   "title": "Lamine Yamal faces backlash over Dubai shopping trip as fans call out his latest behavior",
    "verdict": "POSTED",
    "reason": ""
   }
