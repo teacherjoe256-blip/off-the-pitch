@@ -1,6 +1,5 @@
 {
  "seen": {
-  "53336c93bd930e8e": "2026-12-25T00:00:17.465057+03:00",
   "b216adaf971eea1e": "2026-12-25T00:30:34.649008+03:00",
   "d219168e31474df6": "2026-12-25T00:30:34.649008+03:00",
   "828e6e5146643015": "2026-12-25T09:30:31.381483+03:00",
@@ -261,23 +260,17 @@
   "David Beckham's Furious Leaked Emails After 2014 Knighthood Snub"
  ],
  "daily": {
-  "2026-12-25": 11,
   "2026-12-26": 7,
   "2026-12-27": 5,
   "2026-12-28": 9,
   "2026-12-29": 13,
   "2026-12-30": 9,
-  "2026-12-31": 8
+  "2026-12-31": 8,
+  "2027-01-01": 1
  },
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 20:00",
-   "title": "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "29 Dec 20:00",
    "title": "Inside Wayne and Coleen Rooney's luxury Barbados break over New Year",
@@ -751,13 +744,17 @@
    "title": "Kate Ferdinand shares candid photos of her battle with adult acne as she opens up on how the 'stress' of 2026 has impacted her skin",
    "verdict": "rejected",
    "reason": "Story focuses on Kate Ferdinand, not a footballer"
+  },
+  {
+   "time": "01 Jan 00:00",
+   "title": "Poll: Whose garage of cars would you take? 🏎️",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-31T00:00:20.112039+03:00",
-   "2026-12-31T03:30:18.275873+03:00",
-   "2026-12-31T06:30:21.522855+03:00"
+   "2027-01-01T00:00:15.893462+03:00"
   ],
   "birthday": "2026-12-31",
   "onthisday": "2026-12-31"
