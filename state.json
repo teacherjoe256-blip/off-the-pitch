@@ -184,7 +184,9 @@
   "4aacfe0e73308f73": "2026-12-31T03:00:20.538111+03:00",
   "e86e619ce9785969": "2026-12-31T03:00:20.538111+03:00",
   "df6a366c606b940c": "2026-12-31T04:00:20.316405+03:00",
-  "24f620684ffa2230": "2026-12-31T10:00:20.977897+03:00"
+  "24f620684ffa2230": "2026-12-31T10:00:20.977897+03:00",
+  "de84a1bfa482bd9d": "2026-12-31T10:30:29.473290+03:00",
+  "53636c6abd9d8e9f": "2026-12-31T10:30:29.473290+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -273,18 +275,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 14:30",
-   "title": "Gianluigi Donnarumma has Man City exit route with early transfer moves already made",
-   "verdict": "rejected",
-   "reason": "Mainly about transfer speculation and future at clubs, not personal life"
-  },
-  {
-   "time": "29 Dec 15:00",
-   "title": "Ibrahima Konate issues cryptic response to Liverpool transfer exit - 'Not what fans think'",
-   "verdict": "rejected",
-   "reason": "transfer news, not personal life"
-  },
   {
    "time": "29 Dec 15:00",
    "title": "Pogba urges legends to stop 'killing' Man Utd in media",
@@ -752,6 +742,18 @@
    "title": "Manchester United injury update: Matheus Cunha, Mason Mount, Lisandro Martinez latest news and return dates",
    "verdict": "rejected",
    "reason": "Mainly injury news, not personal/lifestyle content"
+  },
+  {
+   "time": "31 Dec 10:30",
+   "title": "Man Utd Must Sell Mason Mount in January Amid Fresh Setback",
+   "verdict": "rejected",
+   "reason": "focuses on injury and potential sale, not personal life"
+  },
+  {
+   "time": "31 Dec 10:30",
+   "title": "Inside the curious case of Myles Lewis-Skelly after he was axed - and the mystery surrounding his Arsenal future after they offered him to C",
+   "verdict": "rejected",
+   "reason": "focuses on squad exclusion and transfer speculation"
   }
  ],
  "extras": {

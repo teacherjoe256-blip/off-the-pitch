@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+31 Dec 10:30  REJECTED         Inside the curious case of Myles Lewis-Skelly after he was axed - and the mystery surrounding his Arsenal future after they offered him to C  (focuses on squad exclusion and transfer speculation)
+31 Dec 10:30  REJECTED         Man Utd Must Sell Mason Mount in January Amid Fresh Setback  (focuses on injury and potential sale, not personal life)
 31 Dec 10:00  REJECTED         Manchester United injury update: Matheus Cunha, Mason Mount, Lisandro Martinez latest news and return dates  (Mainly injury news, not personal/lifestyle content)
 31 Dec 08:00  POSTED           Birthday post
 31 Dec 06:30  POSTED           Poll: Who would you invite to your birthday party? 🎉
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 29 Dec 16:30  REJECTED         Paul Pogba urges Man Utd legends to stop slamming struggling players  (story is about pundit criticism, not personal lifestyle)
 29 Dec 15:30  SKIPPED          Coleen Rooney stuns in a £535 plunging swimsuit set as she and Wayne are mobbed by fans on the beach on annual family holiday to Barbados  (same headline as an earlier story)
 29 Dec 15:00  REJECTED         Pogba urges legends to stop 'killing' Man Utd in media  (focuses on punditry and club criticism, not personal life or lifestyle)
-29 Dec 15:00  REJECTED         Ibrahima Konate issues cryptic response to Liverpool transfer exit - 'Not what fans think'  (transfer news, not personal life)
-29 Dec 14:30  REJECTED         Gianluigi Donnarumma has Man City exit route with early transfer moves already made  (Mainly about transfer speculation and future at clubs, not personal life)
