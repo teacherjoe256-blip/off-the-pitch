@@ -269,7 +269,7 @@
   "2026-12-28": 9,
   "2026-12-29": 13,
   "2026-12-30": 9,
-  "2026-12-31": 5
+  "2026-12-31": 6
  },
  "recent_players": [
   [
@@ -283,12 +283,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 14:00",
-   "title": "On this day post",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "29 Dec 14:30",
    "title": "Ibrahima Konate makes Liverpool exit claim as he sends message to supporters - 'What I can say'",
@@ -762,6 +756,12 @@
    "title": "Poll: Who would you invite to your birthday party? 🎉",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "31 Dec 08:00",
+   "title": "Birthday post",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
@@ -770,7 +770,7 @@
    "2026-12-31T03:30:18.275873+03:00",
    "2026-12-31T06:30:21.522855+03:00"
   ],
-  "birthday": "2026-12-30",
+  "birthday": "2026-12-31",
   "onthisday": "2026-12-30"
  }
 }
