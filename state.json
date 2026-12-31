@@ -183,7 +183,8 @@
   "a57c73c671d9cedc": "2026-12-31T02:30:19.171499+03:00",
   "4aacfe0e73308f73": "2026-12-31T03:00:20.538111+03:00",
   "e86e619ce9785969": "2026-12-31T03:00:20.538111+03:00",
-  "df6a366c606b940c": "2026-12-31T04:00:20.316405+03:00"
+  "df6a366c606b940c": "2026-12-31T04:00:20.316405+03:00",
+  "24f620684ffa2230": "2026-12-31T10:00:20.977897+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -269,20 +270,9 @@
   "2026-12-30": 9,
   "2026-12-31": 6
  },
- "recent_players": [
-  [
-   "Lamine Yamal",
-   "2026-12-31T04:00:20.316405+03:00"
-  ]
- ],
+ "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 14:30",
-   "title": "Ibrahima Konate makes Liverpool exit claim as he sends message to supporters - 'What I can say'",
-   "verdict": "rejected",
-   "reason": "Mainly a transfer/contract exit story"
-  },
   {
    "time": "29 Dec 14:30",
    "title": "Gianluigi Donnarumma has Man City exit route with early transfer moves already made",
@@ -756,6 +746,12 @@
    "title": "Birthday post",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "31 Dec 10:00",
+   "title": "Manchester United injury update: Matheus Cunha, Mason Mount, Lisandro Martinez latest news and return dates",
+   "verdict": "rejected",
+   "reason": "Mainly injury news, not personal/lifestyle content"
   }
  ],
  "extras": {
