@@ -185,7 +185,8 @@
   "de84a1bfa482bd9d": "2026-12-31T10:30:29.473290+03:00",
   "53636c6abd9d8e9f": "2026-12-31T10:30:29.473290+03:00",
   "901a35e679f62ca6": "2026-12-31T11:00:22.287714+03:00",
-  "ca3d3b27c1de689a": "2026-12-31T12:00:20.736904+03:00"
+  "ca3d3b27c1de689a": "2026-12-31T12:00:20.736904+03:00",
+  "f87a8dacb72bea58": "2026-12-31T13:00:22.917718+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -280,12 +281,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 16:30",
-   "title": "Paul Pogba urges Man Utd legends to stop slamming struggling players",
-   "verdict": "rejected",
-   "reason": "story is about pundit criticism, not personal lifestyle"
-  },
   {
    "time": "29 Dec 17:00",
    "title": "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** of",
@@ -759,6 +754,12 @@
    "title": "Jude Bellingham shows off his ripped six-pack as he poses for a shirtless thirst trap and shares rare photo with model WAG Ashlyn Castro",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "31 Dec 13:00",
+   "title": "Modric undecided on Milan future but backs Amorim",
+   "verdict": "rejected",
+   "reason": "focuses on career decision and coach praise, not personal lifestyle"
   }
  ],
  "extras": {
