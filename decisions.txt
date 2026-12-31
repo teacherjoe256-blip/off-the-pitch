@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+31 Dec 03:00  REJECTED         ST JOHNSTONE 0 HEARTS 0: Keeper Reus steps up to put strikers in the shade and grab Hearts a point in Perth  (Match report focusing on a save, not personal life or lifestyle)
+31 Dec 03:00  POSTED           The most explosive celebrity feuds of 2026: From Alix Earle and Alex Cooper's bitter war of words to Brooklyn Beckham's family bust up
 31 Dec 02:30  REJECTED         VAR is being ruined by the 'human' element - Lampard  (focuses on managerial VAR criticism, not personal lifestyle)
 31 Dec 02:00  REJECTED         Every word Mikel Arteta said on four Arsenal calls, Myles Lewis-Skelly chants and vital win  (Mainly a post‑match press conference and match details, not about a player's personal life.)
 31 Dec 02:00  REJECTED         Liverpool Fans’ Chant For Federico Chiesa Has Caused Big Stir - Here’s Why  (Story is about a fan chant, not the player's personal life or off‑field activities.)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 29 Dec 13:30  REJECTED         Barcelona take three of five LaLiga 2025/26 awards as Yamal eyes Espanyol derby return  (focuses on awards and achievements, not personal lifestyle)
 29 Dec 13:30  REJECTED         4 killed in plane crash before landing to pick up Premier League icon Jay-Jay Okocha  (Story centers on a fatal plane crash and deaths, not a lifestyle or light‑hearted footballer topic.)
 29 Dec 13:30  REJECTED         Konate on Liverpool exit and wanting to become best in the world  (Focuses on transfer and career ambition, not personal lifestyle)
-29 Dec 10:30  REJECTED         Tottenham predicted team vs Brighton - James Maddison problem as De Zerbi makes 6 changes  (It's a team preview/tactical news, not about personal life or off‑field story)
-29 Dec 09:30  REJECTED         Jan Paul van Hecke makes honest Tottenham transfer claim and sets Micky van de Ven huge target  (Focuses on transfer claim and football performance, not personal life.)
