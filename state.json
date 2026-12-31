@@ -185,7 +185,8 @@
   "24f620684ffa2230": "2026-12-31T10:00:20.977897+03:00",
   "de84a1bfa482bd9d": "2026-12-31T10:30:29.473290+03:00",
   "53636c6abd9d8e9f": "2026-12-31T10:30:29.473290+03:00",
-  "901a35e679f62ca6": "2026-12-31T11:00:22.287714+03:00"
+  "901a35e679f62ca6": "2026-12-31T11:00:22.287714+03:00",
+  "ca3d3b27c1de689a": "2026-12-31T12:00:20.736904+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -260,7 +261,8 @@
   "Wayne Rooney's boys prove the apple doesn't fall far from the tree as they show off their football skills on the beach in Barbados",
   "Rory McIlroy and Wayne Rooney disagree on receiving knighthood from King Charles",
   "The most explosive celebrity feuds of 2026: From Alix Earle and Alex Cooper's bitter war of words to Brooklyn Beckham's family bust up",
-  "Lamine Yamal faces backlash over Dubai shopping trip as fans call out his latest behavior"
+  "Lamine Yamal faces backlash over Dubai shopping trip as fans call out his latest behavior",
+  "Jude Bellingham shows off his ripped six-pack as he poses for a shirtless thirst trap and shares rare photo with model WAG Ashlyn Castro"
  ],
  "daily": {
   "2026-12-25": 11,
@@ -269,17 +271,16 @@
   "2026-12-28": 9,
   "2026-12-29": 13,
   "2026-12-30": 9,
-  "2026-12-31": 6
+  "2026-12-31": 7
  },
- "recent_players": [],
+ "recent_players": [
+  [
+   "Jude Bellingham",
+   "2026-12-31T12:00:20.736904+03:00"
+  ]
+ ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 15:30",
-   "title": "Coleen Rooney stuns in a £535 plunging swimsuit set as she and Wayne are mobbed by fans on the beach on annual family holiday to Barbados",
-   "verdict": "skipped",
-   "reason": "same headline as an earlier story"
-  },
   {
    "time": "29 Dec 16:30",
    "title": "Paul Pogba urges Man Utd legends to stop slamming struggling players",
@@ -753,6 +754,12 @@
    "title": "Xabi Alonso explains reason for Estevao absence during Ipswich win",
    "verdict": "rejected",
    "reason": "focuses on squad selection, not personal lifestyle"
+  },
+  {
+   "time": "31 Dec 12:00",
+   "title": "Jude Bellingham shows off his ripped six-pack as he poses for a shirtless thirst trap and shares rare photo with model WAG Ashlyn Castro",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
