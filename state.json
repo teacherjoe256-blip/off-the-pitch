@@ -1,6 +1,5 @@
 {
  "seen": {
-  "552d8f670939e42a": "2026-12-24T21:00:22.608542+03:00",
   "53336c93bd930e8e": "2026-12-25T00:00:17.465057+03:00",
   "b216adaf971eea1e": "2026-12-25T00:30:34.649008+03:00",
   "d219168e31474df6": "2026-12-25T00:30:34.649008+03:00",
@@ -181,7 +180,8 @@
   "3fec590e853476e6": "2026-12-31T19:00:21.565859+03:00",
   "69828c6f486447e2": "2026-12-31T19:00:21.565859+03:00",
   "c95de69ebbece39b": "2026-12-31T20:30:15.305133+03:00",
-  "f855a24ab210a1ab": "2026-12-31T20:30:15.305133+03:00"
+  "f855a24ab210a1ab": "2026-12-31T20:30:15.305133+03:00",
+  "44456354bee0e1aa": "2026-12-31T21:00:16.695451+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -277,12 +277,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 19:30",
-   "title": "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
-   "verdict": "saved for later",
-   "reason": ""
-  },
   {
    "time": "29 Dec 20:00",
    "title": "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
@@ -756,6 +750,12 @@
    "title": "Liverpool transfer briefing: Latest on moves for Lamine Camara and Yankuba Minteh, two La Liga left backs on radar and Hull join race to res",
    "verdict": "rejected",
    "reason": "Mainly transfer and contract news, not personal lifestyle"
+  },
+  {
+   "time": "31 Dec 21:00",
+   "title": "Kate Ferdinand shares candid photos of her battle with adult acne as she opens up on how the 'stress' of 2026 has impacted her skin",
+   "verdict": "rejected",
+   "reason": "Story focuses on Kate Ferdinand, not a footballer"
   }
  ],
  "extras": {

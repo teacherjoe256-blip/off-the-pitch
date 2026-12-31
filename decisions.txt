@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+31 Dec 21:00  REJECTED         Kate Ferdinand shares candid photos of her battle with adult acne as she opens up on how the 'stress' of 2026 has impacted her skin  (Story focuses on Kate Ferdinand, not a footballer)
 31 Dec 20:30  REJECTED         Liverpool transfer briefing: Latest on moves for Lamine Camara and Yankuba Minteh, two La Liga left backs on radar and Hull join race to res  (Mainly transfer and contract news, not personal lifestyle)
 31 Dec 20:30  REJECTED         Five fixes to save Newcastle's season - including the top target they must buy ahead of a striker, what to do with tiring Nico Gonzalez and   (focuses on team tactics and season outlook, not a player's personal life)
 31 Dec 19:00  REJECTED         Alexis Sanchez to have £3m-a-year MLS contract TORN UP after no goals or assists in 17 games: Man United flop, 38, faces another termination  (Primarily about contract termination and on‑field performance, not personal lifestyle)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 29 Dec 20:00  REJECTED         Xabi Alonso responds as Chelsea fans criticise Morgan Rogers: ‘No doubt about it’  (focuses on on‑pitch performance and criticism, not personal life)
 29 Dec 20:00  REJECTED         Inside Wayne and Coleen Rooney's luxury Barbados break over New Year  (Duplicate of already posted annual New Year holiday story)
 29 Dec 20:00  POSTED           The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart
-29 Dec 19:30  SAVED FOR LATER  The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart
