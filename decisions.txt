@@ -1,5 +1,8 @@
 What the bot decided recently (newest first)
 
+31 Dec 16:00  REJECTED         REVEALED: Arsenal's new academy loan plan - why Gunners want to send more youngsters out, those who could leave including a Yaya Toure clone  (Story focuses on club loan strategy, not a player's personal life)
+31 Dec 16:00  REJECTED         Kobbie Mainoo opens up about Manchester United training change  (focuses on training change, not personal life)
+31 Dec 16:00  REJECTED         The biggest celebrity scandals of 2026: From Sydney Sweeney's nude advert furore to Brooklyn Beckham's bombshell statement and Katie Price f  (Duplicate of already posted Brooklyn Beckham family feud story)
 31 Dec 13:00  REJECTED         Modric undecided on Milan future but backs Amorim  (focuses on career decision and coach praise, not personal lifestyle)
 31 Dec 12:00  POSTED           Jude Bellingham shows off his ripped six-pack as he poses for a shirtless thirst trap and shares rare photo with model WAG Ashlyn Castro
 31 Dec 11:00  REJECTED         Xabi Alonso explains reason for Estevao absence during Ipswich win  (focuses on squad selection, not personal lifestyle)
@@ -77,6 +80,3 @@ What the bot decided recently (newest first)
 29 Dec 18:00  SKIPPED          Wesley Fofana apologises to Chelsea fans after hostile reception following ‘disrespectful’ interview  (same headline as an earlier story)
 29 Dec 17:30  REJECTED         Mauricio Pochettino blames backlash to Folarin Balogun controversy for US World Cup exit  (focuses on manager and match fallout, not personal lifestyle)
 29 Dec 17:30  REJECTED         Chelsea: Wesley Fofana issues apology over interview controversy: ‘I never tried to disrespect the club’  (Duplicate of recent Wesley Fofana apology stories)
-29 Dec 17:00  SKIPPED          Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand  (same headline as an earlier story)
-29 Dec 17:00  SAVED FOR LATER  Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request
-29 Dec 17:00  POSTED           Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** of

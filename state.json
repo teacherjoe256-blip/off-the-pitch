@@ -1,8 +1,5 @@
 {
  "seen": {
-  "cd3958d7e8a20781": "2026-12-24T15:30:22.883253+03:00",
-  "bb057cb77789ba41": "2026-12-24T15:30:22.883253+03:00",
-  "3d66ac4fbfab22c5": "2026-12-24T16:00:26.381454+03:00",
   "77739c80167103ca": "2026-12-24T16:30:19.910782+03:00",
   "19235d820ea89090": "2026-12-24T17:00:23.610713+03:00",
   "9d21ac13529e830e": "2026-12-24T17:00:23.610713+03:00",
@@ -184,7 +181,10 @@
   "53636c6abd9d8e9f": "2026-12-31T10:30:29.473290+03:00",
   "901a35e679f62ca6": "2026-12-31T11:00:22.287714+03:00",
   "ca3d3b27c1de689a": "2026-12-31T12:00:20.736904+03:00",
-  "f87a8dacb72bea58": "2026-12-31T13:00:22.917718+03:00"
+  "f87a8dacb72bea58": "2026-12-31T13:00:22.917718+03:00",
+  "26ff56f964ff6f13": "2026-12-31T16:00:21.989248+03:00",
+  "71b8965f95b280ea": "2026-12-31T16:00:21.989248+03:00",
+  "7649331ea5ec0b15": "2026-12-31T16:00:21.989248+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -279,24 +279,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 17:00",
-   "title": "Wesley Fofana steps out to apologise to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** of",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "29 Dec 17:00",
-   "title": "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
-   "verdict": "saved for later",
-   "reason": ""
-  },
-  {
-   "time": "29 Dec 17:00",
-   "title": "Wesley Fofana issues apology to Chelsea fans after Liverpool remark and Xabi Alonso demand",
-   "verdict": "skipped",
-   "reason": "same headline as an earlier story"
-  },
   {
    "time": "29 Dec 17:30",
    "title": "Chelsea: Wesley Fofana issues apology over interview controversy: ‘I never tried to disrespect the club’",
@@ -758,6 +740,24 @@
    "title": "Modric undecided on Milan future but backs Amorim",
    "verdict": "rejected",
    "reason": "focuses on career decision and coach praise, not personal lifestyle"
+  },
+  {
+   "time": "31 Dec 16:00",
+   "title": "The biggest celebrity scandals of 2026: From Sydney Sweeney's nude advert furore to Brooklyn Beckham's bombshell statement and Katie Price f",
+   "verdict": "rejected",
+   "reason": "Duplicate of already posted Brooklyn Beckham family feud story"
+  },
+  {
+   "time": "31 Dec 16:00",
+   "title": "Kobbie Mainoo opens up about Manchester United training change",
+   "verdict": "rejected",
+   "reason": "focuses on training change, not personal life"
+  },
+  {
+   "time": "31 Dec 16:00",
+   "title": "REVEALED: Arsenal's new academy loan plan - why Gunners want to send more youngsters out, those who could leave including a Yaya Toure clone",
+   "verdict": "rejected",
+   "reason": "Story focuses on club loan strategy, not a player's personal life"
   }
  ],
  "extras": {
