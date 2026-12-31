@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+31 Dec 18:00  REJECTED         Capello responds to Del Piero’s 10 vs. 10 proposal: ‘Squad sizes would decrease’  (Story focuses on a tactical proposal, not personal life or lifestyle)
 31 Dec 16:30  POSTED           David Beckham's Furious Leaked Emails After 2014 Knighthood Snub
 31 Dec 16:00  REJECTED         REVEALED: Arsenal's new academy loan plan - why Gunners want to send more youngsters out, those who could leave including a Yaya Toure clone  (Story focuses on club loan strategy, not a player's personal life)
 31 Dec 16:00  REJECTED         Kobbie Mainoo opens up about Manchester United training change  (focuses on training change, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 29 Dec 19:30  REJECTED         Alongside Kroupi: Tottenham Want to Sign Evanilson, January Deal Possible  (Transfer news, not personal life)
 29 Dec 18:30  REJECTED         Inside Wesley Fofana saga: Truth about Chelsea 'bust-up', transfer stance and lengthy apology  (duplicate of recent Fofana apology story, not personal lifestyle)
 29 Dec 18:00  SKIPPED          Wesley Fofana apologises to Chelsea fans after hostile reception following ‘disrespectful’ interview  (same headline as an earlier story)
-29 Dec 17:30  REJECTED         Mauricio Pochettino blames backlash to Folarin Balogun controversy for US World Cup exit  (focuses on manager and match fallout, not personal lifestyle)

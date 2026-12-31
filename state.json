@@ -1,6 +1,5 @@
 {
  "seen": {
-  "108cfe24919e6630": "2026-12-24T18:00:21.627036+03:00",
   "d704ac8ff07aee24": "2026-12-24T19:00:23.008889+03:00",
   "1a607742e05832f1": "2026-12-24T19:30:15.614878+03:00",
   "5e066cd96813b854": "2026-12-24T20:30:19.489910+03:00",
@@ -181,7 +180,8 @@
   "26ff56f964ff6f13": "2026-12-31T16:00:21.989248+03:00",
   "71b8965f95b280ea": "2026-12-31T16:00:21.989248+03:00",
   "7649331ea5ec0b15": "2026-12-31T16:00:21.989248+03:00",
-  "daec59cc8b2df556": "2026-12-31T16:30:21.323693+03:00"
+  "daec59cc8b2df556": "2026-12-31T16:30:21.323693+03:00",
+  "87581425933ab1b3": "2026-12-31T18:00:21.939548+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -271,22 +271,12 @@
  },
  "recent_players": [
   [
-   "Jude Bellingham",
-   "2026-12-31T12:00:20.736904+03:00"
-  ],
-  [
    "David Beckham",
    "2026-12-31T16:30:21.323693+03:00"
   ]
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 17:30",
-   "title": "Mauricio Pochettino blames backlash to Folarin Balogun controversy for US World Cup exit",
-   "verdict": "rejected",
-   "reason": "focuses on manager and match fallout, not personal lifestyle"
-  },
   {
    "time": "29 Dec 18:00",
    "title": "Wesley Fofana apologises to Chelsea fans after hostile reception following ‘disrespectful’ interview",
@@ -760,6 +750,12 @@
    "title": "David Beckham's Furious Leaked Emails After 2014 Knighthood Snub",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "31 Dec 18:00",
+   "title": "Capello responds to Del Piero’s 10 vs. 10 proposal: ‘Squad sizes would decrease’",
+   "verdict": "rejected",
+   "reason": "Story focuses on a tactical proposal, not personal life or lifestyle"
   }
  ],
  "extras": {
