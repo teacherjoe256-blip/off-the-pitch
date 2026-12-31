@@ -267,13 +267,9 @@
   "2026-12-28": 9,
   "2026-12-29": 13,
   "2026-12-30": 9,
-  "2026-12-31": 2
+  "2026-12-31": 3
  },
  "recent_players": [
-  [
-   "Wayne Rooney",
-   "2026-12-30T21:00:23.484055+03:00"
-  ],
   [
    "David Beckham",
    "2026-12-31T03:00:20.538111+03:00"
@@ -281,12 +277,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 13:30",
-   "title": "Konate on Liverpool exit and wanting to become best in the world",
-   "verdict": "rejected",
-   "reason": "Focuses on transfer and career ambition, not personal lifestyle"
-  },
   {
    "time": "29 Dec 13:30",
    "title": "4 killed in plane crash before landing to pick up Premier League icon Jay-Jay Okocha",
@@ -760,11 +750,18 @@
    "title": "ST JOHNSTONE 0 HEARTS 0: Keeper Reus steps up to put strikers in the shade and grab Hearts a point in Perth",
    "verdict": "rejected",
    "reason": "Match report focusing on a save, not personal life or lifestyle"
+  },
+  {
+   "time": "31 Dec 03:30",
+   "title": "Poll: Which legend had the best style back in the day? 😎",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2026-12-31T00:00:20.112039+03:00"
+   "2026-12-31T00:00:20.112039+03:00",
+   "2026-12-31T03:30:18.275873+03:00"
   ],
   "birthday": "2026-12-30",
   "onthisday": "2026-12-30"
