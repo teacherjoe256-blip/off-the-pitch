@@ -1,7 +1,5 @@
 {
  "seen": {
-  "ec99a83d727dbeb3": "2026-12-24T11:00:21.768636+03:00",
-  "9fa4b50ca2143ec1": "2026-12-24T11:00:21.768636+03:00",
   "f90759b818ce1771": "2026-12-24T12:30:17.122838+03:00",
   "847a8aefdf48cf4d": "2026-12-24T13:30:23.715287+03:00",
   "c8ae54c4c6737407": "2026-12-24T14:00:19.513168+03:00",
@@ -186,7 +184,8 @@
   "df6a366c606b940c": "2026-12-31T04:00:20.316405+03:00",
   "24f620684ffa2230": "2026-12-31T10:00:20.977897+03:00",
   "de84a1bfa482bd9d": "2026-12-31T10:30:29.473290+03:00",
-  "53636c6abd9d8e9f": "2026-12-31T10:30:29.473290+03:00"
+  "53636c6abd9d8e9f": "2026-12-31T10:30:29.473290+03:00",
+  "901a35e679f62ca6": "2026-12-31T11:00:22.287714+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -275,12 +274,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 15:00",
-   "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-   "verdict": "rejected",
-   "reason": "focuses on punditry and club criticism, not personal life or lifestyle"
-  },
   {
    "time": "29 Dec 15:30",
    "title": "Coleen Rooney stuns in a £535 plunging swimsuit set as she and Wayne are mobbed by fans on the beach on annual family holiday to Barbados",
@@ -754,6 +747,12 @@
    "title": "Inside the curious case of Myles Lewis-Skelly after he was axed - and the mystery surrounding his Arsenal future after they offered him to C",
    "verdict": "rejected",
    "reason": "focuses on squad exclusion and transfer speculation"
+  },
+  {
+   "time": "31 Dec 11:00",
+   "title": "Xabi Alonso explains reason for Estevao absence during Ipswich win",
+   "verdict": "rejected",
+   "reason": "focuses on squad selection, not personal lifestyle"
   }
  ],
  "extras": {
