@@ -269,7 +269,7 @@
   "2026-12-28": 9,
   "2026-12-29": 13,
   "2026-12-30": 9,
-  "2026-12-31": 4
+  "2026-12-31": 5
  },
  "recent_players": [
   [
@@ -283,12 +283,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 13:30",
-   "title": "Barcelona take three of five LaLiga 2025/26 awards as Yamal eyes Espanyol derby return",
-   "verdict": "rejected",
-   "reason": "focuses on awards and achievements, not personal lifestyle"
-  },
   {
    "time": "29 Dec 14:00",
    "title": "On this day post",
@@ -762,12 +756,19 @@
    "title": "Lamine Yamal faces backlash over Dubai shopping trip as fans call out his latest behavior",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "31 Dec 06:30",
+   "title": "Poll: Who would you invite to your birthday party? 🎉",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
    "2026-12-31T00:00:20.112039+03:00",
-   "2026-12-31T03:30:18.275873+03:00"
+   "2026-12-31T03:30:18.275873+03:00",
+   "2026-12-31T06:30:21.522855+03:00"
   ],
   "birthday": "2026-12-30",
   "onthisday": "2026-12-30"
