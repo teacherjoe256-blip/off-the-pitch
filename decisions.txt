@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+31 Dec 19:00  REJECTED         Alexis Sanchez to have £3m-a-year MLS contract TORN UP after no goals or assists in 17 games: Man United flop, 38, faces another termination  (Primarily about contract termination and on‑field performance, not personal lifestyle)
+31 Dec 19:00  REJECTED         Katherine Schwarzenegger's family Christmas snaps stoke major controversy as Joseph Baena is absent again... after she snubbed love child fr  (No footballer involved; story is about the Schwarzenegger family.)
 31 Dec 18:00  REJECTED         Capello responds to Del Piero’s 10 vs. 10 proposal: ‘Squad sizes would decrease’  (Story focuses on a tactical proposal, not personal life or lifestyle)
 31 Dec 16:30  POSTED           David Beckham's Furious Leaked Emails After 2014 Knighthood Snub
 31 Dec 16:00  REJECTED         REVEALED: Arsenal's new academy loan plan - why Gunners want to send more youngsters out, those who could leave including a Yaya Toure clone  (Story focuses on club loan strategy, not a player's personal life)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 29 Dec 19:30  SAVED FOR LATER  The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart
 29 Dec 19:30  POSTED           Lamine Yamal gets hit on the head with a phone as security struggles to control fans
 29 Dec 19:30  REJECTED         Alongside Kroupi: Tottenham Want to Sign Evanilson, January Deal Possible  (Transfer news, not personal life)
-29 Dec 18:30  REJECTED         Inside Wesley Fofana saga: Truth about Chelsea 'bust-up', transfer stance and lengthy apology  (duplicate of recent Fofana apology story, not personal lifestyle)
-29 Dec 18:00  SKIPPED          Wesley Fofana apologises to Chelsea fans after hostile reception following ‘disrespectful’ interview  (same headline as an earlier story)
