@@ -1,5 +1,9 @@
 What the bot decided recently (newest first)
 
+01 Jan 17:00  REJECTED         Xabi Alonso reveals honest Morgan Rogers chat and lifts lid on Chelsea ban  (focuses on manager-player discussion and club ban, not personal lifestyle)
+01 Jan 17:00  REJECTED         Andoni Iraola drops Federico Chiesa exit hint and makes Liverpool transfer window statement  (transfer speculation, not personal lifestyle)
+01 Jan 17:00  REJECTED         Bradley Barcola, Virgil van Dijk and Cody Gakpo injury latest as Andoni Iraola offers Liverpool update  (Injury update, not about personal life or off‑field activities)
+01 Jan 17:00  POSTED           Coleen Rooney lets her hair down in £300 striped bikini and sarong set as she drinks cocktails with fellow WAGs on boozy day in Barbados
 01 Jan 15:30  REJECTED         Better Than Varela: Tottenham Open Talks to Sign Gleison Bremer  (Transfer news, not personal life)
 01 Jan 15:30  REJECTED         Jack Grealish opens up on 'toughest year yet' as girlfriend sends support  (Duplicate of recent Jack Grealish difficult post story)
 01 Jan 14:30  POSTED           Stars ring in the New Year as Amanda Holden turns saucy DJ and Jack Grealish shares difficult post
@@ -76,7 +80,3 @@ What the bot decided recently (newest first)
 30 Dec 05:30  REJECTED         What's frustrating Enzo Maresca at Man City: 'Frank' exchanges with two of his players in the dressing room, doubts over Rayan Cherki's futu  (Story centers on manager Enzo Maresca, not a player's personal life)
 30 Dec 04:30  POSTED           Neymar Jr. and Bruna Biancardi welcome their third daughter together and share emotional birth moments
 30 Dec 03:30  REJECTED         'I'd have been sent off for that!': James Tarkowski fumes after being caught by Erling Haaland's elbow before Man City star rips off Everton  (focuses on on‑field incident, not personal life)
-30 Dec 03:00  POSTED           Poll: Which legend lived the best life off the pitch? 🌴
-30 Dec 03:00  REJECTED         Everton 0 Man City 0 RECAP - David Moyes, James Tarkowski and James Garner react to excellent draw  (Match recap, no personal life focus)
-30 Dec 02:00  REJECTED         Mikel Arteta singles out Martin Odegaard as Arsenal boss makes Max Dowman admission  (focus on manager comments and on‑pitch performance, not personal lifestyle)
-30 Dec 02:00  REJECTED         Sarcastic Andy Robertson hits out after Brighton's controversial equaliser as Spurs star Omar Marmoush answers Roberto De Zerbi's scathing c  (focuses on on‑pitch performance and manager criticism, not personal life)
