@@ -1,6 +1,5 @@
 {
  "seen": {
-  "9e381288a37e5e8c": "2026-12-25T14:00:20.263028+03:00",
   "3b60a98fd3de495b": "2026-12-25T14:30:18.342664+03:00",
   "ca3f510cb63ecc2d": "2026-12-25T16:00:21.479638+03:00",
   "a72b44d38d1e0da9": "2026-12-25T18:00:19.111815+03:00",
@@ -175,7 +174,10 @@
   "dda77451091bbee0": "2027-01-01T09:30:32.145409+03:00",
   "1890a5392da6b0e9": "2027-01-01T12:00:15.490694+03:00",
   "56aa8aec3886c55d": "2027-01-01T13:00:16.297701+03:00",
-  "7fedeb6eefaa9c37": "2027-01-01T13:30:12.968457+03:00"
+  "7fedeb6eefaa9c37": "2027-01-01T13:30:12.968457+03:00",
+  "17f15534ed18dcba": "2027-01-01T14:00:15.736510+03:00",
+  "a80d0b30126134fd": "2027-01-01T14:00:15.736510+03:00",
+  "e36c553934f56880": "2027-01-01T14:00:15.736510+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -262,7 +264,7 @@
   "2026-12-29": 13,
   "2026-12-30": 9,
   "2026-12-31": 8,
-  "2027-01-01": 5
+  "2027-01-01": 6
  },
  "recent_players": [
   [
@@ -270,32 +272,18 @@
    "2027-01-01T12:00:15.490694+03:00"
   ]
  ],
- "queue": [],
+ "queue": [
+  {
+   "title": "Stars ring in the New Year as Amanda Holden turns saucy DJ and Jack Grealish shares difficult post",
+   "who": "Jack Grealish",
+   "source": "Mirror",
+   "image": "https://i2-prod.mirror.co.uk/article38029121.ece/ALTERNATES/s1200d/0_Jack-Grealish.jpg",
+   "hook": "Jack Grealish gets real on New Year’s Eve – mental‑health vibes! 🧠✨",
+   "summary": "Jack Grealish opened up on Instagram on New Year’s Day, admitting 2023 was his toughest mentally. He thanked fans for their support and promised to keep pushing forward. The heartfelt post sparked a wave of encouragement from followers, many sharing their own struggles.",
+   "found": "2027-01-01T14:00:15.736510+03:00"
+  }
+ ],
  "decisions": [
-  {
-   "time": "29 Dec 23:00",
-   "title": "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "30 Dec 00:00",
-   "title": "Poll: Which legend had the best style back in the day? 😎",
-   "verdict": "POSTED",
-   "reason": ""
-  },
-  {
-   "time": "30 Dec 01:00",
-   "title": "Wayne Rooney says 'council estate' kids would save Man Utd as they can 'dig in and fight'",
-   "verdict": "rejected",
-   "reason": "focuses on Rooney's football opinion, not his personal life or lifestyle"
-  },
-  {
-   "time": "30 Dec 01:00",
-   "title": "Marcus Rashford suspicion raised about what Mauricio Pochettino really told Man United star",
-   "verdict": "rejected",
-   "reason": "Mainly match report and speculation, not personal life"
-  },
   {
    "time": "30 Dec 01:30",
    "title": "Man City Fans Drop Verdict on Geronimo Rulli vs Everton",
@@ -751,6 +739,30 @@
    "title": "'Do I hit team-mates? Not anymore': Former Chelsea and Man City target Mike Maignan reveals 'uncontrollable urges' force him to 'smash walls",
    "verdict": "rejected",
    "reason": "Focuses on serious anger issues, not light‑hearted lifestyle content"
+  },
+  {
+   "time": "01 Jan 14:00",
+   "title": "On this day post",
+   "verdict": "POSTED",
+   "reason": ""
+  },
+  {
+   "time": "01 Jan 14:00",
+   "title": "Stars ring in the New Year as Amanda Holden turns saucy DJ and Jack Grealish shares difficult post",
+   "verdict": "saved for later",
+   "reason": ""
+  },
+  {
+   "time": "01 Jan 14:00",
+   "title": "'The toughest year yet': Jack Grealish opens up on nightmare 2026 marred by injury hell, England World Cup heartache and Everton disciplinar",
+   "verdict": "rejected",
+   "reason": "Duplicate of recent 'Jack Grealish shares difficult post' story"
+  },
+  {
+   "time": "01 Jan 14:00",
+   "title": "Jamie Carragher's Alexander Isak concern flagged as fan feeling sums up Liverpool struggles",
+   "verdict": "rejected",
+   "reason": "Story centers on Isak's goal drought and fan criticism, not his personal life or off‑pitch activities."
   }
  ],
  "extras": {
@@ -760,6 +772,6 @@
    "2027-01-01T06:30:17.518271+03:00"
   ],
   "birthday": "2027-01-01",
-  "onthisday": "2026-12-31"
+  "onthisday": "2027-01-01"
  }
 }
