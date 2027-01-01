@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+01 Jan 22:00  REJECTED         Xabi Alonso reveals Wesley Fofana's fate after Chelsea star apologises to fans  (duplicate of recent Wesley Fofana apology story)
 01 Jan 20:00  REJECTED         Unai Emery exposed Liverpool issue - but dumb luck claim does Trey Nyoni and Florian Wirtz a disservice  (Mainly a tactical match analysis about Unai Emery and Liverpool, not a personal‑life story about a player.)
 01 Jan 19:30  REJECTED         Mikel Arteta Tipped to Leave Arsenal in 2027 - Replacement Named  (About manager departure, not personal life)
 01 Jan 19:00  REJECTED         Xabi Alonso reveals Wesley Fofana sale decision as Chelsea transfer plan confirmed  (Transfer/manager news, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 30 Dec 09:30  REJECTED         Pochettino Knows He Can't Rely on Mason Mount for Man Utd Relegation Battle  (focus on manager comments and team performance, not personal life)
 30 Dec 08:30  REJECTED         Cunha, Sesko, Dorgu, Mount - Man United injury news and return dates vs Sunderland  (Injury update, not personal lifestyle)
 30 Dec 08:30  REJECTED         Everton may have to think twice over transfer as Tyrique George settles Jack Grealish debate  (Mainly about a transfer debate, not personal lifestyle)
-30 Dec 08:00  POSTED           Birthday post
