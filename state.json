@@ -176,7 +176,9 @@
   "7fedeb6eefaa9c37": "2027-01-01T13:30:12.968457+03:00",
   "17f15534ed18dcba": "2027-01-01T14:00:15.736510+03:00",
   "a80d0b30126134fd": "2027-01-01T14:00:15.736510+03:00",
-  "e36c553934f56880": "2027-01-01T14:00:15.736510+03:00"
+  "e36c553934f56880": "2027-01-01T14:00:15.736510+03:00",
+  "90d1df1c6dc03f31": "2027-01-01T15:30:17.030831+03:00",
+  "25bc69daa3c9f266": "2027-01-01T15:30:17.030831+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -278,18 +280,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "30 Dec 01:30",
-   "title": "Man City held to frustrating stalemate by Everton and miss chance to close gap on Arsenal - as Enzo Maresca is rewarded for dropping Gianlui",
-   "verdict": "rejected",
-   "reason": "mainly a match report about Geronimo Rulli's performance, not personal lifestyle"
-  },
-  {
-   "time": "30 Dec 02:00",
-   "title": "Marmoush scores but Tottenham held at home by Brighton",
-   "verdict": "rejected",
-   "reason": "mainly a match report about his goal, not personal/lifestyle content"
-  },
   {
    "time": "30 Dec 02:00",
    "title": "Sarcastic Andy Robertson hits out after Brighton's controversial equaliser as Spurs star Omar Marmoush answers Roberto De Zerbi's scathing c",
@@ -757,6 +747,18 @@
    "title": "Stars ring in the New Year as Amanda Holden turns saucy DJ and Jack Grealish shares difficult post",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "01 Jan 15:30",
+   "title": "Jack Grealish opens up on 'toughest year yet' as girlfriend sends support",
+   "verdict": "rejected",
+   "reason": "Duplicate of recent Jack Grealish difficult post story"
+  },
+  {
+   "time": "01 Jan 15:30",
+   "title": "Better Than Varela: Tottenham Open Talks to Sign Gleison Bremer",
+   "verdict": "rejected",
+   "reason": "Transfer news, not personal life"
   }
  ],
  "extras": {

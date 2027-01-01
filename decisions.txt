@@ -1,5 +1,7 @@
 What the bot decided recently (newest first)
 
+01 Jan 15:30  REJECTED         Better Than Varela: Tottenham Open Talks to Sign Gleison Bremer  (Transfer news, not personal life)
+01 Jan 15:30  REJECTED         Jack Grealish opens up on 'toughest year yet' as girlfriend sends support  (Duplicate of recent Jack Grealish difficult post story)
 01 Jan 14:30  POSTED           Stars ring in the New Year as Amanda Holden turns saucy DJ and Jack Grealish shares difficult post
 01 Jan 14:00  REJECTED         Jamie Carragher's Alexander Isak concern flagged as fan feeling sums up Liverpool struggles  (Story centers on Isak's goal drought and fan criticism, not his personal life or off‑pitch activities.)
 01 Jan 14:00  REJECTED         'The toughest year yet': Jack Grealish opens up on nightmare 2026 marred by injury hell, England World Cup heartache and Everton disciplinar  (Duplicate of recent 'Jack Grealish shares difficult post' story)
@@ -78,5 +80,3 @@ What the bot decided recently (newest first)
 30 Dec 03:00  REJECTED         Everton 0 Man City 0 RECAP - David Moyes, James Tarkowski and James Garner react to excellent draw  (Match recap, no personal life focus)
 30 Dec 02:00  REJECTED         Mikel Arteta singles out Martin Odegaard as Arsenal boss makes Max Dowman admission  (focus on manager comments and on‑pitch performance, not personal lifestyle)
 30 Dec 02:00  REJECTED         Sarcastic Andy Robertson hits out after Brighton's controversial equaliser as Spurs star Omar Marmoush answers Roberto De Zerbi's scathing c  (focuses on on‑pitch performance and manager criticism, not personal life)
-30 Dec 02:00  REJECTED         Marmoush scores but Tottenham held at home by Brighton  (mainly a match report about his goal, not personal/lifestyle content)
-30 Dec 01:30  REJECTED         Man City held to frustrating stalemate by Everton and miss chance to close gap on Arsenal - as Enzo Maresca is rewarded for dropping Gianlui  (mainly a match report about Geronimo Rulli's performance, not personal lifestyle)
