@@ -1,6 +1,5 @@
 {
  "seen": {
-  "3b60a98fd3de495b": "2026-12-25T14:30:18.342664+03:00",
   "ca3f510cb63ecc2d": "2026-12-25T16:00:21.479638+03:00",
   "a72b44d38d1e0da9": "2026-12-25T18:00:19.111815+03:00",
   "0709282e0b6c17e7": "2026-12-25T20:00:22.067030+03:00",
@@ -255,7 +254,8 @@
   "Lamine Yamal faces backlash over Dubai shopping trip as fans call out his latest behavior",
   "Jude Bellingham shows off his ripped six-pack as he poses for a shirtless thirst trap and shares rare photo with model WAG Ashlyn Castro",
   "David Beckham's Furious Leaked Emails After 2014 Knighthood Snub",
-  "Sports stars and their WAGs celebrate the New Year: Phil Foden hosts family party while World Cup villain Enzo Fernandez poses with his childhood sweetheart - but party boy Neymar settles for quiet night with his newborn son"
+  "Sports stars and their WAGs celebrate the New Year: Phil Foden hosts family party while World Cup villain Enzo Fernandez poses with his childhood sweetheart - but party boy Neymar settles for quiet night with his newborn son",
+  "Stars ring in the New Year as Amanda Holden turns saucy DJ and Jack Grealish shares difficult post"
  ],
  "daily": {
   "2026-12-26": 7,
@@ -264,32 +264,20 @@
   "2026-12-29": 13,
   "2026-12-30": 9,
   "2026-12-31": 8,
-  "2027-01-01": 6
+  "2027-01-01": 7
  },
  "recent_players": [
   [
    "Enzo Fernandez",
    "2027-01-01T12:00:15.490694+03:00"
+  ],
+  [
+   "Jack Grealish",
+   "2027-01-01T14:30:13.453059+03:00"
   ]
  ],
- "queue": [
-  {
-   "title": "Stars ring in the New Year as Amanda Holden turns saucy DJ and Jack Grealish shares difficult post",
-   "who": "Jack Grealish",
-   "source": "Mirror",
-   "image": "https://i2-prod.mirror.co.uk/article38029121.ece/ALTERNATES/s1200d/0_Jack-Grealish.jpg",
-   "hook": "Jack Grealish gets real on New Year’s Eve – mental‑health vibes! 🧠✨",
-   "summary": "Jack Grealish opened up on Instagram on New Year’s Day, admitting 2023 was his toughest mentally. He thanked fans for their support and promised to keep pushing forward. The heartfelt post sparked a wave of encouragement from followers, many sharing their own struggles.",
-   "found": "2027-01-01T14:00:15.736510+03:00"
-  }
- ],
+ "queue": [],
  "decisions": [
-  {
-   "time": "30 Dec 01:30",
-   "title": "Man City Fans Drop Verdict on Geronimo Rulli vs Everton",
-   "verdict": "rejected",
-   "reason": "Focus on match reaction, not personal life"
-  },
   {
    "time": "30 Dec 01:30",
    "title": "Man City held to frustrating stalemate by Everton and miss chance to close gap on Arsenal - as Enzo Maresca is rewarded for dropping Gianlui",
@@ -763,6 +751,12 @@
    "title": "Jamie Carragher's Alexander Isak concern flagged as fan feeling sums up Liverpool struggles",
    "verdict": "rejected",
    "reason": "Story centers on Isak's goal drought and fan criticism, not his personal life or off‑pitch activities."
+  },
+  {
+   "time": "01 Jan 14:30",
+   "title": "Stars ring in the New Year as Amanda Holden turns saucy DJ and Jack Grealish shares difficult post",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
