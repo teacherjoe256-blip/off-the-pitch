@@ -174,7 +174,8 @@
   "44456354bee0e1aa": "2026-12-31T21:00:16.695451+03:00",
   "dda77451091bbee0": "2027-01-01T09:30:32.145409+03:00",
   "1890a5392da6b0e9": "2027-01-01T12:00:15.490694+03:00",
-  "56aa8aec3886c55d": "2027-01-01T13:00:16.297701+03:00"
+  "56aa8aec3886c55d": "2027-01-01T13:00:16.297701+03:00",
+  "7fedeb6eefaa9c37": "2027-01-01T13:30:12.968457+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -271,12 +272,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 22:00",
-   "title": "Reece James sends message to booing Chelsea fans after Wesley Fofana apology",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "29 Dec 23:00",
    "title": "Wesley Fofana apologises to Chelsea supporters after bombshell interview and Xabi Alonso request",
@@ -750,6 +745,12 @@
    "title": "Trent Alexander-Arnold U-turn as Jose Mourinho goes back on his word after transfer agreement",
    "verdict": "rejected",
    "reason": "focuses on transfer and playing time"
+  },
+  {
+   "time": "01 Jan 13:30",
+   "title": "'Do I hit team-mates? Not anymore': Former Chelsea and Man City target Mike Maignan reveals 'uncontrollable urges' force him to 'smash walls",
+   "verdict": "rejected",
+   "reason": "Focuses on serious anger issues, not light‑hearted lifestyle content"
   }
  ],
  "extras": {
