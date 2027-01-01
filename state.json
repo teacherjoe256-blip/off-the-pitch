@@ -182,7 +182,8 @@
   "99671ce5d9718897": "2027-01-01T17:00:44.695994+03:00",
   "d98210f7ae842dc3": "2027-01-01T17:00:44.695994+03:00",
   "1c5fd5586b05c72e": "2027-01-01T17:30:13.093803+03:00",
-  "0516561d1e9b424e": "2027-01-01T19:00:16.637713+03:00"
+  "0516561d1e9b424e": "2027-01-01T19:00:16.637713+03:00",
+  "c8907c02ab44c1d5": "2027-01-01T19:30:14.123988+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -285,12 +286,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "30 Dec 05:30",
-   "title": "What's frustrating Enzo Maresca at Man City: 'Frank' exchanges with two of his players in the dressing room, doubts over Rayan Cherki's futu",
-   "verdict": "rejected",
-   "reason": "Story centers on manager Enzo Maresca, not a player's personal life"
-  },
   {
    "time": "30 Dec 06:00",
    "title": "Poll: Who's the funniest footballer on social media? 😂",
@@ -764,6 +759,12 @@
    "title": "Xabi Alonso reveals Wesley Fofana sale decision as Chelsea transfer plan confirmed",
    "verdict": "rejected",
    "reason": "Transfer/manager news, not personal life"
+  },
+  {
+   "time": "01 Jan 19:30",
+   "title": "Mikel Arteta Tipped to Leave Arsenal in 2027 - Replacement Named",
+   "verdict": "rejected",
+   "reason": "About manager departure, not personal life"
   }
  ],
  "extras": {
