@@ -181,7 +181,8 @@
   "0a2ecbddd1bbacd2": "2027-01-01T17:00:44.695994+03:00",
   "3a2c26c282e85d77": "2027-01-01T17:00:44.695994+03:00",
   "99671ce5d9718897": "2027-01-01T17:00:44.695994+03:00",
-  "d98210f7ae842dc3": "2027-01-01T17:00:44.695994+03:00"
+  "d98210f7ae842dc3": "2027-01-01T17:00:44.695994+03:00",
+  "1c5fd5586b05c72e": "2027-01-01T17:30:13.093803+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -288,12 +289,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "30 Dec 03:30",
-   "title": "'I'd have been sent off for that!': James Tarkowski fumes after being caught by Erling Haaland's elbow before Man City star rips off Everton",
-   "verdict": "rejected",
-   "reason": "focuses on on‑field incident, not personal life"
-  },
   {
    "time": "30 Dec 04:30",
    "title": "Neymar Jr. and Bruna Biancardi welcome their third daughter together and share emotional birth moments",
@@ -767,6 +762,12 @@
    "title": "Xabi Alonso reveals honest Morgan Rogers chat and lifts lid on Chelsea ban",
    "verdict": "rejected",
    "reason": "focuses on manager-player discussion and club ban, not personal lifestyle"
+  },
+  {
+   "time": "01 Jan 17:30",
+   "title": "The transfer window is OPEN as the race for Rayan Ait-Nouri heats up and former Brighton star Solly March secures surprise move to Champions",
+   "verdict": "rejected",
+   "reason": "transfer-focused news"
   }
  ],
  "extras": {
