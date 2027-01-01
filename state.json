@@ -264,17 +264,11 @@
   "2026-12-29": 13,
   "2026-12-30": 9,
   "2026-12-31": 8,
-  "2027-01-01": 1
+  "2027-01-01": 2
  },
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 20:00",
-   "title": "Inside Wayne and Coleen Rooney's luxury Barbados break over New Year",
-   "verdict": "rejected",
-   "reason": "Duplicate of already posted annual New Year holiday story"
-  },
   {
    "time": "29 Dec 20:00",
    "title": "Xabi Alonso responds as Chelsea fans criticise Morgan Rogers: ‘No doubt about it’",
@@ -748,11 +742,18 @@
    "title": "Poll: Whose garage of cars would you take? 🏎️",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "01 Jan 03:00",
+   "title": "Poll: Who's the funniest footballer on social media? 😂",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
-   "2027-01-01T00:00:15.893462+03:00"
+   "2027-01-01T00:00:15.893462+03:00",
+   "2027-01-01T03:00:20.121096+03:00"
   ],
   "birthday": "2026-12-31",
   "onthisday": "2026-12-31"

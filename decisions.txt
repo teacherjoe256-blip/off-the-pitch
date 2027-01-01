@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+01 Jan 03:00  POSTED           Poll: Who's the funniest footballer on social media? 😂
 01 Jan 00:00  POSTED           Poll: Whose garage of cars would you take? 🏎️
 31 Dec 21:00  REJECTED         Kate Ferdinand shares candid photos of her battle with adult acne as she opens up on how the 'stress' of 2026 has impacted her skin  (Story focuses on Kate Ferdinand, not a footballer)
 31 Dec 20:30  REJECTED         Liverpool transfer briefing: Latest on moves for Lamine Camara and Yankuba Minteh, two La Liga left backs on radar and Hull join race to res  (Mainly transfer and contract news, not personal lifestyle)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 29 Dec 20:30  REJECTED         Alexander Isak's goals have dried up, he looks jaded and he's missing chances from two yards: This is where it's gone wrong for Liverpool's   (Story centers on on‑pitch performance and goal drought, not personal life or off‑field aspects.)
 29 Dec 20:30  REJECTED         Alisson Becker is right about Alexander Isak - Liverpool problem can't be pinned on £125m man  (focuses on tactics and goal drought, not personal life)
 29 Dec 20:00  REJECTED         Xabi Alonso responds as Chelsea fans criticise Morgan Rogers: ‘No doubt about it’  (focuses on on‑pitch performance and criticism, not personal life)
-29 Dec 20:00  REJECTED         Inside Wayne and Coleen Rooney's luxury Barbados break over New Year  (Duplicate of already posted annual New Year holiday story)
