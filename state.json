@@ -1,6 +1,5 @@
 {
  "seen": {
-  "828e6e5146643015": "2026-12-25T09:30:31.381483+03:00",
   "8b40f8932d1529cb": "2026-12-25T10:30:15.179966+03:00",
   "eb0b346689cea8a5": "2026-12-25T11:30:18.579280+03:00",
   "6076c6cdb89d4b55": "2026-12-25T11:30:18.579280+03:00",
@@ -178,7 +177,8 @@
   "69828c6f486447e2": "2026-12-31T19:00:21.565859+03:00",
   "c95de69ebbece39b": "2026-12-31T20:30:15.305133+03:00",
   "f855a24ab210a1ab": "2026-12-31T20:30:15.305133+03:00",
-  "44456354bee0e1aa": "2026-12-31T21:00:16.695451+03:00"
+  "44456354bee0e1aa": "2026-12-31T21:00:16.695451+03:00",
+  "dda77451091bbee0": "2027-01-01T09:30:32.145409+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -269,12 +269,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "29 Dec 20:30",
-   "title": "Alexander Isak's goals have dried up, he looks jaded and he's missing chances from two yards: This is where it's gone wrong for Liverpool's ",
-   "verdict": "rejected",
-   "reason": "Story centers on on‑pitch performance and goal drought, not personal life or off‑field aspects."
-  },
   {
    "time": "29 Dec 21:00",
    "title": "‘I Faced Roy Keane and Duncan Ferguson - But a British Icon Was Harder’",
@@ -748,6 +742,12 @@
    "title": "Birthday post",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "01 Jan 09:30",
+   "title": "Man Utd could be without NINE players for Brighton game after Mason Mount injury confirmed",
+   "verdict": "rejected",
+   "reason": "Injury update, not personal lifestyle"
   }
  ],
  "extras": {
