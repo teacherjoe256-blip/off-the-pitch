@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+01 Jan 08:00  POSTED           Birthday post
 01 Jan 06:30  POSTED           Poll: Who has the best hairstyle? 💇‍♂️
 01 Jan 03:00  POSTED           Poll: Who's the funniest footballer on social media? 😂
 01 Jan 00:00  POSTED           Poll: Whose garage of cars would you take? 🏎️
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 29 Dec 21:30  REJECTED         Tottenham team confirmed vs Brighton - Tonali and Kudus absent with Maddison on bench  (team selection news, not about a player's personal life)
 29 Dec 21:00  POSTED           ‘I Faced Roy Keane and Duncan Ferguson - But a British Icon Was Harder’
 29 Dec 20:30  REJECTED         Alexander Isak's goals have dried up, he looks jaded and he's missing chances from two yards: This is where it's gone wrong for Liverpool's   (Story centers on on‑pitch performance and goal drought, not personal life or off‑field aspects.)
-29 Dec 20:30  REJECTED         Alisson Becker is right about Alexander Isak - Liverpool problem can't be pinned on £125m man  (focuses on tactics and goal drought, not personal life)
