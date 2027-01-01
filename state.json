@@ -181,7 +181,8 @@
   "3a2c26c282e85d77": "2027-01-01T17:00:44.695994+03:00",
   "99671ce5d9718897": "2027-01-01T17:00:44.695994+03:00",
   "d98210f7ae842dc3": "2027-01-01T17:00:44.695994+03:00",
-  "1c5fd5586b05c72e": "2027-01-01T17:30:13.093803+03:00"
+  "1c5fd5586b05c72e": "2027-01-01T17:30:13.093803+03:00",
+  "0516561d1e9b424e": "2027-01-01T19:00:16.637713+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -284,12 +285,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "30 Dec 04:30",
-   "title": "Neymar Jr. and Bruna Biancardi welcome their third daughter together and share emotional birth moments",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "30 Dec 05:30",
    "title": "What's frustrating Enzo Maresca at Man City: 'Frank' exchanges with two of his players in the dressing room, doubts over Rayan Cherki's futu",
@@ -763,6 +758,12 @@
    "title": "The transfer window is OPEN as the race for Rayan Ait-Nouri heats up and former Brighton star Solly March secures surprise move to Champions",
    "verdict": "rejected",
    "reason": "transfer-focused news"
+  },
+  {
+   "time": "01 Jan 19:00",
+   "title": "Xabi Alonso reveals Wesley Fofana sale decision as Chelsea transfer plan confirmed",
+   "verdict": "rejected",
+   "reason": "Transfer/manager news, not personal life"
   }
  ],
  "extras": {

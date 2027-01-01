@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+01 Jan 19:00  REJECTED         Xabi Alonso reveals Wesley Fofana sale decision as Chelsea transfer plan confirmed  (Transfer/manager news, not personal life)
 01 Jan 17:30  REJECTED         The transfer window is OPEN as the race for Rayan Ait-Nouri heats up and former Brighton star Solly March secures surprise move to Champions  (transfer-focused news)
 01 Jan 17:00  REJECTED         Xabi Alonso reveals honest Morgan Rogers chat and lifts lid on Chelsea ban  (focuses on manager-player discussion and club ban, not personal lifestyle)
 01 Jan 17:00  REJECTED         Andoni Iraola drops Federico Chiesa exit hint and makes Liverpool transfer window statement  (transfer speculation, not personal lifestyle)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 30 Dec 08:00  POSTED           Birthday post
 30 Dec 06:00  POSTED           Poll: Who's the funniest footballer on social media? 😂
 30 Dec 05:30  REJECTED         What's frustrating Enzo Maresca at Man City: 'Frank' exchanges with two of his players in the dressing room, doubts over Rayan Cherki's futu  (Story centers on manager Enzo Maresca, not a player's personal life)
-30 Dec 04:30  POSTED           Neymar Jr. and Bruna Biancardi welcome their third daughter together and share emotional birth moments
