@@ -1,5 +1,8 @@
 What the bot decided recently (newest first)
 
+02 Jan 02:00  REJECTED         Arsenal: Mikel Arteta sends warning to Declan Rice over body language after midfielder sparks fitness concerns  (Focuses on on‑pitch performance and manager warning, not personal lifestyle.)
+02 Jan 02:00  REJECTED         What Leeds fans chanted at Jordan Pickford adds to woeful night as Everton No.1 has no defence  (Mainly a match/report about fans chanting, not personal life)
+02 Jan 02:00  REJECTED         'They are nothing', 'big babies' and 'giving two fingers to the club': The brutal criticism from Man United legends Gary Neville, Roy Keane   (Story centers on pundit criticism and club issues, not a player's personal life or off‑field activities.)
 02 Jan 00:30  REJECTED         The rumored reason Arnold Schwarzenegger's kids with Maria Shriver refuse to have a relationship with his love child Joseph Baena  (Story focuses on Arnold Schwarzenegger, not a footballer)
 02 Jan 00:00  POSTED           Poll: Whose garage of cars would you take? 🏎️
 01 Jan 22:00  REJECTED         Xabi Alonso reveals Wesley Fofana's fate after Chelsea star apologises to fans  (duplicate of recent Wesley Fofana apology story)
@@ -77,6 +80,3 @@ What the bot decided recently (newest first)
 30 Dec 13:30  POSTED           Wayne Rooney's boys prove the apple doesn't fall far from the tree as they show off their football skills on the beach in Barbados
 30 Dec 13:00  REJECTED         Neymar becomes a father for a fifth time: Footballer's girlfriend Bruna Biancardi gives birth to a baby girl and reveals her showbiz-inspire  (duplicate of recent Neymar birth story)
 30 Dec 11:00  POSTED           Neymar Tweets as Santos Teammate Diogenes Declared Missing
-30 Dec 10:30  SAVED FOR LATER  Neymar Tweets as Santos Teammate Diogenes Declared Missing
-30 Dec 10:30  REJECTED         'I think we can' - Florian Wirtz defends Alexander Isak as Liverpool partnership point made  (Focuses on on‑pitch partnership, not personal life)
-30 Dec 09:30  REJECTED         Pochettino Knows He Can't Rely on Mason Mount for Man Utd Relegation Battle  (focus on manager comments and team performance, not personal life)

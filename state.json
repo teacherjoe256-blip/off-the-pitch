@@ -1,6 +1,5 @@
 {
  "seen": {
-  "6ea5a2fd1d37135d": "2026-12-26T02:00:21.650045+03:00",
   "48580d86afaad9c1": "2026-12-26T11:30:18.783200+03:00",
   "be8bb3aefdd7beec": "2026-12-26T11:30:18.783200+03:00",
   "6b2611cbe9a0beeb": "2026-12-26T12:00:20.869203+03:00",
@@ -182,7 +181,10 @@
   "c8907c02ab44c1d5": "2027-01-01T19:30:14.123988+03:00",
   "eb1629ed4852d11e": "2027-01-01T20:00:15.988745+03:00",
   "5bce76d2fbccd96a": "2027-01-01T22:00:15.627334+03:00",
-  "ef6adea0f023e3e2": "2027-01-02T00:30:13.619581+03:00"
+  "ef6adea0f023e3e2": "2027-01-02T00:30:13.619581+03:00",
+  "a7f4fec98e0c4bb4": "2027-01-02T02:00:28.152045+03:00",
+  "d489c0f9c7c0fa7f": "2027-01-02T02:00:28.152045+03:00",
+  "a9a27754f97cd73c": "2027-01-02T02:00:28.152045+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -276,24 +278,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "30 Dec 09:30",
-   "title": "Pochettino Knows He Can't Rely on Mason Mount for Man Utd Relegation Battle",
-   "verdict": "rejected",
-   "reason": "focus on manager comments and team performance, not personal life"
-  },
-  {
-   "time": "30 Dec 10:30",
-   "title": "'I think we can' - Florian Wirtz defends Alexander Isak as Liverpool partnership point made",
-   "verdict": "rejected",
-   "reason": "Focuses on on‑pitch partnership, not personal life"
-  },
-  {
-   "time": "30 Dec 10:30",
-   "title": "Neymar Tweets as Santos Teammate Diogenes Declared Missing",
-   "verdict": "saved for later",
-   "reason": ""
-  },
   {
    "time": "30 Dec 11:00",
    "title": "Neymar Tweets as Santos Teammate Diogenes Declared Missing",
@@ -755,6 +739,24 @@
    "title": "The rumored reason Arnold Schwarzenegger's kids with Maria Shriver refuse to have a relationship with his love child Joseph Baena",
    "verdict": "rejected",
    "reason": "Story focuses on Arnold Schwarzenegger, not a footballer"
+  },
+  {
+   "time": "02 Jan 02:00",
+   "title": "'They are nothing', 'big babies' and 'giving two fingers to the club': The brutal criticism from Man United legends Gary Neville, Roy Keane ",
+   "verdict": "rejected",
+   "reason": "Story centers on pundit criticism and club issues, not a player's personal life or off‑field activities."
+  },
+  {
+   "time": "02 Jan 02:00",
+   "title": "What Leeds fans chanted at Jordan Pickford adds to woeful night as Everton No.1 has no defence",
+   "verdict": "rejected",
+   "reason": "Mainly a match/report about fans chanting, not personal life"
+  },
+  {
+   "time": "02 Jan 02:00",
+   "title": "Arsenal: Mikel Arteta sends warning to Declan Rice over body language after midfielder sparks fitness concerns",
+   "verdict": "rejected",
+   "reason": "Focuses on on‑pitch performance and manager warning, not personal lifestyle."
   }
  ],
  "extras": {
