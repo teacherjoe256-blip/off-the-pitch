@@ -1,6 +1,5 @@
 {
  "seen": {
-  "0709282e0b6c17e7": "2026-12-25T20:00:22.067030+03:00",
   "ff61e8eb52244977": "2026-12-25T21:30:18.314066+03:00",
   "09725c7b9d8212fa": "2026-12-25T22:30:31.968028+03:00",
   "dad9f6e734cf0e0b": "2026-12-26T01:00:20.086905+03:00",
@@ -183,7 +182,8 @@
   "d98210f7ae842dc3": "2027-01-01T17:00:44.695994+03:00",
   "1c5fd5586b05c72e": "2027-01-01T17:30:13.093803+03:00",
   "0516561d1e9b424e": "2027-01-01T19:00:16.637713+03:00",
-  "c8907c02ab44c1d5": "2027-01-01T19:30:14.123988+03:00"
+  "c8907c02ab44c1d5": "2027-01-01T19:30:14.123988+03:00",
+  "eb1629ed4852d11e": "2027-01-01T20:00:15.988745+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -286,12 +286,6 @@
  ],
  "queue": [],
  "decisions": [
-  {
-   "time": "30 Dec 06:00",
-   "title": "Poll: Who's the funniest footballer on social media? 😂",
-   "verdict": "POSTED",
-   "reason": ""
-  },
   {
    "time": "30 Dec 08:00",
    "title": "Birthday post",
@@ -765,6 +759,12 @@
    "title": "Mikel Arteta Tipped to Leave Arsenal in 2027 - Replacement Named",
    "verdict": "rejected",
    "reason": "About manager departure, not personal life"
+  },
+  {
+   "time": "01 Jan 20:00",
+   "title": "Unai Emery exposed Liverpool issue - but dumb luck claim does Trey Nyoni and Florian Wirtz a disservice",
+   "verdict": "rejected",
+   "reason": "Mainly a tactical match analysis about Unai Emery and Liverpool, not a personal‑life story about a player."
   }
  ],
  "extras": {
