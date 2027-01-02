@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+02 Jan 14:00  POSTED           On this day post
 02 Jan 13:00  REJECTED         Barcelona plan a calm January as Yuste backs Balde and lines up Martín and Fariñas renewals  (Mainly contract/transfer news, not personal lifestyle)
 02 Jan 08:30  REJECTED         Phil Foden decisions do not reflect well on Man City bosses  (Focuses on playing time and manager decisions, not personal lifestyle)
 02 Jan 07:30  REJECTED         Al Merrikh appoint former Man United and Harambee Stars coach Benni McCarthy  (manager appointment, not personal life)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 30 Dec 17:00  REJECTED         Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson  (Transfer news, not personal life)
 30 Dec 17:00  REJECTED         Alexis Mac Allister risks wrath of Liverpool fans with controversial Man Utd opinion  (Story focuses on his football opinion about Man Utd, not personal life or lifestyle.)
 30 Dec 15:00  REJECTED         Sugababes star Keisha Buchanan shows off her incredible figure in a racy cut-out swimsuit on the beach  (Not about a footballer)
-30 Dec 14:00  REJECTED         Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’  (focus on tactics, performance and loan deal, not personal lifestyle)

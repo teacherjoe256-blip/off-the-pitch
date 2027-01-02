@@ -1,8 +1,5 @@
 {
  "seen": {
-  "56d0cf01ce89fa47": "2026-12-26T14:00:19.695061+03:00",
-  "017dd794345824dd": "2026-12-26T14:00:19.695061+03:00",
-  "85e29d0b72e526c7": "2026-12-26T14:00:19.695061+03:00",
   "a19e8d85888dcb28": "2026-12-26T14:30:33.015125+03:00",
   "11b971b9487799fd": "2026-12-26T15:00:33.672380+03:00",
   "3509ecd16a045fa3": "2026-12-26T15:30:18.004910+03:00",
@@ -271,17 +268,11 @@
   "2026-12-30": 9,
   "2026-12-31": 8,
   "2027-01-01": 8,
-  "2027-01-02": 3
+  "2027-01-02": 4
  },
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "30 Dec 14:00",
-   "title": "Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’",
-   "verdict": "rejected",
-   "reason": "focus on tactics, performance and loan deal, not personal lifestyle"
-  },
   {
    "time": "30 Dec 15:00",
    "title": "Sugababes star Keisha Buchanan shows off her incredible figure in a racy cut-out swimsuit on the beach",
@@ -755,6 +746,12 @@
    "title": "Barcelona plan a calm January as Yuste backs Balde and lines up Martín and Fariñas renewals",
    "verdict": "rejected",
    "reason": "Mainly contract/transfer news, not personal lifestyle"
+  },
+  {
+   "time": "02 Jan 14:00",
+   "title": "On this day post",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
@@ -764,6 +761,6 @@
    "2027-01-02T06:30:12.656132+03:00"
   ],
   "birthday": "2027-01-02",
-  "onthisday": "2027-01-01"
+  "onthisday": "2027-01-02"
  }
 }
