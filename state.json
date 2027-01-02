@@ -185,7 +185,8 @@
   "a7f4fec98e0c4bb4": "2027-01-02T02:00:28.152045+03:00",
   "d489c0f9c7c0fa7f": "2027-01-02T02:00:28.152045+03:00",
   "a9a27754f97cd73c": "2027-01-02T02:00:28.152045+03:00",
-  "d9bb94a5f57d1e3a": "2027-01-02T07:30:28.480128+03:00"
+  "d9bb94a5f57d1e3a": "2027-01-02T07:30:28.480128+03:00",
+  "70032f050c2b3176": "2027-01-02T08:30:33.608784+03:00"
  },
  "posted_titles": [
   "Heartwarming moment Erling Haaland surprises kids while going undercover as Santa - but Man City star can't resist a cheeky Christmas swipe at rivals Man United",
@@ -279,12 +280,6 @@
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "30 Dec 13:30",
-   "title": "Real Madrid loan Thiago Pitarch to Racing after Mourinho drops his refusal",
-   "verdict": "rejected",
-   "reason": "Pure loan/transfer news, no personal life focus"
-  },
   {
    "time": "30 Dec 14:00",
    "title": "On this day post",
@@ -758,6 +753,12 @@
    "title": "Al Merrikh appoint former Man United and Harambee Stars coach Benni McCarthy",
    "verdict": "rejected",
    "reason": "manager appointment, not personal life"
+  },
+  {
+   "time": "02 Jan 08:30",
+   "title": "Phil Foden decisions do not reflect well on Man City bosses",
+   "verdict": "rejected",
+   "reason": "Focuses on playing time and manager decisions, not personal lifestyle"
   }
  ],
  "extras": {
