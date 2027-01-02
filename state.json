@@ -273,17 +273,11 @@
   "2026-12-30": 9,
   "2026-12-31": 8,
   "2027-01-01": 8,
-  "2027-01-02": 2
+  "2027-01-02": 3
  },
  "recent_players": [],
  "queue": [],
  "decisions": [
-  {
-   "time": "30 Dec 13:00",
-   "title": "Neymar becomes a father for a fifth time: Footballer's girlfriend Bruna Biancardi gives birth to a baby girl and reveals her showbiz-inspire",
-   "verdict": "rejected",
-   "reason": "duplicate of recent Neymar birth story"
-  },
   {
    "time": "30 Dec 13:30",
    "title": "Wayne Rooney's boys prove the apple doesn't fall far from the tree as they show off their football skills on the beach in Barbados",
@@ -757,12 +751,19 @@
    "title": "Poll: Who has the best drip? 👔🔥",
    "verdict": "POSTED",
    "reason": ""
+  },
+  {
+   "time": "02 Jan 06:30",
+   "title": "Poll: Who would you invite to your birthday party? 🎉",
+   "verdict": "POSTED",
+   "reason": ""
   }
  ],
  "extras": {
   "polls": [
    "2027-01-02T00:00:15.671356+03:00",
-   "2027-01-02T03:00:27.189109+03:00"
+   "2027-01-02T03:00:27.189109+03:00",
+   "2027-01-02T06:30:12.656132+03:00"
   ],
   "birthday": "2027-01-01",
   "onthisday": "2027-01-01"
