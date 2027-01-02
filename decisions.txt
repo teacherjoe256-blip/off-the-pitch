@@ -1,5 +1,6 @@
 What the bot decided recently (newest first)
 
+02 Jan 03:00  POSTED           Poll: Who has the best drip? 👔🔥
 02 Jan 02:00  REJECTED         Arsenal: Mikel Arteta sends warning to Declan Rice over body language after midfielder sparks fitness concerns  (Focuses on on‑pitch performance and manager warning, not personal lifestyle.)
 02 Jan 02:00  REJECTED         What Leeds fans chanted at Jordan Pickford adds to woeful night as Everton No.1 has no defence  (Mainly a match/report about fans chanting, not personal life)
 02 Jan 02:00  REJECTED         'They are nothing', 'big babies' and 'giving two fingers to the club': The brutal criticism from Man United legends Gary Neville, Roy Keane   (Story centers on pundit criticism and club issues, not a player's personal life or off‑field activities.)
@@ -79,4 +80,3 @@ What the bot decided recently (newest first)
 30 Dec 13:30  REJECTED         Real Madrid loan Thiago Pitarch to Racing after Mourinho drops his refusal  (Pure loan/transfer news, no personal life focus)
 30 Dec 13:30  POSTED           Wayne Rooney's boys prove the apple doesn't fall far from the tree as they show off their football skills on the beach in Barbados
 30 Dec 13:00  REJECTED         Neymar becomes a father for a fifth time: Footballer's girlfriend Bruna Biancardi gives birth to a baby girl and reveals her showbiz-inspire  (duplicate of recent Neymar birth story)
-30 Dec 11:00  POSTED           Neymar Tweets as Santos Teammate Diogenes Declared Missing
